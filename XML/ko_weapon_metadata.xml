@@ -1,0 +1,80 @@
+<root>
+  <metadata>
+    <stats>
+      <weapons>
+  <!-- Weapon Name and Descriptions Mapped to the ID from the service call-->
+        <weaponlist>
+          <!-- the local configuration -->
+          <_locDefinition>
+            <_locTag _locAttrData="officialName,display,desc">weapon</_locTag>
+          </_locDefinition>
+          <weapon _locID="reach_weapon_0" id="0" officialName="알 수 없는 이벤트" display="알 수 없는 이벤트" desc="찾는 통계가 아닙니다."/>
+          <!-- Used for everything considered "legacy" as well-->
+          <weapon _locID="reach_weapon_1" id="1" officialName="가디안" display="가디안" desc="이번에도 가디안에 맞아 사망했습니다."/>
+          <weapon _locID="reach_weapon_2" id="2" officialName="기밀" display="기밀" desc="누구에게나 비밀이 있습니다."/>
+          <weapon _locID="reach_weapon_3" id="3" officialName="AI 자살" display="AI 자살" desc="그다지 똑똑하지는 않군."/>
+          <weapon _locID="reach_weapon_4" id="4" officialName="매그넘 - M6G" display="매그넘" desc="모든 UNSC 병력의 보조 무기로 지급되는 매그넘은 신뢰도와 내구성이 높기로 유명하다. KFA-2 2x 스코프와 연동되는 다양한 변형 모델이 존재한다."/>
+          <weapon _locID="reach_weapon_5" id="5" officialName="어썰트 라이플 - MA37 ICWS" display="어썰트 라이플" desc="지속 사격이 가능한 가스압 작동식 완전 자동 라이플이다. 3점사 시 명중률이 가장 높으며 지근 거리에서 탁월한 위력을 발휘한다."/>
+          <weapon _locID="reach_weapon_6" id="6" officialName="DMR - M392" display="DMR" desc="전에는 UNSC에서 두루 사용했으나 2548년에 육군을 제외한 다른 부대에서 BR55로 대체했다."/>
+          <weapon _locID="reach_weapon_7" id="7" officialName="샷건 - M45 TS" display="샷건" desc="이 특수 목적 무기는 교전 거리가 가깝고 관통력보다는 저지력이 필요한 상황에서 유용하다."/>
+          <weapon _locID="reach_weapon_8" id="8" officialName="스나이퍼 라이플 - SRS99" display="스나이퍼 라이플" desc="SRS는 2460년에 처음으로 육군에 도입되었다. 모듈식이고 제작사의 전폭적인 지원을 받은 덕분에 SRS99는 2521년에 모든 군부대에 도입되었다."/>
+          <weapon _locID="reach_weapon_9" id="9" officialName="로켓 발사기 - M41 SSR" display="로켓 발사기" desc="M19 SSM 102mm 고폭 성형탄 두 발을 발사하는 M41은 보병용이나 차량 탑재용 무기로 만족할 만한 성능을 발휘한다. "/>
+          <weapon _locID="reach_weapon_10" id="10" officialName="스파르탄 레이저 - WAV M6 GGNR" display="스파르탄 레이저" desc="유도형 에너지 무기다. 배터리 절약을 위해 사용자가 목표를 비추면 잠시 충전된 다음 발사된다. 확대 가능한 스코프가 있어 조준이 쉽다. 둔하고 느리지만 UNSC 보병이 휴대할 수 있는 가장 강력한 무기이다."/>
+          <weapon _locID="reach_weapon_11" id="11" officialName="파편 수류탄 - M9 HE-DP" display="파편 수류탄" desc="UNSC 제식 파편 수류탄이다."/>
+          <weapon _locID="reach_weapon_12" id="12" officialName="유탄 발사기 - M319 IGL" display="유탄 발사기" desc="2263년에 UNSC 육군이 정식으로 채택한 이래 M319는 단순한 구조와 높은 내구성, 강력한 화력으로 큰 사랑을 받았다."/>
+          <weapon _locID="reach_weapon_13" id="13" officialName="플라즈마 피스톨 - T-25 DEP" display="플라즈마 피스톨" desc="이 작은 유도형 에너지 무기는 반자동 유도와 반유도 지역 효과(AOE)의 두 가지 모드로 발사할 수 있다. 그러나 AOE 모드로 발사하면 배터리 수명이 급격하게 줄어든다."/>
+          <weapon _locID="reach_weapon_14" id="14" officialName="니들러 - T-33 GML" display="니들러" desc="이름으로 알 수 있듯 니들러는 아주 길고 날카로운 바늘과 같은 물체를 발사한다. 발사체는 알 수 없는 방법으로 유도되며 단단하지 않은 물체에 꽂히면 몇 초 후에 폭발한다."/>
+          <weapon _locID="reach_weapon_15" id="15" officialName="플라즈마 라이플 - T-25 DER" display="플라즈마 라이플" desc="코버넌트가 흔히 사용하는 경량 플라즈마 무기이다."/>
+          <weapon _locID="reach_weapon_16" id="16" officialName="플라즈마 연사기 - T-51 DER/I" display="플라즈마 연사기" desc="최근에 코버넌트가 소량으로 운용하는 무기이다. 신형 무기이거나 특정한 부대에서 사용하는 무기로 추정된다."/>
+          <weapon _locID="reach_weapon_17" id="17" officialName="니들러 라이플 - T-31 Rifle" display="니들러 라이플" desc="니들러와 같은 방식으로 작동하는 이 무기는 일반 니들러보다 발사체를 더 빠르고 정확하게 발사한다."/>
+          <weapon _locID="reach_weapon_18" id="18" officialName="스파이커 - T-25 Carbine" display="스파이커" desc="탄창 하나당 스파이크 48발을 발사하는 이 끔찍하고 위험한 라이플은 브루트가 코버넌트에 참여하기 이전부터 애용하던 무기이다."/>
+          <weapon _locID="reach_weapon_19" id="19" officialName="플라즈마 발사기 - T-52 GML/E" display="플라즈마 발사기" desc="플라즈마 발사기는 초고온으로 가열된 플라즈마 탄을 동일한 목표물에 네 발까지 발사하고 유도할 수 있는 무기이다. 사수가 사망해도 발사한 탄두는 끝까지 목표물을 추적한다. "/>
+          <weapon _locID="reach_weapon_20" id="20" officialName="중력 해머 - T-2 EW/H" display="중력 해머" desc="머리 부분에 달린 장 발생기가 운동 에너지 펄스(~4.5m)를 방출하는 무기이다. 중력 해머의 정확한 작동 원리는 아직 밝혀지지 않았다."/>
+          <weapon _locID="reach_weapon_21" id="21" officialName="에너지 검 - T-1 EW/S" display="에너지 검" desc="손잡이에 에너지 보관 장치와 생성기, 칼날 생성기가 달린 이 무기를 작동하면 에너지 장을 거쳐 안정화된 플라즈마가 방출된다."/>
+          <weapon _locID="reach_weapon_22" id="22" officialName="플라즈마 수류탄 - T-1 AP-G" display="플라즈마 수류탄" desc="접착성이 있고 폭발력이 강한 코버넌트의 수류탄이다."/>
+          <weapon _locID="reach_weapon_23" id="23" officialName="충격 라이플 - T-50 DER/H" display="충격 라이플" desc="탄창 용량은 적지만 넓은 범위를 타격할 수 있는 이 무기는 차량을 상대할 때 효과적이다."/>
+          <weapon _locID="reach_weapon_24" id="24" officialName="고스트 - T-32 RAV" display="고스트" desc="속사 가능한 플라즈마 캐논 2문을 장착한 이 코버넌트 차량은 지상 돌격 및 정찰 목적으로 사용한다. "/>
+          <weapon _locID="reach_weapon_25" id="25" officialName="레버넌트 - T-32 RAV" display="레버넌트" desc="경장갑 이동식 포다. 탑승자가 노출되기 때문에 방어가 취약하다."/>
+          <weapon _locID="reach_weapon_26" id="26" officialName="레버넌트 - Type-32 RAV(사수)" display="레버넌트 조수" desc="이 레버넌트에 장착된 플라즈마 박격포는 발사 속도는 빠르지만 화력은 T-26보다 딸린다."/>
+          <weapon _locID="reach_weapon_27" id="27" officialName="레이스 - T-26 AGC (운전수)" display="레이스" desc="레이스 돌격포는 코버넌트가 사용하는 주요 장갑 차량이다. 모양도 둥그스름하고 중장갑이지만 의외로 기동성이 뛰어나다."/>
+          <weapon _locID="reach_weapon_28" id="28" officialName="레이스 - T-26 AGC(사수)" display="레이스 사수" desc="2549 이후에 개발된 레이스 대부분은 탑승자 수가 늘었으며 52식 DESW를 장착한 회전식 포탑을 장착한다."/>
+          <weapon _locID="reach_weapon_29" id="29" officialName="밴시 - T-26 GSA" display="밴시" desc="코버넌트가 주로 운용하는 지상지원 항공기이다." image="/images/reachstats/weapons/banshee.png"/>
+          <weapon _locID="reach_weapon_30" id="30" officialName="밴시 폭탄 - T-26 GSA" display="밴시 폭탄" desc="표준 T-26 플랫폼의 부무장은 충전하는 데 걸리는 시간이 길지만 명중하면 큰 피해를 준다."/>
+          <weapon _locID="reach_weapon_31" id="31" officialName="세라프 - T-31 XMF" display="세라프" desc="두꺼운 방어막과 뛰어난 기동성을 자랑하는 제공권 장악용 비행기이다. " image="/images/reachstats/weapons/seraph.png"/>
+          <weapon _locID="reach_weapon_32" id="32" officialName="몽구스 - M274 ULATV" display="몽구스" desc="속도가 빠르고 기동성이 뛰어나지만 순수한 병력 수송차량이므로 방어 수단이나 공격 수단이 없다."/>
+          <weapon _locID="reach_weapon_33" id="33" officialName="워트호그 - M12 FAV" display="워트호그" desc="UNSC에서 대량으로 운용하는 워트호그는 무게가 3톤이며 방탄 폴리카보네이트와 티타늄, 탄소 나노튜브를 사용하여 제작된다."/>
+          <weapon _locID="reach_weapon_34" id="34" officialName="워트호그 - M41 LAAG" display="워트호그 머신 건" desc="M41 경량 대공포는 외부에서 전원을 공급하는 3연장 회전식 머신 건이다. 원거리에서는 명중률이 떨어지지만 장갑관통력이 우수한 탄을 고속으로 발사할 수 있다."/>
+          <weapon _locID="reach_weapon_35" id="35" officialName="워트호그 - M68 ALIM" display="가우스 호그 캐논" desc="가우스 캐논은 우수한 대차량 무기이지만 밀집한 보병을 상대로는 그다지 효과가 없다."/>
+          <weapon _locID="reach_weapon_36" id="36" officialName="워트호그 - M79 MLRS" display="워트호그 로켓 발사기" desc="이 다연장 로켓 발사기는 전방위로 발사할 수 있으며 위력 또한 대단하다."/>
+          <weapon _locID="reach_weapon_37" id="37" officialName="스콜피온 - M808 MBT" display="스콜피온" desc="UNSC의 주력전차인 스콜피온은 구식이지만 여전히 코버넌트를 상대로 강력한 위력을 발휘한다."/>
+          <weapon _locID="reach_weapon_38" id="38" officialName="스콜피온 - M247 MMG" display="스콜피온 포탑" desc="M247T 7.62mm 미디엄 머신 건이다."/>
+          <weapon _locID="reach_weapon_39" id="39" officialName="팰콘 UH-144" display="팰콘" desc="많은 팰콘이 전방에 고정된 무기 플랫폼을 장착한다."/>
+          <weapon _locID="reach_weapon_40" id="40" officialName="팰콘 UH-144" display="팰콘 화기" desc="UH-144는 측면에 전투 임무에 알맞은 무기를 장착한다."/>
+          <weapon _locID="reach_weapon_41" id="41" officialName="추락 데미지" display="추락 데미지" desc="아아아악!"/>
+          <weapon _locID="reach_weapon_42" id="42" officialName="충돌 데미지" display="충돌" desc="변호사를 부를 거야!"/>
+          <weapon _locID="reach_weapon_43" id="43" officialName="근접전" display="근접전" desc="얼굴은 안돼!"/>
+          <weapon _locID="reach_weapon_44" id="44" officialName="폭발" display="폭발" desc="콰광!"/>
+          <weapon _locID="reach_weapon_45" id="45" officialName="생일잔치 폭죽" display="생일잔치 폭죽" desc="소원을 빌어!"/>
+          <weapon _locID="reach_weapon_46" id="46" officialName="깃발" display="깃발" desc="보급이 안 되므로 입대할 때 꼭 사가야 합니다."/>
+          <weapon _locID="reach_weapon_47" id="47" officialName="폭탄 - 14번 대전차 지뢰" display="폭탄 근접전" desc="내 반박은 이렇다."/>
+          <weapon _locID="reach_weapon_48" id="48" officialName="폭탄 폭발" display="폭탄 폭발" desc="누군가 우릴 함정에 빠트렸어..."/>
+          <weapon _locID="reach_weapon_49" id="49" officialName="볼 - 두개골" display="아드 볼 근접전" desc="정보 및 감각 기관을 수납하는 공간."/>
+          <weapon _locID="reach_weapon_50" id="50" officialName="텔레포트" display="텔레포트 중 사망" desc="빔을 쏴줘!"/>
+          <weapon _locID="reach_weapon_51" id="51" officialName="데미지 이전" display="데미지 이전" desc="뉴턴의 역습!"/>
+          <weapon _locID="reach_weapon_52" id="52" officialName="부동 방어" display="부동 방어" desc="초기형이지만 매우 효과적이다. 코버넌트를 모델로 만들었기 때문에 내부 기관도 비슷하다."/>
+          <weapon _locID="reach_weapon_53" id="53" officialName="표적 지시기 - H-165 FOM" display="표적 지시기" desc="표적 지시기를 사용하면 포격과 공습의 효과가 매우 증가한다."/>
+          <weapon _locID="reach_weapon_54" id="54" officialName="헤비 머신 건 - M247H" display="머신 건 포탑" desc="스파르탄은 포탑에 장착된 머신 건을 삼각대에서 떼어낼 정도로 힘이 세다. 포탑에서 떼어낸 머신 건은 급탄 기능이 없으므로 장착된 총알만을 발사할 수 있다."/>
+          <weapon _locID="reach_weapon_55" id="55" officialName="플라즈마 캐논 - T-52 DESW" display="플라즈마 포탑" desc="브루트가 코버넌트의 실권을 잡고 나서 52식 DESW가 전장에 더 자주 출현하고 있다. "/>
+          <!-- this is the support weapon plasma turret, mounted or otherwise -->
+          <weapon _locID="reach_weapon_56" id="56" officialName="기밀" display="기밀" desc="기밀"/>
+          <weapon _locID="reach_weapon_57" id="57" officialName="기밀" display="기밀" desc="기밀"/>
+          <weapon _locID="reach_weapon_58" id="58" officialName="셰이드 - T-26 ASG" display="셰이드" desc="코버넌트는 종종 방어 거점을 보강하기 위해 고정식 에너지 포탑을 설치한다."/>
+          <weapon _locID="reach_weapon_59" id="59" officialName="세이버 - YSS-1000" display="세이버" desc="세이버는 궤도 전투를 위해 고안된 강력한 다목적 우주선이다."/>
+          <weapon _locID="reach_weapon_63" id="63" officialName="포커스 라이플 - T-52 SAR" display="포커스 라이플" desc="이 유도식 에너지 무기는 배터리로 작동한다고 알려졌다. 장시간 사용하면 과열된다."/>
+          <weapon _locID="reach_weapon_64" id="64" officialName="퓨얼 로드 건 - T-33 LAAW" display="퓨얼 로드 건" desc="어깨에 견착해 발사하는 이 코버넌트 무기는 대인 및 대물용으로 흔히 사용된다."/>
+          <weapon _locID="reach_weapon_74" id="74" officialName="오나저 - 15cm 마크/2488 1.1GJ 맥건" display="매스 드라이버" desc="무기가 필요해."/>
+        </weaponlist>
+      </weapons>
+    </stats>
+  </metadata>
+</root>

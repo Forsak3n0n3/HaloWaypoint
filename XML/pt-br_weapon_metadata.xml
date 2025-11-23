@@ -1,0 +1,80 @@
+<root>
+  <metadata>
+    <stats>
+      <weapons>
+  <!-- Weapon Name and Descriptions Mapped to the ID from the service call-->
+        <weaponlist>
+          <!-- the local configuration -->
+          <_locDefinition>
+            <_locTag _locAttrData="officialName,display,desc">weapon</_locTag>
+          </_locDefinition>
+          <weapon _locID="reach_weapon_0" id="0" officialName="Evento Desconhecido" display="Evento Desconhecido" desc="Não são estas as estatísticas que você procura."/>
+          <!-- Used for everything considered "legacy" as well-->
+          <weapon _locID="reach_weapon_1" id="1" officialName="Guardiões" display="Guardião" desc="Morto, mais uma vez, pelos guardiões."/>
+          <weapon _locID="reach_weapon_2" id="2" officialName="Classificado" display="Classificado" desc="Todo mundo tem segredos."/>
+          <weapon _locID="reach_weapon_3" id="3" officialName="Suicídio IA" display="Suicídio IA" desc="Você não é tão inteligente, né?"/>
+          <weapon _locID="reach_weapon_4" id="4" officialName="Magnum - M6G" display="Magnum" desc="O braço direito padrão dos membros da UNSC, aclamado pela robustez e confiabilidade. Várias versões são disponibilizadas com o escopo KFA-2 x2 com link inteligente."/>
+          <weapon _locID="reach_weapon_5" id="5" officialName="Fuzil de Ataque - MA37 ICWS" display="Fuzil de Ataque" desc="Fuzil totalmente automático, a gás, capaz de disparar continuamente sem interrupção. É mais preciso quando disparado em rajadas curtas e controladas. Poderosíssimo à queima-roupa."/>
+          <weapon _locID="reach_weapon_6" id="6" officialName="DMR - M392" display="DMR" desc="Embora tenha sido usado com mais frequência por toda a UNSC antes de 2548, desde então ele foi substituído pelo BR55 em todas as seções, menos no Exército."/>
+          <weapon _locID="reach_weapon_7" id="7" officialName="Espingarda - M45 TS" display="Espingarda" desc="Esta arma especialmente projetada é usada em qualquer situação onde a distância de engatamento for limitada e onde a penetração excessiva não é desejada, mas o poder máximo de detenção é necessário."/>
+          <weapon _locID="reach_weapon_8" id="8" officialName="Fuzil de Precisão - SRS99" display="Fuzil de Precisão" desc="O SRS iniciou as atividades no Exército em 2460. Devido à sua modularidade e ao suporte constante do fabricante, o SRS99 foi adotado em todas as seções em 2521."/>
+          <weapon _locID="reach_weapon_9" id="9" officialName="Lança-foguetes - M41 SSR" display="Lança-foguetes" desc="O M41 capaz de atirar cargas duplas altamente explosivas M19 SSM de 102mm em infantaria e veículos, geralmente com bons resultados."/>
+          <weapon _locID="reach_weapon_10" id="10" officialName="Laser Spartan - WAV M6 GGNR" display="Laser Spartan" desc="Uma arma de energia direcionada. Seu esquema de conservação de bateria exige que o usuário marque o alvo durante um breve período de carga. A mira com aproximação auxilia na pontaria. É lenta, mas uma das armas portáteis mais poderosas do arsenal UNSC."/>
+          <weapon _locID="reach_weapon_11" id="11" officialName="Granada de Fragmentação - M9 HE-DP" display="Granada de Fragmentação" desc="Granada de fragmentação padrão da UNSC."/>
+          <weapon _locID="reach_weapon_12" id="12" officialName="Lança-granadas - M319 IGL" display="Lança-granadas" desc="Devido à sua simplicidade, robustez e poder de fogo, o M319 está sempre presente no arsenal do Exército da UNSC desde a sua adoção oficial em 2263."/>
+          <weapon _locID="reach_weapon_13" id="13" officialName="Pistola de Plasma - T-25 DEP" display="Pistola de Plasma" desc="Esta arma de energia pequena e direcionada tem dois modos de disparo: direto semiautomático e área de efeito semiguiada (AES). O modo AES secundário reduz drasticamente a duração da bateria."/>
+          <weapon _locID="reach_weapon_14" id="14" officialName="Needler - T-33 GML" display="Needler" desc="Ela dispara projéteis fora do comum, que são muito longos e pontudos. Por isso o nome &amp;quot;Needler&amp;quot; (&amp;quot;agulheira&amp;quot;). Os projéteis são guiados por um mecanismo desconhecido e detonam vários segundos após pousarem em tecido macio."/>
+          <weapon _locID="reach_weapon_15" id="15" officialName="Fuzil de Plasma - T-25 DER" display="Fuzil de Plasma" desc="Uma arma de plasma leve e comum, utilizada pelas forças Covenant."/>
+          <weapon _locID="reach_weapon_16" id="16" officialName="Repetidor de Plasma - T-51 DER/I" display="Repetidor de Plasma" desc="Esta arma só foi encontrada recentemente e em números bastante limitados. Provavelmente ela é nova no arsenal Covenant ou é uma arma específica de uma seção."/>
+          <weapon _locID="reach_weapon_17" id="17" officialName="Fuzil Needler - Fuzil T-31" display="Fuzil Needler" desc="Os projéteis se deslocam rapidamente e o disparo é mais reto do que o Needler padrão, e detonam vários segundos após pousarem em tecido macio."/>
+          <weapon _locID="reach_weapon_18" id="18" officialName="Spiker - Carabina T-25" display="Fuzil Spike" desc="Com 48 pregos em cada cartucho, este fuzil cruel e perigoso é preferido pelos Brutos e baseado em sua tecnologia nativa pré-Covenant."/>
+          <weapon _locID="reach_weapon_19" id="19" officialName="Lançador de Plasma - T-52 GML/E" display="Lançador de Plasma" desc="Este sistema é capaz de lançar e orientar até quatro pinos de plasma em um único alvo. Os pinos continuam a seguir a rota mesmo se o operador for abatido."/>
+          <weapon _locID="reach_weapon_20" id="20" officialName="Martelo de Gravidade - T-2 EW/H" display="Martelo de Gravidade" desc="Um gerador de campo, localizado na cabeça, que emite um pulso cinético (4,5 metros aprox.). O mecanismo de funcionamento exato está no momento sob investigação."/>
+          <weapon _locID="reach_weapon_21" id="21" officialName="Espada de Energia - T-1 EW/S" display="Espada de Energia" desc="Esta arma consiste em um cabo com um dispositivo de armazenamento/geração de energia, um projetor de lâminas e, quando ativada, uma lâmina composta de plasma estabilizada dentro de um campo de energia."/>
+          <weapon _locID="reach_weapon_22" id="22" officialName="Granada de Plasma - T-1 AP-G" display="Granada de Plasma" desc="Granada Covenant altamente explosiva com propriedade adesiva perigosa."/>
+          <weapon _locID="reach_weapon_23" id="23" officialName="Fuzil de Concussão - T-50 DER/H" display="Fuzil de Concussão" desc="Com um pente pequeno e grande área de efeito, esta arma é particularmente eficaz para capotar veículos."/>
+          <weapon _locID="reach_weapon_24" id="24" officialName="Ghost - T-32 RAV" display="Ghost" desc="Armado com canhões de plasma duplos de disparo rápido, é um veículo de ataque e reconhecimento no solo típico dos Covenant."/>
+          <weapon _locID="reach_weapon_25" id="25" officialName="Revenant - T-32 RAV" display="Revenant" desc="Artilharia móvel com blindagem leve. O veículo aberto oferece pouca proteção para os ocupantes."/>
+          <weapon _locID="reach_weapon_26" id="26" officialName="Revenant - Tipo -32 RAV (Artilheiro)" display="Passageiro Revenant" desc="O morteiro de plasma do Revenant é mais rápido, porém menos poderoso do que o equivalente T-26."/>
+          <weapon _locID="reach_weapon_27" id="27" officialName="Wraith - T-26 AGC (Impulsionador)" display="Wraith" desc="A carreta de canhão de ataque Wraith é o principal veículo blindado de luta usado pelos Covenant. Ele tem blindagem espessa e é largo, porém surpreendentemente fácil de manobrar."/>
+          <weapon _locID="reach_weapon_28" id="28" officialName="Wraith - T-26 AGC (Artilheiro)" display="Artilheiro Wraith" desc="Muitos modelos de Wraith após 2549 têm uma área para ocupantes estendida com DESW Tipo 52 em suporte em anel."/>
+          <weapon _locID="reach_weapon_29" id="29" officialName="Banshee - T-26 GSA" display="Banshee" desc="Principal aeronave de suporte no solo das forças Covenant." image="/images/reachstats/weapons/banshee.png"/>
+          <weapon _locID="reach_weapon_30" id="30" officialName="Bomba Banshee- T-26 GSA" display="Bomba Banshee" desc="A arma secundária da plataforma T-26 padrão é lenta para carregar, mas os tiros diretos são devastadores."/>
+          <weapon _locID="reach_weapon_31" id="31" officialName="Seraph - T-31 XMF" display="Seraph" desc="Combatente de superioridade, com escudos pesados e extremamente manobrável." image="/images/reachstats/weapons/seraph.png"/>
+          <weapon _locID="reach_weapon_32" id="32" officialName="Mongoose - M274 ULATV" display="Mongoose" desc="É um veículo puramente para transporte e, embora rápido e manobrável, ele não tem nenhuma capacidade defensiva ou ofensiva."/>
+          <weapon _locID="reach_weapon_33" id="33" officialName="Warthog - M12 FAV" display="Warthog" desc="O onipresente Warthog - 3.000 quilos de policarbonato, titânio e nanotubo de carvão balístico com combustível injetado."/>
+          <weapon _locID="reach_weapon_34" id="34" officialName="Warthog - M41 LAAG" display="Warthog Artilheiro" desc="A arma antiaérea leve M41 é energizada externamente, com metralhadora de disparo rotativo em três canos. Embora pouco precisa em distâncias longas, ela tem características de penetração excelentes e uma alta taxa de disparos."/>
+          <weapon _locID="reach_weapon_35" id="35" officialName="Warthog - M68 ALIM" display="Gauss Hog Artilheiro" desc="O canhão Gauss é uma arma antiveicular excelente, mas não é muito eficaz contra a infantaria concentrada."/>
+          <weapon _locID="reach_weapon_36" id="36" officialName="Warthog - M79 MLRS" display="Hog de Foguete Artilheiro" desc="Este sistema de lançamento de vários foguetes tem movimentação completa e poder devastador."/>
+          <weapon _locID="reach_weapon_37" id="37" officialName="Scorpion - M808 MBT" display="Scorpion" desc="A linha principal de tanques de batalha da UNSC permanece incrivelmente eficaz, mesmo nesta altura da guerra."/>
+          <weapon _locID="reach_weapon_38" id="38" officialName="Scorpion - M247 MMG" display="Scorpion Artilheiro" desc="A metralhadora média M247T de 7.62 mm."/>
+          <weapon _locID="reach_weapon_39" id="39" officialName="Falcon UH-144" display="Falcon" desc="Muitos Falcons são armados com plataformas de armas orientadas para a frente."/>
+          <weapon _locID="reach_weapon_40" id="40" officialName="Falcon UH-144" display="Falcon Artilheiro" desc="Cada UH-144 é equipado com armas montadas lateralmente, feitas especialmente para a função de veículo de combate."/>
+          <weapon _locID="reach_weapon_41" id="41" officialName="Danos em Queda" display="Danos em Queda" desc="Aiiiiiiieeeeeeeee!!!"/>
+          <weapon _locID="reach_weapon_42" id="42" officialName="Danos de Colisão" display="Colisão" desc="Vou chamar meu advogado!"/>
+          <weapon _locID="reach_weapon_43" id="43" officialName="Corpo a corpo" display="Corpo a corpo" desc="Na cara, não!"/>
+          <weapon _locID="reach_weapon_44" id="44" officialName="Explosão" display="Explosão" desc="WUH-BLAM!"/>
+          <weapon _locID="reach_weapon_45" id="45" officialName="Explosão de Festa de Aniversário" display="Explosão de Festa de Aniversário" desc="Faça um desejo!"/>
+          <weapon _locID="reach_weapon_46" id="46" officialName="Bandeira" display="Bandeira" desc="Está ao lado do fluido do farol."/>
+          <weapon _locID="reach_weapon_47" id="47" officialName="Bomba - Mina antitanque No. 14" display="Bomba Corpo a corpo" desc="Assim eu os contesto."/>
+          <weapon _locID="reach_weapon_48" id="48" officialName="Explosão de Bomba" display="Explosão de Bomba" desc="Alguém nos trapaceou..."/>
+          <weapon _locID="reach_weapon_49" id="49" officialName="Bola - Crânio" display="Bola Maluca Corpo a corpo" desc="Armazenamento de informações e de grupo sensorial padrão."/>
+          <weapon _locID="reach_weapon_50" id="50" officialName="Teletransportadora" display="Telefrag" desc="Manda o feixe!"/>
+          <weapon _locID="reach_weapon_51" id="51" officialName="Danos de Transferência" display="Danos de Transferência" desc="Newton ataca novamente!"/>
+          <weapon _locID="reach_weapon_52" id="52" officialName="Bloqueio de Blindagem" display="Bloqueio de Blindagem" desc="Muito eficaz mesmo neste estágio de protótipo inicial. Internamente é quase idêntico ao equipamento Covenant que o gerou."/>
+          <weapon _locID="reach_weapon_53" id="53" officialName="Localizador de Alvo - H-165 FOM" display="Localizador de Alvo" desc="Quando disponível, a artilharia e os ataques aéreos são incrivelmente eficazes."/>
+          <weapon _locID="reach_weapon_54" id="54" officialName="Metralhadora Pesada - M247H" display="Torreta de Metralhadora" desc="Um Spartan é facilmente forte o suficiente para remover ou, mais precisamente, arrancar uma metralhadora montada numa torreta da sua base de tripé. Embora fazer isso retire-a da principal alimentação de munição, um Spartan pode usar a munição que sobrar na arma com efeito devastador."/>
+          <weapon _locID="reach_weapon_55" id="55" officialName="Canhão de Plasma - T-52 DESW" display="Torreta de Plasma" desc="A DESW tipo 52 tornou-se bem mais comum no campo de batalha desde que os Brutos passaram a se destacar entre os Covenant."/>
+          <!-- this is the support weapon plasma turret, mounted or otherwise -->
+          <weapon _locID="reach_weapon_56" id="56" officialName="Classificado" display="Classificado" desc="Classificado"/>
+          <weapon _locID="reach_weapon_57" id="57" officialName="Classificado" display="Classificado" desc="Classificado"/>
+          <weapon _locID="reach_weapon_58" id="58" officialName="Shade - T-26 ASG" display="Shade" desc="As forças Covenant de solo costumam utilizar torretas de armas energizadas para fortalecer as posições defensivas."/>
+          <weapon _locID="reach_weapon_59" id="59" officialName="Sabre - YSS-1000" display="Sabre" desc="O Sabre é um avião especial protótipo poderoso e versátil, projetado pra o combate orbital."/>
+          <weapon _locID="reach_weapon_63" id="63" officialName="Fuzil de Foco - T-52 SAR" display="Fuzil de Foco" desc="Acredita-se que esta arma de energia direcionada funcione com baterias. Ela superaquece após o uso prolongado."/>
+          <weapon _locID="reach_weapon_64" id="64" officialName="Arma de Tubo Nuclear - T-33 LAAW" display="Arma de Tubo Nuclear" desc="Uma arma Covenant de projétil de ombro, geralmente utilizada para atacar pessoas e veículos."/>
+          <weapon _locID="reach_weapon_74" id="74" officialName="Onager - 15cm Mark/2488 1.1GJ MAC" display="Catapulta Eletromagnética" desc="Eu preciso de uma arma."/>
+        </weaponlist>
+      </weapons>
+    </stats>
+  </metadata>
+</root>

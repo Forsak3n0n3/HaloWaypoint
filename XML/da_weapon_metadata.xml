@@ -1,0 +1,80 @@
+<root>
+  <metadata>
+    <stats>
+      <weapons>
+  <!-- Weapon Name and Descriptions Mapped to the ID from the service call-->
+        <weaponlist>
+          <!-- the local configuration -->
+          <_locDefinition>
+            <_locTag _locAttrData="officialName,display,desc">weapon</_locTag>
+          </_locDefinition>
+          <weapon _locID="reach_weapon_0" id="0" officialName="Ukendt begivenhed" display="Ukendt begivenhed" desc="Det her er ikke den statistik, du søger."/>
+          <!-- Used for everything considered "legacy" as well-->
+          <weapon _locID="reach_weapon_1" id="1" officialName="Vogtere" display="Vogter" desc="Dræbt af vogterne – atter engang."/>
+          <weapon _locID="reach_weapon_2" id="2" officialName="Hemmeligt" display="Hemmeligt" desc="Alle har deres hemmeligheder."/>
+          <weapon _locID="reach_weapon_3" id="3" officialName="AI-selvmord" display="AI-selvmord" desc="Du er ikke så intelligent nu, hvad?"/>
+          <weapon _locID="reach_weapon_4" id="4" officialName="Magnum - M6G" display="Magnum" desc="Alt UNSC-personels standard-håndvåben, som er meget værdsat for dets robusthed og pålidelighed. Adskillige varianter er udstyret med med KFA-2 x2-smartsigtet."/>
+          <weapon _locID="reach_weapon_5" id="5" officialName="Kampriffel - MA37 ICWS" display="Kampriffel" desc="En gasdrevet, fuldautomatisk riffel, der kan skyde vedvarende. Den er mest præcis, når der affyres korte, kontrollerede salver. Voldsomt kraftig på nært hold."/>
+          <weapon _locID="reach_weapon_6" id="6" officialName="DMR - M392" display="DMR" desc="Selvom den tidligere var hyppigere anvendt af hele UNSC før 2548, har den siden været overgået popularitetsmæssigt af BR55 i alle grene, bortset fra hæren."/>
+          <weapon _locID="reach_weapon_7" id="7" officialName="Haglgevær - M45 TS" display="Haglgevær" desc="Dette specialvåben bruges i alle situationer, hvor kampafstanden er begrænset, og hvor overpenetration ikke ønskes, men hvor der kræves maksimal ildkraft."/>
+          <weapon _locID="reach_weapon_8" id="8" officialName="Snigskytteriffel - SRS99" display="Snigskytteriffel" desc="SRS blev først anvendt af hæren i 2460. På grund af dens modulopbygning og den vedvarende støtte fra producenter blev SRS99 taget i brug af alle grene i 2521."/>
+          <weapon _locID="reach_weapon_9" id="9" officialName="Raketstyr - M41 SSR" display="Raketstyr" desc="En M41, der kan affyre to højeksplosive M19 SSM 102mm-ladninger mod infanteri og fartøjer, som regel med tilfredsstillende resultat."/>
+          <weapon _locID="reach_weapon_10" id="10" officialName="Spartan-laser - WAV M6 GGNR" display="Spartan-laser" desc="Et målrettet energivåben. Dets batteribesparelsesfunktion kræver, at brugeren &amp;quot;maler&amp;quot; sit mål under en kortvarig opladningsforsinkelse. Et zoomsigte hjælper med at sigte. Det er et langsomt våben, men også et af de kraftigste transportable våben i UNSC-arsenalet."/>
+          <weapon _locID="reach_weapon_11" id="11" officialName="Håndgranat - M9 HE-DP" display="Håndgranat" desc="UNSC-standardhåndgranat"/>
+          <weapon _locID="reach_weapon_12" id="12" officialName="Granatkaster - M319 IGL" display="Granatkaster" desc="På grund af dens enkelthed, robusthed og ildkraft har M319 været et primærvåben i UNSC's arsenal lige siden dens officielle ibrugtagning i 2263."/>
+          <weapon _locID="reach_weapon_13" id="13" officialName="Plasmapistol - T-25 DEP" display="Plasmapistol" desc="Dette lille, målrettede energivåben har to skudfunktioner: Halvautomatisk direkte eller semiguidet områdeeffekt. Den sekundære funktion reducerer batterilevetiden markant."/>
+          <weapon _locID="reach_weapon_14" id="14" officialName="Nålepistol - T-33 GML" display="Nålepistol" desc="Den affyrer ukonventionelle projektiler, der er meget lange og spidse – deraf navnet. Projektilerne styres af en ukendt mekanisme og detonerer adskillige sekunder efter, at de har sat sig fast i blødt væv."/>
+          <weapon _locID="reach_weapon_15" id="15" officialName="Plasmariffel - T-25 DER" display="Plasmariffel" desc="Et almindeligt, let plasmavåben, der anvendes hyppigt af Covenant-styrkerne."/>
+          <weapon _locID="reach_weapon_16" id="16" officialName="Plasmamaskinpistol - T-51 DER/I" display="Plasmamaskinpistol" desc="Dette våben er først set for nylig og kun i meget begrænset antal. Det er formentlig enten nyt i Covenant-arsenalet eller et grenspecifikt våben."/>
+          <weapon _locID="reach_weapon_17" id="17" officialName="Nåleriffel - T-31-riffel" display="Nåleriffel" desc="Projektilerne bevæger sig hurtigere og i mere lige baner end den almindelige nålepistols, og de detoneres stadig adskillige sekunder efter, at de har ramt blødt væv."/>
+          <weapon _locID="reach_weapon_18" id="18" officialName="Pigriffel - T-25-karabin" display="Pigriffel" desc="Denne brutale og farlige riffel rummer 48 pigge pr. magasin og er yndet af Brutes og baseret på deres egen præ-Covenant-teknologi."/>
+          <weapon _locID="reach_weapon_19" id="19" officialName="Plasmakaster - T-52 GML/E" display="Plasmakaster" desc="Dette system kan affyre og guide op til fire superophedede plasmakugler mod et enkelt mål. Kuglerne vil stadig søge målet, selvom våbenbetjeneren bliver dræbt."/>
+          <weapon _locID="reach_weapon_20" id="20" officialName="Gravitationshammer - T-2 EW/H" display="Gravitationshammer" desc="En feltgenerator, som befinder sig i hovedet, udsender en kinetisk puls (ca. 4,5 meter). Den præcise mekanisme, der ligger bag, er p.t. ved at blive undersøgt."/>
+          <weapon _locID="reach_weapon_21" id="21" officialName="Energisværd - T-1 EW/S" display="Energisværd" desc="Dette våben består af et greb, der indeholder en enhed, der skaber og opbevarer energi, samt klingeprojektoren. Når det aktiveres, skabes der en klinge bestående af plasma, som er stabiliseret i et energifelt."/>
+          <weapon _locID="reach_weapon_22" id="22" officialName="Plasmagranat - T-1 AP-G" display="Plasmagranat" desc="En højeksplosiv Covenant-granat med farlig klæbeevne."/>
+          <weapon _locID="reach_weapon_23" id="23" officialName="Chokriffel - T-50 DER/H" display="Chokriffel" desc="Med et lille magasin og et stort effektområde er dette våben særligt effektivt over for fartøjer."/>
+          <weapon _locID="reach_weapon_24" id="24" officialName="Ghost - T-32 RAV" display="Ghost" desc="Dette typiske Covenant-fartøj til kamp og rekognoscering er udstyret med en dobbelt højhastigheds-plasmakanon."/>
+          <weapon _locID="reach_weapon_25" id="25" officialName="Revenant - T-32 RAV" display="Revenant" desc="Let pansret mobilt artilleri; det åbne fartøj yder kun meget lidt beskyttelse for mandskabet."/>
+          <weapon _locID="reach_weapon_26" id="26" officialName="Revenant - Type-32 RAV (Skytte)" display="Revenant-passager" desc="Revenant-fartøjets plasmamortér er hurtigere, men mindre kraftfuld end dens T-26-sidestykke."/>
+          <weapon _locID="reach_weapon_27" id="27" officialName="Wraith - T-26 AGC (Fører)" display="Wraith" desc="Wraith-kampvognen er Covenants primære kampfartøj. Den er kugleformet og svært pansret, men overraskende manøvredygtig."/>
+          <weapon _locID="reach_weapon_28" id="28" officialName="Wraith - T-26 AGC (Skytte)" display="Wraith-skytte" desc="Mange Wraith-modeller efter 2549 har et udvidet mandskabsområde med en ringmonteret Type-52 DESW."/>
+          <weapon _locID="reach_weapon_29" id="29" officialName="Banshee - T-26 GSA" display="Banshee" desc="Primært jordstøttefartøj for Covenant-styrkerne." image="/images/reachstats/weapons/banshee.png"/>
+          <weapon _locID="reach_weapon_30" id="30" officialName="Banshee-bombe - T-26 GSA" display="Banshee-bombe" desc="Den almindelige T-26-platforms sekundære våben er lang tid om at lade op, men direkte træffere er altødelæggende."/>
+          <weapon _locID="reach_weapon_31" id="31" officialName="Seraph - T-31 XMF" display="Seraph" desc="Overlegen jager; tunge skjolde og ekstremt manøvredygtig." image="/images/reachstats/weapons/seraph.png"/>
+          <weapon _locID="reach_weapon_32" id="32" officialName="Mongoose - M274 ULATV" display="Mongoose" desc="Dette er udelukkende et transportfartøj; selvom det er hurtigt og manøvredygtigt, besidder det ingen defensiv eller offensiv kapacitet overhovedet."/>
+          <weapon _locID="reach_weapon_33" id="33" officialName="Warthog - M12 FAV" display="Warthog" desc="Den allestedsnærværende Warthog – 3.000 kilo brændstofdrevne, ballistiske nanorør lavet af polycarbonat, titanium og kulstof."/>
+          <weapon _locID="reach_weapon_34" id="34" officialName="Warthog - M41 LAAG" display="Warthog-skytte" desc="Det lette M41-antiluftskyts er en eksternt drevet treløbet roterende maskinkanon. Selvom den er upræcis over større afstande, har den en fremragende penetrationskarakteristik og høj skudhastighed."/>
+          <weapon _locID="reach_weapon_35" id="35" officialName="Warthog - M68 ALIM" display="Gauss-skytte" desc="Gauss-kanonen er et fremragende antifartøjsvåben, men den er ikke synderligt effektiv over for infanterigrupper."/>
+          <weapon _locID="reach_weapon_36" id="36" officialName="Warthog - M79 MLRS" display="Raketskytte" desc="Dette multiaffyrings-raketsystem har fuld bevægelsesfrihed og altødelæggende ildkraft."/>
+          <weapon _locID="reach_weapon_37" id="37" officialName="Scorpion - M808 MBT" display="Scorpion" desc="UNSC's primære serie af kampvogne er stadig fantastisk effektiv så langt henne i krigen."/>
+          <weapon _locID="reach_weapon_38" id="38" officialName="Scorpion - M247 MMG" display="Scorpion-skytte" desc="Middelsvært M247T 7.62mm-maskingevær"/>
+          <weapon _locID="reach_weapon_39" id="39" officialName="Falcon UH-144" display="Falcon" desc="Mange Falcons er bevæbnet med fremadrettede våbenplatforme."/>
+          <weapon _locID="reach_weapon_40" id="40" officialName="Falcon UH-144" display="Falcon-skytte" desc="Hver UH-144 er udstyret med sidemonterede våben, der er skræddersyet til fartøjets kamprolle."/>
+          <weapon _locID="reach_weapon_41" id="41" officialName="Faldskade" display="Faldskade" desc="Aiiiiiiieeeeeeeee!!!"/>
+          <weapon _locID="reach_weapon_42" id="42" officialName="Kollisionsskade" display="Kollision" desc="Jeg ringer til min sagfører!"/>
+          <weapon _locID="reach_weapon_43" id="43" officialName="Nærkamp" display="Nærkamp" desc="Ikke i ansigtet!"/>
+          <weapon _locID="reach_weapon_44" id="44" officialName="Eksplosion" display="Eksplosion" desc="KA-BLAM!"/>
+          <weapon _locID="reach_weapon_45" id="45" officialName="Fødselsdagsfest-eksplosion" display="Fødselsdagsfest-eksplosion" desc="Ønsk dig noget!"/>
+          <weapon _locID="reach_weapon_46" id="46" officialName="Flag" display="Flag" desc="Det er lige ved siden af forlygtevæsken."/>
+          <weapon _locID="reach_weapon_47" id="47" officialName="Bombe – Antipansermine nr. 14" display="Bombenærkamp" desc="Således afviser jeg dig."/>
+          <weapon _locID="reach_weapon_48" id="48" officialName="Bombeeksplosion" display="Bombeeksplosion" desc="Nogen har snøret os ..."/>
+          <weapon _locID="reach_weapon_49" id="49" officialName="Bold – Kranie" display="Oddball-nærkamp" desc="Standard-informationslagring og sensorgruppekabinet."/>
+          <weapon _locID="reach_weapon_50" id="50" officialName="Teleporter" display="Telefrag" desc="Send mig op!"/>
+          <weapon _locID="reach_weapon_51" id="51" officialName="Overførselsskade" display="Overførselsskade" desc="Newton slår igen!"/>
+          <weapon _locID="reach_weapon_52" id="52" officialName="Rustningslås" display="Rustningslås" desc="Pænt effektiv, også i denne tidlige prototype-fase. Dens indmad er næsten identisk med det Covey-udstyr, der skabte den."/>
+          <weapon _locID="reach_weapon_53" id="53" officialName="Måludpeger - H-165 FOM" display="Måludpeger" desc="Når artilleri og luftangreb er tilgængelige, er de fantastisk effektive."/>
+          <weapon _locID="reach_weapon_54" id="54" officialName="Tungt maskingevær - M247H" display="Maskingevær" desc="En Spartan er stærk nok til at fjerne – eller udtrykt mere præcist: flå – et fastmonteret maskingevær fra dets stativ. Selvom det bliver løsrevet fra dets ammunitionsforsyning, kan en Spartan bruge den resterende ammunition i maskingeværet med altødelæggende effekt."/>
+          <weapon _locID="reach_weapon_55" id="55" officialName="Plasmakanon - T-52 DESW" display="Plasmakanon" desc="Type-52 DESW er blevet et meget mere almindeligt syn på slagmarken, efter at Brutes er blevet dominerende hos Covenant."/>
+          <!-- this is the support weapon plasma turret, mounted or otherwise -->
+          <weapon _locID="reach_weapon_56" id="56" officialName="Hemmeligt" display="Hemmeligt" desc="Hemmeligt"/>
+          <weapon _locID="reach_weapon_57" id="57" officialName="Hemmeligt" display="Hemmeligt" desc="Hemmeligt"/>
+          <weapon _locID="reach_weapon_58" id="58" officialName="Shade - T-26 ASG" display="Shade" desc="Covenant-landstyrker anvender ofte stationære energikanoner til befæstning af forsvarspositioner."/>
+          <weapon _locID="reach_weapon_59" id="59" officialName="Sabre - YSS-1000" display="Sabre" desc="Sabre er en kraftfuld og alsidig rumfly-prototype, der er designet til kredsløbsbaseret kamp."/>
+          <weapon _locID="reach_weapon_63" id="63" officialName="Fokusriffel - T-52 SAR" display="Fokusriffel" desc="Dette målrettede energivåben menes at være batteridrevet. Overopheder efter længerevarende brug."/>
+          <weapon _locID="reach_weapon_64" id="64" officialName="Brændselskanon - T-33 LAAW" display="Brændselskanon" desc="Et Covenant-projektilvåben, der affyres fra skulderen; det anvendes bredt til både antipersonel- og antipanser-formål."/>
+          <weapon _locID="reach_weapon_74" id="74" officialName="Onager - 15cm Mark/2488 1.1GJ MAC" display="Magnetkanon" desc="Jeg har brug for et våben."/>
+        </weaponlist>
+      </weapons>
+    </stats>
+  </metadata>
+</root>

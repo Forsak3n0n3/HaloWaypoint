@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?> <Colors xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Common>
+    <Color>
+      <ID>0</ID>
+      <Display_Name>Steel</Display_Name>
+      <Red>40</Red>
+      <Green>40</Green>
+      <Blue>40</Blue>
+    </Color>
+    <Color>
+      <ID>1</ID>
+      <Display_Name>Silver</Display_Name>
+      <Red>116</Red>
+      <Green>116</Green>
+      <Blue>116</Blue>
+    </Color>
+    <Color>
+      <ID>2</ID>
+      <Display_Name>White</Display_Name>
+      <Red>215</Red>
+      <Green>215</Green>
+      <Blue>215</Blue>
+    </Color>
+    <Color>
+      <ID>3</ID>
+      <Display_Name>Brown</Display_Name>
+      <Red>90</Red>
+      <Green>71</Green>
+      <Blue>56</Blue>
+    </Color>
+    <Color>
+      <ID>4</ID>
+      <Display_Name>Tan</Display_Name>
+      <Red>121</Red>
+      <Green>96</Green>
+      <Blue>81</Blue>
+    </Color>
+    <Color>
+      <ID>5</ID>
+      <Display_Name>Khaki</Display_Name>
+      <Red>168</Red>
+      <Green>139</Green>
+      <Blue>122</Blue>
+    </Color>
+    <Color>
+      <ID>6</ID>
+      <Display_Name>Sage</Display_Name>
+      <Red>74</Red>
+      <Green>79</Green>
+      <Blue>56</Blue>
+    </Color>
+    <Color>
+      <ID>7</ID>
+      <Display_Name>Olive</Display_Name>
+      <Red>108</Red>
+      <Green>119</Green>
+      <Blue>79</Blue>
+    </Color>
+    <Color>
+      <ID>8</ID>
+      <Display_Name>Drab</Display_Name>
+      <Red>158</Red>
+      <Green>174</Green>
+      <Blue>121</Blue>
+    </Color>
+    <Color>
+      <ID>9</ID>
+      <Display_Name>Forest</Display_Name>
+      <Red>37</Red>
+      <Green>81</Green>
+      <Blue>46</Blue>
+    </Color>
+    <Color>
+      <ID>10</ID>
+      <Display_Name>Green</Display_Name>
+      <Red>56</Red>
+      <Green>109</Green>
+      <Blue>70</Blue>
+    </Color>
+    <Color>
+      <ID>11</ID>
+      <Display_Name>Sea Foam</Display_Name>
+      <Red>90</Red>
+      <Green>135</Green>
+      <Blue>96</Blue>
+    </Color>
+    <Color>
+      <ID>12</ID>
+      <Display_Name>Teal</Display_Name>
+      <Red>34</Red>
+      <Green>92</Green>
+      <Blue>89</Blue>
+    </Color>
+    <Color>
+      <ID>13</ID>
+      <Display_Name>Aqua</Display_Name>
+      <Red>51</Red>
+      <Green>122</Green>
+      <Blue>121</Blue>
+    </Color>
+    <Color>
+      <ID>14</ID>
+      <Display_Name>Cyan</Display_Name>
+      <Red>106</Red>
+      <Green>184</Green>
+      <Blue>181</Blue>
+    </Color>
+    <Color>
+      <ID>15</ID>
+      <Display_Name>Blue</Display_Name>
+      <Red>52</Red>
+      <Green>79</Green>
+      <Blue>108</Blue>
+    </Color>
+    <Color>
+      <ID>16</ID>
+      <Display_Name>Cobalt</Display_Name>
+      <Red>89</Red>
+      <Green>114</Green>
+      <Blue>146</Blue>
+    </Color>
+    <Color>
+      <ID>17</ID>
+      <Display_Name>Ice</Display_Name>
+      <Red>125</Red>
+      <Green>155</Green>
+      <Blue>192</Blue>
+    </Color>
+    <Color>
+      <ID>18</ID>
+      <Display_Name>Violet</Display_Name>
+      <Red>76</Red>
+      <Green>74</Green>
+      <Blue>113</Blue>
+    </Color>
+    <Color>
+      <ID>19</ID>
+      <Display_Name>Orchid</Display_Name>
+      <Red>108</Red>
+      <Green>105</Green>
+      <Blue>158</Blue>
+    </Color>
+    <Color>
+      <ID>20</ID>
+      <Display_Name>Lavender</Display_Name>
+      <Red>136</Red>
+      <Green>132</Green>
+      <Blue>196</Blue>
+    </Color>
+    <Color>
+      <ID>21</ID>
+      <Display_Name>Maroon</Display_Name>
+      <Red>103</Red>
+      <Green>26</Green>
+      <Blue>26</Blue>
+    </Color>
+    <Color>
+      <ID>22</ID>
+      <Display_Name>Brick</Display_Name>
+      <Red>167</Red>
+      <Green>55</Green>
+      <Blue>61</Blue>
+    </Color>
+    <Color>
+      <ID>23</ID>
+      <Display_Name>Rose</Display_Name>
+      <Red>184</Red>
+      <Green>127</Green>
+      <Blue>135</Blue>
+    </Color>
+    <Color>
+      <ID>24</ID>
+      <Display_Name>Rust</Display_Name>
+      <Red>179</Red>
+      <Green>87</Green>
+      <Blue>43</Blue>
+    </Color>
+    <Color>
+      <ID>25</ID>
+      <Display_Name>Coral</Display_Name>
+      <Red>236</Red>
+      <Green>125</Green>
+      <Blue>66</Blue>
+    </Color>
+    <Color>
+      <ID>26</ID>
+      <Display_Name>Peach</Display_Name>
+      <Red>235</Red>
+      <Green>172</Green>
+      <Blue>136</Blue>
+    </Color>
+    <Color>
+      <ID>27</ID>
+      <Display_Name>Gold</Display_Name>
+      <Red>177</Red>
+      <Green>131</Green>
+      <Blue>47</Blue>
+    </Color>
+    <Color>
+      <ID>28</ID>
+      <Display_Name>Yellow</Display_Name>
+      <Red>222</Red>
+      <Green>195</Green>
+      <Blue>79</Blue>
+    </Color>
+    <Color>
+      <ID>29</ID>
+      <Display_Name>Pale</Display_Name>
+      <Red>240</Red>
+      <Green>235</Green>
+      <Blue>123</Blue>
+    </Color>
+    <Color>
+      <ID>30</ID>
+      <Display_Name>Unknown White</Display_Name>
+      <Red>255</Red>
+      <Green>255</Green>
+      <Blue>255</Blue>
+    </Color>    
+    <Color>
+      <ID>31</ID>
+      <Display_Name>Unknown White</Display_Name>
+      <Red>255</Red>
+      <Green>255</Green>
+      <Blue>255</Blue>
+    </Color>     
+  </Common>
+  <Visor>
+    <Color>
+      <ID>0</ID>
+      <Display_Name>default</Display_Name>
+      <Tertiary r="0" g="1" b="48" />
+      <Quaternary r="0" g="132" b="255" />
+    </Color>
+    <Color>
+      <ID>1</ID>
+      <Display_Name>visor2</Display_Name>
+      <Tertiary r="255" g="0" b="0" />
+      <Quaternary r="137" g="14" b="0" />
+    </Color>
+    <Color>
+      <ID>2</ID>
+      <Display_Name>visor3</Display_Name>
+      <Tertiary r="255" g="255" b="255" />
+      <Quaternary r="114" g="114" b="114" />
+    </Color>
+    <Color>
+      <ID>3</ID>
+      <Display_Name>visor4</Display_Name>
+      <Tertiary r="55" g="55" b="55" />
+      <Quaternary r="0" g="0" b="0" />
+    </Color>
+    <Color>
+      <ID>4</ID>
+      <Display_Name>visor5</Display_Name>
+      <Tertiary r="0" g="81" b="255" />
+      <Quaternary r="0" g="255" b="169" />
+    </Color>
+    <Color>
+      <ID>5</ID>
+      <Display_Name>visor6</Display_Name>
+      <Tertiary r="0" g="7" b="30" />
+      <Quaternary r="255" g="18" b="0" />
+    </Color>
+    <Color>
+      <ID>6</ID>
+      <Display_Name>visor7</Display_Name>
+      <Tertiary r="220" g="0" b="220" />
+      <Quaternary r="26" g="182" b="182" />
+    </Color>
+    <Color>
+      <ID>7</ID>
+      <Display_Name>visor8</Display_Name>
+      <Tertiary r="16" g="23" b="94" />
+      <Quaternary r="0" g="224" b="47" />
+    </Color>
+    <Color>
+      <ID>8</ID>
+      <Display_Name>visor9</Display_Name>
+      <Tertiary r="186" g="92" b="30" />
+      <Quaternary r="99" g="45" b="21" />
+    </Color>
+    <Color>
+      <ID>9</ID>
+      <Display_Name>wetwork</Display_Name>
+      <Tertiary r="0" g="132" b="255" />
+      <Quaternary r="255" g="36" b="0" />
+    </Color>
+    <Color>
+      <ID>10</ID>
+      <Display_Name>operator</Display_Name>
+      <Tertiary r="239" g="67" b="77" />
+      <Quaternary r="81" g="0" b="255" />
+    </Color>
+    <Color>
+      <ID>11</ID>
+      <Display_Name>pioneer</Display_Name>
+      <Tertiary r="119" g="241" b="255" />
+      <Quaternary r="76" g="139" b="239" />
+    </Color>
+    <Color>
+      <ID>12</ID>
+      <Display_Name>pathfinder</Display_Name>
+      <Tertiary r="0" g="255" b="76" />
+      <Quaternary r="255" g="27" b="0" />
+    </Color>
+    <Color>
+      <ID>13</ID>
+      <Display_Name>engineer</Display_Name>
+      <Tertiary r="178" g="66" b="230" />
+      <Quaternary r="0" g="97" b="157" />
+    </Color>
+    <Color>
+      <ID>14</ID>
+      <Display_Name>stalker</Display_Name>
+      <Tertiary r="255" g="255" b="12" />
+      <Quaternary r="51" g="51" b="51" />
+    </Color>
+    <Color>
+      <ID>15</ID>
+      <Display_Name>roque</Display_Name>
+      <Tertiary r="255" g="25" b="0" />
+      <Quaternary r="62" g="66" b="135" />
+    </Color>
+    <Color>
+      <ID>16</ID>
+      <Display_Name>tracker</Display_Name>
+      <Tertiary r="76" g="0" b="173" />
+      <Quaternary r="44" g="0" b="166" />
+    </Color>
+  </Visor>
+</Colors>

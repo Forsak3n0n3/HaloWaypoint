@@ -1,0 +1,79 @@
+﻿<root>
+  <row>
+    <panel name="barracks" condition="xbox_live_gold">
+      <xui>ww_barracks</xui>
+      <target>h4_barracks</target>
+    </panel>
+    <column condition="xbox_live_gold">
+      <panel name="waypoint_career">
+        <xui>ww_waypoint_career</xui>
+        <target>career</target>
+      </panel>
+      <panel name="halo4_intel">
+        <xui>ww_h4_intel</xui>
+        <target>nav://Portal@halo4intel</target>
+      </panel>
+      <panel name="play_halo">
+        <xui>ww_playhalo</xui>
+        <target>play_halo</target>
+      </panel>
+    </column>
+    <panel name="player_card" condition="xbox_live_gold">
+      <xui>h4_service_record</xui>
+      <target>h4_service_record</target>
+    </panel>
+    <column condition="xbox_live_gold">
+      <panel name="whats_new">
+        <xui>ww_whats_new</xui>
+        <target>featured_articles</target>
+      </panel>
+      <panel name="halo4promo_spartanops">
+        <xui>ww_halo4banner</xui>
+        <target>h4_promo</target>
+      </panel>
+    </column>
+    <column condition="xbox_live_gold">
+      <panel name="portal_featured">
+        <xui>ww_portal_featured</xui>
+        <target>portal_featured</target>
+      </panel>
+      <panel name="advertisement">
+        <xui>ww_advertisement</xui>
+        <target>advertisement</target>
+      </panel>
+      <panel name="store">
+        <xui>ww_store</xui>
+        <target>nav://Portal@store?panels=full</target>
+      </panel>
+    </column>
+    <column condition="xbox_live_silver">
+      <panel name="whats_new_silver">
+        <xui>ww_whats_new_silver</xui>
+        <target>silver_article</target>
+      </panel>
+      <panel name="halo4promo_spartanops">
+        <xui>ww_silver_advertisement</xui>
+        <target>silver_advertisement</target>
+      </panel>
+    </column>
+    <panel name="fud" condition="midnight_lce">
+      <xui>ww_h4_fud</xui>
+      <target>h4_fud</target>
+    </panel>
+    <column condition="xbox_live_gold">
+      <panel name="universe">
+        <xui>ww_universe</xui>
+        <target>nav://Portal@theuniverse?panels=full</target>
+      </panel>
+      <panel name="community">
+        <xui>ww_community</xui>
+        <target>nav://Portal@community?panels=full</target>
+      </panel>
+      <panel name="games">
+        <xui>ww_games</xui>
+        <target>nav://Portal@games?panels=full</target>
+      </panel>
+    </column>
+  </row>
+  <initialPanel>whats_new</initialPanel>
+</root>

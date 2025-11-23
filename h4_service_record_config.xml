@@ -1,0 +1,49 @@
+<root>
+  <row>
+    <column>
+      <panel name="Challenges">
+        <xui>h4_challenges</xui>
+        <target>h4_challenges</target>
+      </panel>
+      <panel name="Classified">
+        <xui>h4_classified</xui>
+        <target>h4_classified</target>
+      </panel>
+    </column>
+    <column>
+      <panel name="Barracks">
+        <xui>h4_barracks</xui>
+        <target>h4_barracks</target>
+      </panel>
+      <panel name="Game History">
+        <xui>h4_game_history</xui>
+        <target>h4_game_history_all</target>
+      </panel>
+    </column>
+    <panel name="Summary">
+      <xui>h4_summary</xui>
+      <target>h4_summary</target>
+    </panel>
+    <column>
+      <panel name="War Games">
+        <xui>h4_war_games</xui>
+      </panel>
+      <panel name="Spartan Ops Data">
+        <xui>h4_spartan_ops_data</xui>
+        <target>h4_spartan_ops</target>
+      </panel>
+    </column>
+    <column>
+      <panel name="Campaign">
+        <xui>h4_campaign</xui>
+        <target>h4_campaign</target>
+      </panel>
+      <panel name="Spartan Ops Latest">
+        <xui>h4_spartan_ops_latest</xui>
+        <target>current_spartanops_video</target>
+      </panel>
+    </column>
+  </row>
+  <initialPanel>Summary</initialPanel>
+</root>
+

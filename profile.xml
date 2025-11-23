@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<profile>
+  <Gamertag>cocopjojo</Gamertag>
+  <ServiceTag>CCCP</ServiceTag>
+  <Milestone>51</Milestone>
+  <ChosenStatLabel>BPR</ChosenStatLabel>
+  <ChosenStatValue>42</ChosenStatValue>
+  <RankText>Hero</RankText>
+  <CurrentExperience>25</CurrentExperience>
+  <NextExperience>100</NextExperience>
+  <images>
+    <image type="background">
+      <url></url>
+    </image>
+    <image type="emblem">
+      <url>/Stats/emblem.ashx?s=120&0=3&1=19&2=12&3=21&fi=16&bi=44&fl=1&m=3</url>
+    </image>
+    <image type="milestone">
+      <url>file://game:\CA\images\medals\328.png</url>
+    </image>
+    <image type="rank_icon">
+      <url>/images/reachstats/grades/med/11.png</url>
+    </image>
+    <image type="spartan">
+      <url>/stats/reach/playermodel.ashx?rpis=8REh5jpzrorIyRryYhr7eFrGp5gMlxDrFSOPHCwvYNk%3d</url>
+    </image>
+  </images>
+</profile>

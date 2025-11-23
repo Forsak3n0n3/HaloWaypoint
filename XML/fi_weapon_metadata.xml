@@ -1,0 +1,80 @@
+<root>
+  <metadata>
+    <stats>
+      <weapons>
+  <!-- Weapon Name and Descriptions Mapped to the ID from the service call-->
+        <weaponlist>
+          <!-- the local configuration -->
+          <_locDefinition>
+            <_locTag _locAttrData="officialName,display,desc">weapon</_locTag>
+          </_locDefinition>
+          <weapon _locID="reach_weapon_0" id="0" officialName="Tuntematon tapahtuma" display="Tuntematon tapahtuma" desc="Nämä eivät ole etsimäsi tilastot."/>
+          <!-- Used for everything considered "legacy" as well-->
+          <weapon _locID="reach_weapon_1" id="1" officialName="Vartijat" display="Vartija" desc="Vartijoiden tappama, jälleen kerran."/>
+          <weapon _locID="reach_weapon_2" id="2" officialName="Salainen" display="Salainen" desc="Kaikilla on salaisuutensa."/>
+          <weapon _locID="reach_weapon_3" id="3" officialName="Tekoälyitsemurha" display="Tekoälyitsemurha" desc="Et taidakaan olla kovin fiksu, vai mitä?"/>
+          <weapon _locID="reach_weapon_4" id="4" officialName="Magnum – M6G" display="Magnum" desc="UNSC-henkilöstön vakiotuliase, jonka kestävyys ja luotettavuus tekevät siitä erittäin suositun. Useissa malleissa on heijastusnäyttöön linkitetty KFA-2 x2 -tähtäin."/>
+          <weapon _locID="reach_weapon_5" id="5" officialName="Rynnäkkökivääri – MA37 ICWS" display="Rynnäkkökivääri" desc="Täysautomaattinen kaasukivääri, joka pystyy jatkuvaan tulitukseen. Se on tarkimmillaan käytettäessä lyhyitä, hallittuja purskeita. Vaarallisen tehokas lähietäisyydellä."/>
+          <weapon _locID="reach_weapon_6" id="6" officialName="DMR – M392" display="DMR" desc="Vaikka se oli laajemmassa käytössä koko UNSC:ssä ennen vuotta 2548, BR55 on korvannut sen käytössä kaikissa muissa aselajeissa maavoimia lukuun ottamatta."/>
+          <weapon _locID="reach_weapon_7" id="7" officialName="Haulikko – M45 TS" display="Haulikko" desc="Tätä erikoisasetta käytetään missä tahansa tilanteessa, jossa taistelualue on rajallinen, liiallinen tuho ei ole toivottavaa mutta suurin mahdollinen pysäytysteho tarvitaan."/>
+          <weapon _locID="reach_weapon_8" id="8" officialName="Tarkkuuskivääri – SRS99" display="Tarkkuuskivääri" desc="Maavoimat otti SRS:n käyttöön ensimmäisen kerran vuonna 2460. SRS99:n modulaarisuuden ja valmistajan jatkuvan tuen ansiosta kaikki aselajit ottivat SRS99:n käyttöön vuonna 2521."/>
+          <weapon _locID="reach_weapon_9" id="9" officialName="Raketinheitin – M41 SSR" display="Raketinheitin" desc="M41 pystyy ampumaan kaksi muotoiltua räjähtävää 102 mm:n M19 SSM -ammusta kerralla jalkaväkeä ja ajoneuvoja kohti – yleensä tyydyttävin tuloksin."/>
+          <weapon _locID="reach_weapon_10" id="10" officialName="Spartalaislaser – WAV M6 GGNR" display="Spartalaislaser" desc="Suunnattu energia-ase. Sen akkua säästävä rakenne edellyttää, että käyttäjän on merkittävä kohteensa lyhyen latausviiveen aikana. Zoomattu tähtäin auttaa tähtäämisessä. Se on hidas mutta yksi UNSC:n arsenaalin tehokkaimmista kannettavista aseista."/>
+          <weapon _locID="reach_weapon_11" id="11" officialName="Sirpalekranaatti – M9 HE-DP" display="Sirpalekranaatti" desc="UNSC:n standardisirpalekranaatti."/>
+          <weapon _locID="reach_weapon_12" id="12" officialName="Kranaatinheitin – M319 IGL" display="Kranaatinheitin" desc="M319:stä on yksinkertaisuutensa, kestävyytensä ja tulivoimansa ansiosta tullut UNSC:n maavoimien peruskalustoa sen virallisesta vuonna 2263 tehdystä käyttöönotosta lähtien."/>
+          <weapon _locID="reach_weapon_13" id="13" officialName="Plasmapistooli – T-25 DEP" display="Plasmapistooli" desc="Tällä pienellä, suunnatulla energia-aseella on kaksi ampumatilaa: puoliautomaattinen suora tila ja puoliohjattu vaikutusaluetila. Toissijainen vaikutusaluetila pienentää akun kestoa merkittävästi."/>
+          <weapon _locID="reach_weapon_14" id="14" officialName="Neulapyssy – T-33 GML" display="Neulapyssy" desc="Ampuu epätavallisia ammuksia, jotka ovat erittäin pitkiä ja teräviä – tästä tulee nimi neulapyssy. Ammuksia ohjaa tuntematon mekanismi, ja ne räjähtävät muutamia sekunteja pehmeään kudokseen uppoamisen jälkeen."/>
+          <weapon _locID="reach_weapon_15" id="15" officialName="Plasmakivääri – T-25 DER" display="Plasmakivääri" desc="Covenantin joukkojen suosima tavallinen, kevyt plasma-ase."/>
+          <weapon _locID="reach_weapon_16" id="16" officialName="Plasmatoistinkivääri – T-51 DER/I" display="Plasmatoistinkivääri" desc="Tätä asetta on kohdattu vasta viime aikoina ja vain hyvin rajoitetusti. Todennäköisesti se on joko uusi lisä Covenantin arsenaaliin tai aselajikohtainen ase."/>
+          <weapon _locID="reach_weapon_17" id="17" officialName="Neulakivääri – T-31-kivääri" display="Neulakivääri" desc="Ammukset liikkuvat nopeammin ja suoremmin kuin tavallisessa neulapyssyssä mutta räjähtävät edelleen muutamia sekunteja pehmeään kudokseen uppoamisen jälkeen."/>
+          <weapon _locID="reach_weapon_18" id="18" officialName="Piikkikivääri – T-25-karbiini" display="Piikkikivääri" desc="Brutet suosivat tätä 48 piikkiä lipasta kohden sisältävää säälimätöntä ja vaarallista kivääriä, joka perustuu heidän alkuperäiseen Covenantin aikaa edeltävään tekniikkansa."/>
+          <weapon _locID="reach_weapon_19" id="19" officialName="Plasmanheitin – T-52 GML/E" display="Plasmanheitin" desc="Tämä järjestelmä pystyy ampumaan ja ohjaamaan jopa neljä superkuumaa plasmapulttia yhteen kohteeseen. Pultit jatkavat kohteensa jäljittämistä operaattorin kuoleman jälkeenkin."/>
+          <weapon _locID="reach_weapon_20" id="20" officialName="Painovoimaleka – T-2 EW/H" display="Painovoimaleka" desc="Päässä sijaitseva kenttägeneraattori lähettää kineettistä pulssia (kantama noin 4,5 metriä). Sen tarkkaa toimintamekanismia tutkitaan parhaillaan."/>
+          <weapon _locID="reach_weapon_21" id="21" officialName="Energiamiekka – T-1 EW/S" display="Energiamiekka" desc="Tämä ase muodostuu kahvasta, joka sisältää energian varastoinnin/muodostamisen laitteen ja teräprojektorin, sekä aktivoituna terästä, joka muodostuu energiakentän stabiloimasta plasmasta."/>
+          <weapon _locID="reach_weapon_22" id="22" officialName="Plasmakranaatti – T-1 AP-G" display="Plasmakranaatti" desc="Erittäin räjähdysvoimainen Covenantin kranaatti, jolla on vaarallinen kiinnittymisominaisuus."/>
+          <weapon _locID="reach_weapon_23" id="23" officialName="Iskukivääri – T-50 DER/H" display="Iskukivääri" desc="Tämä pienen lippaan ja suuren vaikutusalueen ase on erittäin tehokas ajoneuvojen kaatamisessa."/>
+          <weapon _locID="reach_weapon_24" id="24" officialName="Ghost – T-32 RAV" display="Ghost" desc="Tämä tyypillinen Covenantin maahyökkäys- ja tiedusteluajoneuvo on aseistettu kahdella nopeaan tulitukseen pystyvällä plasmatykillä."/>
+          <weapon _locID="reach_weapon_25" id="25" officialName="Revenant – T-32 RAV" display="Revenant" desc="Kevyt panssaroitu liikkuva tykki. Tämä avonainen ajoneuvo tarjoaa sen miehistölle vain vähän suojaa."/>
+          <weapon _locID="reach_weapon_26" id="26" officialName="Revenant – Type-32 RAV (ampuja)" display="Revenantin matkustaja" desc="Revenantin plasmamörssäri on nopeampi mutta tehottomampi kuin sen T-26-vastine."/>
+          <weapon _locID="reach_weapon_27" id="27" officialName="Wraith – T-26 AGC (kuljettaja)" display="Wraith" desc="Wraith-rynnäkköasevaunu on Covenantin käyttämä ensisijainen panssaroitu taisteluajoneuvo. Se on pyöreämuotoinen ja paksusti panssaroitu mutta samalla yllättävän ketterä."/>
+          <weapon _locID="reach_weapon_28" id="28" officialName="Wraith – T-26 AGC (ampuja)" display="Wraithin ampuja" desc="Monissa mallin 2549 jälkeisissä Wraitheissa on laajennettu miehistöalue, jossa on rengaskiinnitetty Type-52 DESW."/>
+          <weapon _locID="reach_weapon_29" id="29" officialName="Banshee – T-26 GSA" display="Banshee" desc="Covenantin joukkojen ensisijainen maatukea tarjoava ilma-alus." image="/images/reachstats/weapons/banshee.png"/>
+          <weapon _locID="reach_weapon_30" id="30" officialName="Banshee-pommi – T-26 GSA" display="Banshee-pommi" desc="T-26-ympäristön toissijainen ase latautuu hitaasti, mutta sen suorat osumat ovat erittäin tuhovoimaisia."/>
+          <weapon _locID="reach_weapon_31" id="31" officialName="Seraph – T-31 XMF" display="Seraph" desc="Erinomainen hävittäjä, raskaat suojat ja erittäin ketterä." image="/images/reachstats/weapons/seraph.png"/>
+          <weapon _locID="reach_weapon_32" id="32" officialName="Mongoose – M274 ULATV" display="Mongoose" desc="Tämä on puhtaasti kuljetusajoneuvo. Vaikka se on nopea ja ketterä, siinä ei ole minkäänlaisia puolustus- tai hyökkäysominaisuuksia."/>
+          <weapon _locID="reach_weapon_33" id="33" officialName="Warthog – M12 FAV" display="Warthog" desc="Laajalle levinnyt Warthog – 3 000 kiloa polttoainetta voimanlähteenään käyttävää ballistista polykarbonaattia, titaniumia ja hiilinanoputkea."/>
+          <weapon _locID="reach_weapon_34" id="34" officialName="Warthog – M41 LAAG" display="Warthogin ampuja" desc="Kevyt M41-ilmatorjunta-ase on ulkoista virtalähdettä käyttävä kolmeputkinen kääntyvä konekivääri. Vaikka se on epätarkka suurilla etäisyyksillä, sen läpäisykyky on erinomainen ja tulinopeus suuri."/>
+          <weapon _locID="reach_weapon_35" id="35" officialName="Warthog – M68 ALIM" display="Warthogin Gauss-tykin ampuja" desc="Gauss-tykki on erinomainen ase ajoneuvoja vastaan, mutta se ei ole kovin tehokas jalkaväkijoukkoja vastaan."/>
+          <weapon _locID="reach_weapon_36" id="36" officialName="Warthog – M79 MLRS" display="Warthogin rakettien ampuja" desc="Tällä useiden rakettien laukaisujärjestelmällä on erinomainen liikkumisalue ja valtava teho."/>
+          <weapon _locID="reach_weapon_37" id="37" officialName="Scorpion – M808 MBT" display="Scorpion" desc="UNSC:n ensisijainen taistelutankkien päälinja on edelleen uskomattoman tehokas jopa sodan ollessa näin pitkällä."/>
+          <weapon _locID="reach_weapon_38" id="38" officialName="Scorpion – M247 MMG" display="Scorpionin ampuja" desc="7,62 mm:n M247T peruskonekivääri."/>
+          <weapon _locID="reach_weapon_39" id="39" officialName="Falcon UH-144" display="Falcon" desc="Monissa Falconeissa on eteenpäin suunnatut asealustat."/>
+          <weapon _locID="reach_weapon_40" id="40" officialName="Falcon UH-144" display="Falconin ampuja" desc="Jokaisessa UH-144:ssä on kylkeen kiinnitetyt aseet, jotka on räätälöity ajoneuvon taisteluroolin mukaan."/>
+          <weapon _locID="reach_weapon_41" id="41" officialName="Putoamisvahinko" display="Putoamisvahinko" desc="Aiiiiiiieeeeeeeee!!!"/>
+          <weapon _locID="reach_weapon_42" id="42" officialName="Törmäysvahinko" display="Törmäys" desc="Lakimieheni ottaa sinuun yhteyttä!"/>
+          <weapon _locID="reach_weapon_43" id="43" officialName="Lähitaistelu" display="Lähitaistelu" desc="Ei kasvoihin!"/>
+          <weapon _locID="reach_weapon_44" id="44" officialName="Räjähdys" display="Räjähdys" desc="KA-BAM!"/>
+          <weapon _locID="reach_weapon_45" id="45" officialName="Synttärijuhlaräjähdys" display="Synttärijuhlaräjähdys" desc="Tee toivomus!"/>
+          <weapon _locID="reach_weapon_46" id="46" officialName="Lippu" display="Lippu" desc="Se on dehydratoidun veden vieressä."/>
+          <weapon _locID="reach_weapon_47" id="47" officialName="Pommi – tankkimiina nro 14" display="Pommilähitaistelu" desc="Täten osoitan sinun olevan väärässä."/>
+          <weapon _locID="reach_weapon_48" id="48" officialName="Pommiräjähdys" display="Pommiräjähdys" desc="Joku laittoi meille ansan..."/>
+          <weapon _locID="reach_weapon_49" id="49" officialName="Pallo – kallo" display="Kallopallolähitaistelu" desc="Standardimuotoinen tietovaraston ja sensorijoukon kotelo."/>
+          <weapon _locID="reach_weapon_50" id="50" officialName="Teleportteri" display="Teleporttitappo" desc="Sädetä minut!"/>
+          <weapon _locID="reach_weapon_51" id="51" officialName="Välillinen vahinko" display="Välillinen vahinko" desc="Newtonin kosto!"/>
+          <weapon _locID="reach_weapon_52" id="52" officialName="Haarniskalukitus" display="Haarniskalukitus" desc="Melkoisen tehokas jopa tässä varhaisen prototyypin vaiheessa. Sen sisus on lähes identtinen sen synnyttäneen Cove-varustuksen kanssa."/>
+          <weapon _locID="reach_weapon_53" id="53" officialName="Kohdepaikannin – H-165 FOM" display="Kohdepaikannin" desc="Kun ne ovat saatavilla, tykistötuli ja ilmaiskut ovat uskomattoman tehokkaita."/>
+          <weapon _locID="reach_weapon_54" id="54" officialName="Raskas konekivääri – M247H" display="Konekivääritykki" desc="Spartalainen on tarpeeksi vahva irrottaakseen – tai tarkemmin sanottuna repiäkseen – tykkitornikiinnitetyn konekiväärin kolmijalkaiselta jalustaltaan. Vaikka sen tekeminen irrottaa konekiväärin sen pääammussyötöstä, spartalainen voi käyttää aseessa jäljellä olevia ammuksia ja kylvää tuhoa."/>
+          <weapon _locID="reach_weapon_55" id="55" officialName="Plasmatykki – T-52 DESW" display="Plasmatykki" desc="Type-52 DESW on yleistynyt huomattavasti taistelukentillä sen jälkeen, kun Brutejen osuus Covenantin joukoissa on kasvanut."/>
+          <!-- this is the support weapon plasma turret, mounted or otherwise -->
+          <weapon _locID="reach_weapon_56" id="56" officialName="Salainen" display="Salainen" desc="Salainen"/>
+          <weapon _locID="reach_weapon_57" id="57" officialName="Salainen" display="Salainen" desc="Salainen"/>
+          <weapon _locID="reach_weapon_58" id="58" officialName="Shade – T-26 ASG" display="Shade" desc="Covenantin maajoukot vahvistavat puolustusasemia usein kiinteillä energia-aseiden tykkitorneilla."/>
+          <weapon _locID="reach_weapon_59" id="59" officialName="Sabre – YSS-1000" display="Sabre" desc="Sabre on tehokas ja monipuolinen avaruusaluksen prototyyppi, joka on suunniteltu taisteluun kiertoradalla."/>
+          <weapon _locID="reach_weapon_63" id="63" officialName="Polttopistekivääri – T-52 SAR" display="Polttopistekivääri" desc="Tämän suunnatun energian aseen uskotaan saavan virtansa akusta. Ylikuumenee pitkäaikaisessa käytössä."/>
+          <weapon _locID="reach_weapon_64" id="64" officialName="Polttoainesauvatykki – T-33 LAAW" display="Polttoainesauvatykki" desc="Olkapäältä ammuttava Covenantin ammusase. Sitä käytetään yleensä sekä jalkaväkeä että ajoneuvoja vastaan."/>
+          <weapon _locID="reach_weapon_74" id="74" officialName="Onager – 15 cm:n Mark/2488 1.1GJ MAC" display="Sähkömagneettitykki" desc="Tarvitsen aseen."/>
+        </weaponlist>
+      </weapons>
+    </stats>
+  </metadata>
+</root>
