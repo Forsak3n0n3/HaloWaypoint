@@ -1,0 +1,20 @@
+{
+  "GameManagementFtueTitle": "게임 관리",
+  "GameManagementFtueDescription": "여기서는 예전에 한 게임을 관리하고, 아직 플레이하지 않은 타이틀에 관해 알아볼 수 있습니다.",
+  "SwitchingGamesFtueTitle": "게임 교체 중",
+  "SwitchingGamesFtueDescription": "게임을 탭하면 배경과 화면 아래쪽 탐색 바의 아이콘이 선택된 타이틀에 맞게 바뀝니다.",
+  "SwitchingGamesTapToProceedMessage": "진행하려면 마스터 치프 컬렉션 탭하기",
+  "HomeFtueTitle": "홈",
+  "NewsFtueTitle": "소식",
+  "HomeFtueDescription": "여기서는 게임 업데이트와 다가오는 이벤트에 관해 알아보고, Halo TV 시리즈의 최신 소식을 받아 볼 수 있습니다.",
+  "ProfileFtueSettingsDescription": "여러분의 연락처와 알림 설정, Halo Insider 설정 등을 업데이트하려면 설정으로 이동하세요.",
+  "ProfileFtueInsiderDescription": "지금 가입하여 Halo 프랜차이즈의 현재와 미래를 위한 여러분의 피드백과 의견을 보내주세요.",
+  "ProfileFtueEditProfileDescription": "Halo Waypoint에서 여러분은 Xbox Live 게이머태그와 게이머 사진으로 식별됩니다.",
+  "ProfileFtueViewProfileDescription": "프로필을 개인 설정하여 여러분의 개성을 표현해 보세요!",
+  "Got it": "알았습니다",
+  "SummaryFtueSwipableNavDescription": "메뉴 항목이 화면에 다 표시되지 않으면 왼쪽이나 오른쪽으로 스와이프해서 모든 메뉴 항목을 확인할 수 있습니다.",
+  "SummaryFtueContextualUiDescription": "탐색 바는 선택된 게임에 따라 이용 가능한 요소를 표시해줍니다. 통계, 챌린지, 개인 설정 등이 여기에 표시됩니다!",
+  "FtueWelcomeMessage": "Halo Waypoint에 오신 걸 환영합니다",
+  "Sub Navigation": "보조 탐색",
+  "Contextual UI": "상황별 UI"
+}

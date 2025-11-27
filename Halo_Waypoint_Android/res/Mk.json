@@ -1,0 +1,16 @@
+{
+  "Error.500.StatusText": "500 Error interno del servidor",
+  "Error.500.Title": "Perturbación en el desliespacio.",
+  "Error.500.AlternateTitle": "Conexión cortada. Inicia el protocolo Cole.",
+  "Error.500.Description": "Servicio no disponible actualmente, inténtalo de nuevo más tarde.",
+  "Error.500.TopEngineerFlavorDescription": "Los ingenieros están desplegados.",
+  "Error.404.StatusText": "404 No encontrado",
+  "Error.404.Title": "Contenido no disponible.",
+  "Error.404.AlternateTitle": "Lo sentimos",
+  "Error.404.Description": "Ahora mismo tenemos un problema, inténtalo de nuevo más tarde.",
+  "Error.403.StatusText": "Acceso prohibido",
+  "Error.403.Title": "Acceso restringido",
+  "Error.403.AlternateTitle": "Se requiere una autorización adicional",
+  "Error.403.Description": "No tienes autorización para ver este contenido. Vuelve atrás e inténtalo de nuevo si crees que se trata de un error.",
+  "Alert.NoGameDataFound": "Juega al juego para habilitar el seguimiento de estadísticas y las integraciones durante la partida."
+}

@@ -1,0 +1,16 @@
+{
+  "Error.500.StatusText": "500 内部服务器错误",
+  "Error.500.Title": "跃迁空间中断。",
+  "Error.500.AlternateTitle": "连接被切断。启动科尔协议。",
+  "Error.500.Description": "服务当前不可用，请稍后重试。",
+  "Error.500.TopEngineerFlavorDescription": "工程师正在工作。",
+  "Error.404.StatusText": "404 未找到",
+  "Error.404.Title": "内容不可用。",
+  "Error.404.AlternateTitle": "很抱歉",
+  "Error.404.Description": "我们遇到了问题，请稍后重试。",
+  "Error.403.StatusText": "禁止访问",
+  "Error.403.Title": "限制访问",
+  "Error.403.AlternateTitle": "需要额外权限",
+  "Error.403.Description": "您未获授权查看此内容。如果您认为访问权限有误，请返回重试。",
+  "Alert.NoGameDataFound": "玩游戏之后即可追踪统计数据和集成游戏内功能。"
+}

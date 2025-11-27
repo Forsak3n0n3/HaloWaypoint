@@ -1,0 +1,16 @@
+{
+  "Error.500.StatusText": "500 - fout interne server",
+  "Error.500.Title": "Slipspace-storing.",
+  "Error.500.AlternateTitle": "Verbinding verbroken. Cole-protocol starten.",
+  "Error.500.Description": "De service is momenteel niet beschikbaar. Probeer het later opnieuw.",
+  "Error.500.TopEngineerFlavorDescription": "Onze techneuten zijn ermee bezig.",
+  "Error.404.StatusText": "404 - niet gevonden",
+  "Error.404.Title": "Content niet beschikbaar.",
+  "Error.404.AlternateTitle": "Het spijt ons",
+  "Error.404.Description": "Er is momenteel een probleem. Probeer het later opnieuw.",
+  "Error.403.StatusText": "Geen toegang",
+  "Error.403.Title": "Toegang verboden",
+  "Error.403.AlternateTitle": "Extra toestemming vereist",
+  "Error.403.Description": "Je bent niet bevoegd om deze content te bekijken. Ga terug en probeer het opnieuw als je denkt dat dit een fout is.",
+  "Alert.NoGameDataFound": "Speel de game om het tracken van statistieken en integraties in de game in te schakelen."
+}

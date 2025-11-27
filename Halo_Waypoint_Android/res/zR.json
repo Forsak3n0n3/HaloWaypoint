@@ -1,0 +1,7 @@
+{
+  "Team Paging, viewing {{team}} team": "小队呼叫、查看 {{team}} 小队",
+  "Button: Next Team, {{team}}": "按钮：下一个小队，{{team}}",
+  "Button: Next team, no more teams.": "按钮：下一个小队，没有更多的小队。",
+  "Button: Prev Team, {{team}}": "按钮：上一个小队，{{team}}",
+  "Button: Previous team, no more teams.": "按钮：上一个小队，没有更多的小队。"
+}

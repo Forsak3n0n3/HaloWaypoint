@@ -1,0 +1,16 @@
+{
+  "Error.500.StatusText": "500 wewnętrzny błąd serwera",
+  "Error.500.Title": "Zakłócenie podprzestrzeni.",
+  "Error.500.AlternateTitle": "Połączenie zostało zerwane. Zainicjuj Protokół Cole‘a.",
+  "Error.500.Description": "Usługa jest obecnie niedostępna, spróbuj ponownie później.",
+  "Error.500.TopEngineerFlavorDescription": "Inżynierowie zostali zaatakowani.",
+  "Error.404.StatusText": "404 nie znaleziono",
+  "Error.404.Title": "Zawartość niedostępna.",
+  "Error.404.AlternateTitle": "Przepraszamy",
+  "Error.404.Description": "Wystąpił problem, spróbuj ponownie później.",
+  "Error.403.StatusText": "Odmowa dostępu",
+  "Error.403.Title": "Dostęp ograniczony",
+  "Error.403.AlternateTitle": "Wymagane dodatkowe pozwolenie",
+  "Error.403.Description": "Nie masz upoważnienia do podglądu tej zawartości. Jeśli myślisz, że to błąd, cofnij i spróbuj ponownie.",
+  "Alert.NoGameDataFound": "Zagraj w grę, aby włączyć śledzenie statystyk i integracje w grze."
+}

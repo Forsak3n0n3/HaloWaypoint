@@ -1,0 +1,16 @@
+{
+  "Error.500.StatusText": "Erro Interno do Servidor 500",
+  "Error.500.Title": "Interrupção Interespacial.",
+  "Error.500.AlternateTitle": "Conexão cortada. Acionar Protocolo Cole.",
+  "Error.500.Description": "Serviço indisponível no momento, tente novamente mais tarde.",
+  "Error.500.TopEngineerFlavorDescription": "Os Engineers entraram em contato.",
+  "Error.404.StatusText": "404 Não Encontrado",
+  "Error.404.Title": "Conteúdo indisponível.",
+  "Error.404.AlternateTitle": "Pedimos desculpas",
+  "Error.404.Description": "Estamos enfrentando um problema, tente novamente mais tarde.",
+  "Error.403.StatusText": "Acesso Proibido",
+  "Error.403.Title": "Acesso Restrito",
+  "Error.403.AlternateTitle": "Permissão Adicional Necessária",
+  "Error.403.Description": "Você não tem permissão de visualizar este conteúdo. Se você acredita que isso é um erro, volte e tente novamente.",
+  "Alert.NoGameDataFound": "Jogue para ativar o rastreamento de estatísticas e integrações no jogo."
+}

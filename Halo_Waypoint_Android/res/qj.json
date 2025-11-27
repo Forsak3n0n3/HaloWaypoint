@@ -1,0 +1,20 @@
+{
+  "GameManagementFtueTitle": "ゲーム管理",
+  "GameManagementFtueDescription": "ここでは、過去にプレイしたゲームを管理できます。また、まだプレイしていないタイトルの情報を入手できます。",
+  "SwitchingGamesFtueTitle": "ゲームの切り替え",
+  "SwitchingGamesFtueDescription": "ゲームをタップすると、画面の様子が変わります。背景や下部のナビゲーションのアイコンが、選択したタイトルに応じて変化します。",
+  "SwitchingGamesTapToProceedMessage": "タップして Master Chief Collection を続行",
+  "HomeFtueTitle": "ホーム",
+  "NewsFtueTitle": "ニュース",
+  "HomeFtueDescription": "ここでは、ゲームのアップデートや今後のイベントについて知ることができます。また、Halo TV シリーズの最新情報を入手できます。",
+  "ProfileFtueSettingsDescription": "連絡先情報、通知設定、Halo Insider 設定などを更新するには、[設定] セクションにアクセスします。",
+  "ProfileFtueInsiderDescription": "今すぐ参加してフィードバックを提供しよう。ご意見は、現在のフランチャイズ構想や Halo の将来を形作るために活用します。",
+  "ProfileFtueEditProfileDescription": "Xbox Live ゲーマータグと Halo Waypoint 内のゲーマー画像で表示されます。",
+  "ProfileFtueViewProfileDescription": "プロフィールをカスタマイズして、自分を表現しましょう!",
+  "Got it": "了解",
+  "SummaryFtueSwipableNavDescription": "メニュー項目が多く画面に収まらない場合は、左右にスワイプしてすべてのメニューを表示します。",
+  "SummaryFtueContextualUiDescription": "選択したゲームに応じて、ナビゲーション バーが更新され、利用可能な機能が反映されます。ここには、統計、チャレンジ、カスタマイズなどがあります。",
+  "FtueWelcomeMessage": "Halo Waypoint へようこそ",
+  "Sub Navigation": "サブ ナビゲーション",
+  "Contextual UI": "コンテキスト UI"
+}

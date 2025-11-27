@@ -1,0 +1,16 @@
+{
+  "Error.500.StatusText": "500 內部伺服器錯誤",
+  "Error.500.Title": "躍遷空間干擾。",
+  "Error.500.AlternateTitle": "連接已經中斷。啟動柯爾規則。",
+  "Error.500.Description": "服務目前無法使用，請稍後再試。",
+  "Error.500.TopEngineerFlavorDescription": "已派遣工程師維修。",
+  "Error.404.StatusText": "404 找不到",
+  "Error.404.Title": "無法取得內容。",
+  "Error.404.AlternateTitle": "很抱歉",
+  "Error.404.Description": "我們遇到了問題，請稍後再試。",
+  "Error.403.StatusText": "禁止存取",
+  "Error.403.Title": "限制存取",
+  "Error.403.AlternateTitle": "需要額外許可",
+  "Error.403.Description": "您未獲授權檢視此內容。若您認為這是錯誤，請返回並再試一次。",
+  "Alert.NoGameDataFound": "進行遊戲，啟用統計資料追蹤和遊戲內整合功能。"
+}

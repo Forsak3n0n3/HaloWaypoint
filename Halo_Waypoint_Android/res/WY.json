@@ -1,0 +1,7 @@
+{
+  "Team Paging, viewing {{team}} team": "Вызов команды, просмотр команды {{team}}",
+  "Button: Next Team, {{team}}": "Кнопка: следующая команда, {{team}}",
+  "Button: Next team, no more teams.": "Кнопка: следующая команда, больше команд нет.",
+  "Button: Prev Team, {{team}}": "Кнопка: предыдущая команда, {{team}}",
+  "Button: Previous team, no more teams.": "Кнопка: предыдущая команда, больше команд нет."
+}

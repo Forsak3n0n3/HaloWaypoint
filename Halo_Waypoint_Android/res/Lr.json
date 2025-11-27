@@ -1,0 +1,7 @@
+{
+  "Team Paging, viewing {{team}} team": "チームのページ表示、{{team}} チームを表示しています",
+  "Button: Next Team, {{team}}": "ボタン: 次のチーム、{{team}}",
+  "Button: Next team, no more teams.": "ボタン: 次のチーム、これ以上チームはいません。",
+  "Button: Prev Team, {{team}}": "ボタン: 前のチーム、{{team}}",
+  "Button: Previous team, no more teams.": "ボタン: 前のチーム、これ以上チームはいません。"
+}

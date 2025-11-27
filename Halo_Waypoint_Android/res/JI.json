@@ -1,0 +1,5246 @@
+{
+  "v": "5.7.7",
+  "fr": 29.9700012207031,
+  "ip": 0,
+  "op": 170.000006924242,
+  "w": 991,
+  "h": 2067,
+  "nm": "_03_Android",
+  "ddd": 0,
+  "assets": [
+    {
+      "id": "image_0",
+      "w": 1000,
+      "h": 1104,
+      "u": "images/",
+      "p": "ftue_img_0.png",
+      "e": 1
+    },
+    {
+      "id": "image_1",
+      "w": 414,
+      "h": 26,
+      "u": "images/",
+      "p": "ftue_img_1.png",
+      "e": 1
+    },
+    {
+      "id": "image_2",
+      "w": 414,
+      "h": 87,
+      "u": "images/",
+      "p": "ftue_img_2.png",
+      "e": 1
+    },
+    {
+      "id": "image_3",
+      "w": 414,
+      "h": 87,
+      "u": "images/",
+      "p": "ftue_img_3.png",
+      "e": 1
+    },
+    {
+      "id": "image_4",
+      "w": 381,
+      "h": 198,
+      "u": "images/",
+      "p": "ftue_img_4.png",
+      "e": 1
+    },
+    {
+      "id": "image_5",
+      "w": 195,
+      "h": 57,
+      "u": "images/",
+      "p": "ftue_img_5.png",
+      "e": 1
+    },
+    {
+      "id": "image_6",
+      "w": 380,
+      "h": 198,
+      "u": "images/",
+      "p": "ftue_img_6.jpg",
+      "e": 1
+    },
+    {
+      "id": "image_7",
+      "w": 380,
+      "h": 198,
+      "u": "images/",
+      "p": "ftue_img_7.jpg",
+      "e": 1
+    },
+    {
+      "id": "image_8",
+      "w": 380,
+      "h": 198,
+      "u": "images/",
+      "p": "ftue_img_8.jpg",
+      "e": 1
+    },
+    {
+      "id": "image_9",
+      "w": 414,
+      "h": 896,
+      "u": "images/",
+      "p": "ftue_img_9.png",
+      "e": 1
+    },
+    {
+      "id": "image_10",
+      "w": 414,
+      "h": 896,
+      "u": "images/",
+      "p": "ftue_img_10.jpg",
+      "e": 1
+    },
+    {
+      "id": "comp_0",
+      "layers": [
+        {
+          "ddd": 0,
+          "ind": 1,
+          "ty": 4,
+          "nm": "Shape Layer 3",
+          "sr": 1,
+          "ks": {
+            "o": { "a": 0, "k": 70, "ix": 11 },
+            "r": { "a": 0, "k": 0, "ix": 10 },
+            "p": { "a": 0, "k": [201.5, 199.5, 0], "ix": 2, "l": 2 },
+            "a": { "a": 0, "k": [1.5, -0.5, 0], "ix": 1, "l": 2 },
+            "s": {
+              "a": 1,
+              "k": [
+                {
+                  "i": { "x": [0.667, 0.667, 0.667], "y": [1, 1, 1] },
+                  "o": { "x": [0.333, 0.333, 0.333], "y": [0, 0, 0] },
+                  "t": 0,
+                  "s": [77, 77, 100]
+                },
+                {
+                  "i": { "x": [0.667, 0.667, 0.667], "y": [1, 1, 1] },
+                  "o": { "x": [0.333, 0.333, 0.333], "y": [0, 0, 0] },
+                  "t": 14,
+                  "s": [59, 59, 100]
+                },
+                {
+                  "i": { "x": [0.667, 0.667, 0.667], "y": [1, 1, 1] },
+                  "o": { "x": [0.333, 0.333, 0.333], "y": [0, 0, 0] },
+                  "t": 16,
+                  "s": [59, 59, 100]
+                },
+                { "t": 35.0000014255792, "s": [77, 77, 100] }
+              ],
+              "ix": 6,
+              "l": 2
+            }
+          },
+          "ao": 0,
+          "shapes": [
+            {
+              "ty": "gr",
+              "it": [
+                {
+                  "ind": 0,
+                  "ty": "sh",
+                  "ix": 1,
+                  "ks": {
+                    "a": 0,
+                    "k": {
+                      "i": [
+                        [76.491, 0],
+                        [0, -76.491],
+                        [-76.491, 0],
+                        [0, 76.491]
+                      ],
+                      "o": [
+                        [-76.491, 0],
+                        [0, 76.491],
+                        [76.491, 0],
+                        [0, -76.491]
+                      ],
+                      "v": [
+                        [0, -138.5],
+                        [-138.5, 0],
+                        [0, 138.5],
+                        [138.5, 0]
+                      ],
+                      "c": true
+                    },
+                    "ix": 2
+                  },
+                  "nm": "Path 1",
+                  "mn": "ADBE Vector Shape - Group",
+                  "hd": false
+                },
+                {
+                  "ty": "fl",
+                  "c": {
+                    "a": 0,
+                    "k": [1, 0.994771261776, 0.997385241939, 1],
+                    "ix": 4
+                  },
+                  "o": { "a": 0, "k": 100, "ix": 5 },
+                  "r": 1,
+                  "bm": 0,
+                  "nm": "Fill 1",
+                  "mn": "ADBE Vector Graphic - Fill",
+                  "hd": false
+                },
+                {
+                  "ty": "tr",
+                  "p": { "a": 0, "k": [1.5, -0.5], "ix": 2 },
+                  "a": { "a": 0, "k": [0, 0], "ix": 1 },
+                  "s": { "a": 0, "k": [100, 100], "ix": 3 },
+                  "r": { "a": 0, "k": 0, "ix": 6 },
+                  "o": { "a": 0, "k": 100, "ix": 7 },
+                  "sk": { "a": 0, "k": 0, "ix": 4 },
+                  "sa": { "a": 0, "k": 0, "ix": 5 },
+                  "nm": "Transform"
+                }
+              ],
+              "nm": "Ellipse 1",
+              "np": 3,
+              "cix": 2,
+              "bm": 0,
+              "ix": 1,
+              "mn": "ADBE Vector Group",
+              "hd": false
+            }
+          ],
+          "ip": 0,
+          "op": 624.000025416041,
+          "st": 0,
+          "bm": 0
+        },
+        {
+          "ddd": 0,
+          "ind": 2,
+          "ty": 4,
+          "nm": "Shape Layer 2",
+          "sr": 1,
+          "ks": {
+            "o": { "a": 0, "k": 70, "ix": 11 },
+            "r": { "a": 0, "k": 0, "ix": 10 },
+            "p": { "a": 0, "k": [201.5, 199.5, 0], "ix": 2, "l": 2 },
+            "a": { "a": 0, "k": [1.5, -0.5, 0], "ix": 1, "l": 2 },
+            "s": { "a": 0, "k": [100, 100, 100], "ix": 6, "l": 2 }
+          },
+          "ao": 0,
+          "shapes": [
+            {
+              "ty": "gr",
+              "it": [
+                {
+                  "ind": 0,
+                  "ty": "sh",
+                  "ix": 1,
+                  "ks": {
+                    "a": 0,
+                    "k": {
+                      "i": [
+                        [76.491, 0],
+                        [0, -76.491],
+                        [-76.491, 0],
+                        [0, 76.491]
+                      ],
+                      "o": [
+                        [-76.491, 0],
+                        [0, 76.491],
+                        [76.491, 0],
+                        [0, -76.491]
+                      ],
+                      "v": [
+                        [0, -138.5],
+                        [-138.5, 0],
+                        [0, 138.5],
+                        [138.5, 0]
+                      ],
+                      "c": true
+                    },
+                    "ix": 2
+                  },
+                  "nm": "Path 1",
+                  "mn": "ADBE Vector Shape - Group",
+                  "hd": false
+                },
+                {
+                  "ty": "fl",
+                  "c": {
+                    "a": 0,
+                    "k": [1, 0.994771261776, 0.997385241939, 1],
+                    "ix": 4
+                  },
+                  "o": { "a": 0, "k": 100, "ix": 5 },
+                  "r": 1,
+                  "bm": 0,
+                  "nm": "Fill 1",
+                  "mn": "ADBE Vector Graphic - Fill",
+                  "hd": false
+                },
+                {
+                  "ty": "tr",
+                  "p": { "a": 0, "k": [1.5, -0.5], "ix": 2 },
+                  "a": { "a": 0, "k": [0, 0], "ix": 1 },
+                  "s": { "a": 0, "k": [100, 100], "ix": 3 },
+                  "r": { "a": 0, "k": 0, "ix": 6 },
+                  "o": { "a": 0, "k": 100, "ix": 7 },
+                  "sk": { "a": 0, "k": 0, "ix": 4 },
+                  "sa": { "a": 0, "k": 0, "ix": 5 },
+                  "nm": "Transform"
+                }
+              ],
+              "nm": "Ellipse 1",
+              "np": 3,
+              "cix": 2,
+              "bm": 0,
+              "ix": 1,
+              "mn": "ADBE Vector Group",
+              "hd": false
+            }
+          ],
+          "ip": 0,
+          "op": 624.000025416041,
+          "st": 0,
+          "bm": 0
+        },
+        {
+          "ddd": 0,
+          "ind": 3,
+          "ty": 4,
+          "nm": "Shape Layer 1",
+          "sr": 1,
+          "ks": {
+            "o": { "a": 0, "k": 100, "ix": 11 },
+            "r": { "a": 0, "k": 0, "ix": 10 },
+            "p": { "a": 0, "k": [201.5, 199.5, 0], "ix": 2, "l": 2 },
+            "a": { "a": 0, "k": [1.5, -0.5, 0], "ix": 1, "l": 2 },
+            "s": { "a": 0, "k": [100, 100, 100], "ix": 6, "l": 2 }
+          },
+          "ao": 0,
+          "shapes": [
+            {
+              "ty": "gr",
+              "it": [
+                {
+                  "ind": 0,
+                  "ty": "sh",
+                  "ix": 1,
+                  "ks": {
+                    "a": 0,
+                    "k": {
+                      "i": [
+                        [76.491, 0],
+                        [0, -76.491],
+                        [-76.491, 0],
+                        [0, 76.491]
+                      ],
+                      "o": [
+                        [-76.491, 0],
+                        [0, 76.491],
+                        [76.491, 0],
+                        [0, -76.491]
+                      ],
+                      "v": [
+                        [0, -138.5],
+                        [-138.5, 0],
+                        [0, 138.5],
+                        [138.5, 0]
+                      ],
+                      "c": true
+                    },
+                    "ix": 2
+                  },
+                  "nm": "Path 1",
+                  "mn": "ADBE Vector Shape - Group",
+                  "hd": false
+                },
+                {
+                  "ty": "st",
+                  "c": { "a": 0, "k": [1, 1, 1, 1], "ix": 3 },
+                  "o": { "a": 0, "k": 100, "ix": 4 },
+                  "w": {
+                    "a": 1,
+                    "k": [
+                      {
+                        "i": { "x": [0.667], "y": [1] },
+                        "o": { "x": [0.333], "y": [0] },
+                        "t": 0,
+                        "s": [2]
+                      },
+                      {
+                        "i": { "x": [0.667], "y": [1] },
+                        "o": { "x": [0.333], "y": [0] },
+                        "t": 14,
+                        "s": [23]
+                      },
+                      {
+                        "i": { "x": [0.667], "y": [1] },
+                        "o": { "x": [0.333], "y": [0] },
+                        "t": 16,
+                        "s": [23]
+                      },
+                      { "t": 35.0000014255792, "s": [2] }
+                    ],
+                    "ix": 5
+                  },
+                  "lc": 1,
+                  "lj": 1,
+                  "ml": 4,
+                  "bm": 0,
+                  "nm": "Stroke 1",
+                  "mn": "ADBE Vector Graphic - Stroke",
+                  "hd": false
+                },
+                {
+                  "ty": "tr",
+                  "p": { "a": 0, "k": [1.5, -0.5], "ix": 2 },
+                  "a": { "a": 0, "k": [0, 0], "ix": 1 },
+                  "s": { "a": 0, "k": [100, 100], "ix": 3 },
+                  "r": { "a": 0, "k": 0, "ix": 6 },
+                  "o": { "a": 0, "k": 100, "ix": 7 },
+                  "sk": { "a": 0, "k": 0, "ix": 4 },
+                  "sa": { "a": 0, "k": 0, "ix": 5 },
+                  "nm": "Transform"
+                }
+              ],
+              "nm": "Ellipse 1",
+              "np": 3,
+              "cix": 2,
+              "bm": 0,
+              "ix": 1,
+              "mn": "ADBE Vector Group",
+              "hd": false
+            }
+          ],
+          "ip": 0,
+          "op": 624.000025416041,
+          "st": 0,
+          "bm": 0
+        }
+      ]
+    },
+    {
+      "id": "comp_1",
+      "layers": [
+        {
+          "ddd": 0,
+          "ind": 2,
+          "ty": 4,
+          "nm": "Shape Layer 4",
+          "sr": 1,
+          "ks": {
+            "o": { "a": 0, "k": 100, "ix": 11 },
+            "r": { "a": 0, "k": 0, "ix": 10 },
+            "p": { "a": 0, "k": [199.875, 1377, 0], "ix": 2, "l": 2 },
+            "a": { "a": 0, "k": [0, 0, 0], "ix": 1, "l": 2 },
+            "s": { "a": 0, "k": [99.672, 100, 100], "ix": 6, "l": 2 }
+          },
+          "ao": 0,
+          "shapes": [
+            {
+              "ty": "gr",
+              "it": [
+                {
+                  "ind": 0,
+                  "ty": "sh",
+                  "ix": 1,
+                  "ks": {
+                    "a": 0,
+                    "k": {
+                      "i": [
+                        [0, 0],
+                        [0, 0],
+                        [0, 0],
+                        [0, 0]
+                      ],
+                      "o": [
+                        [0, 0],
+                        [0, 0],
+                        [0, 0],
+                        [0, 0]
+                      ],
+                      "v": [
+                        [189.75, -98.75],
+                        [-189.75, -98.75],
+                        [-189.75, 98.75],
+                        [189.75, 98.75]
+                      ],
+                      "c": true
+                    },
+                    "ix": 2
+                  },
+                  "nm": "Path 1",
+                  "mn": "ADBE Vector Shape - Group",
+                  "hd": false
+                },
+                {
+                  "ty": "st",
+                  "c": { "a": 0, "k": [1, 1, 1, 1], "ix": 3 },
+                  "o": { "a": 0, "k": 100, "ix": 4 },
+                  "w": {
+                    "a": 0,
+                    "k": 0.2,
+                    "ix": 5,
+                    "x": "var $bm_rt;\nvar easingModeAry = [];\nvar functionTypeAry = [];\nvar amplitudeAry = [];\nvar exponentAry = [];\nvar powerAry = [];\nvar oscillationsAry = [];\nvar springinessAry = [];\nvar bouncesAry = [];\nvar bouncinessAry = [];\nfunctionTypeAry[1] = 'Exponent';\nfunctionTypeAry[2] = 'Linear';\nfunctionTypeAry[3] = 'Exponent';\neasingModeAry[1] = 'In';\neasingModeAry[2] = 'Out';\neasingModeAry[3] = 'In';\namplitudeAry[1] = '1';\namplitudeAry[2] = '1';\namplitudeAry[3] = '1';\npowerAry[1] = '2';\npowerAry[2] = '2';\npowerAry[3] = '2';\nexponentAry[1] = '7';\nexponentAry[2] = '2';\nexponentAry[3] = '7';\noscillationsAry[1] = '3';\noscillationsAry[2] = '3';\noscillationsAry[3] = '3';\nspringinessAry[1] = '3';\nspringinessAry[2] = '3';\nspringinessAry[3] = '3';\nbouncesAry[1] = '3';\nbouncesAry[2] = '3';\nbouncesAry[3] = '3';\nbouncinessAry[1] = '2';\nbouncinessAry[2] = '2';\nbouncinessAry[3] = '2';\nvar floatE = 2.718281828459045;\nvar floatEpsilon = 0.0001;\nfunction easeInCore(functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness) {\n    switch (functionType) {\n    case 'Linear':\n        return nTime;\n        break;\n    case 'Circle':\n        return $bm_mul(-1, $bm_sub(Math.sqrt($bm_sub(1, $bm_mul(nTime, nTime))), 1));\n        break;\n    case 'Back':\n        return $bm_sub($bm_mul($bm_mul(nTime, nTime), nTime), $bm_mul($bm_mul(nTime, amplitude), Math.sin($bm_mul(nTime, Math.PI))));\n        break;\n    case 'Exponent':\n        return $bm_div($bm_sub(Math.pow(floatE, $bm_mul(exponent, nTime)), 1), $bm_sub(Math.pow(floatE, exponent), 1));\n        break;\n    case 'Power':\n        var effectivePower = power;\n        return Math.pow(nTime, effectivePower);\n        break;\n    case 'Quadratic':\n        return $bm_mul(nTime, nTime);\n        break;\n    case 'Cubic':\n        return $bm_mul($bm_mul(nTime, nTime), nTime);\n        break;\n    case 'Quartic':\n        return $bm_mul($bm_mul($bm_mul(nTime, nTime), nTime), nTime);\n        break;\n    case 'Quintic':\n        return $bm_mul($bm_mul($bm_mul($bm_mul(nTime, nTime), nTime), nTime), nTime);\n        break;\n    case 'Elastic':\n        var expMod;\n        if (springiness >= -floatEpsilon && springiness <= floatEpsilon) {\n            expMod = nTime;\n        } else {\n            expMod = $bm_div($bm_sub(Math.pow(floatE, $bm_mul(springiness, nTime)), 1), $bm_sub(Math.pow(floatE, springiness), 1));\n        }\n        return $bm_mul(expMod, Math.sin($bm_mul(nTime, $bm_sum($bm_mul($bm_mul(2, Math.PI), oscillations), $bm_div(Math.PI, 2)))));\n        break;\n    case 'Bounce':\n        var bCount = bounces;\n        if (bounces < 0) {\n            bCount = 0;\n        }\n        var bouncy = bounciness;\n        if (bouncy <= $bm_sum(1, floatEpsilon)) {\n            bouncy = 1.01;\n        }\n        var pow = Math.pow(bouncy, bCount);\n        var oneMinusBounciness = $bm_sub(1, bouncy);\n        var sumOfUnits = $bm_sum($bm_div($bm_sub(1, pow), oneMinusBounciness), $bm_div(pow, 2));\n        var unitAtT = $bm_mul(nTime, sumOfUnits);\n        var bounceAtT = $bm_div(Math.log($bm_sum($bm_mul($bm_neg(unitAtT), $bm_sub(1, bouncy)), 1)), Math.log(bouncy));\n        var start = Math.floor(bounceAtT);\n        var end = $bm_sum(start, 1);\n        var startTime = $bm_div($bm_sub(1, Math.pow(bouncy, start)), $bm_mul(oneMinusBounciness, sumOfUnits));\n        var endTime = $bm_div($bm_sub(1, Math.pow(bouncy, end)), $bm_mul(oneMinusBounciness, sumOfUnits));\n        var fraction = $bm_div($bm_sub(nTime, startTime), $bm_sub(endTime, startTime));\n        var midTime = $bm_div($bm_sum(startTime, endTime), 2);\n        var timeRelativeToPeak = $bm_sub(nTime, midTime);\n        var radius = $bm_sub(midTime, startTime);\n        var am = Math.pow($bm_div(1, bouncy), $bm_sub(bCount, start));\n        return $bm_mul($bm_mul($bm_div($bm_neg(am), $bm_mul(radius, radius)), $bm_sub(timeRelativeToPeak, radius)), $bm_sum(timeRelativeToPeak, radius));\n        break;\n    case 'Sine':\n        return $bm_sub(1, Math.sin($bm_mul($bm_sub(1, nTime), $bm_div(Math.PI, 2))));\n        break;\n    default:\n        return nTime;\n    }\n}\nfunction easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness) {\n    switch (easingMode) {\n    case 'In':\n        return easeInCore(functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness);\n        break;\n    case 'Out':\n        return $bm_sub(1, easeInCore(functionType, $bm_sub(1, nTime), amplitude, exponent, power, oscillations, springiness, bounces, bounciness));\n        break;\n    case 'In + Out':\n        if (nTime < 0.5) {\n            return $bm_mul(easeInCore(functionType, $bm_mul(nTime, 2), amplitude, exponent, power, oscillations, springiness, bounces, bounciness), 0.5);\n        } else {\n            return $bm_sub(1, $bm_mul(easeInCore(functionType, $bm_sub(2, $bm_mul(nTime, 2)), amplitude, exponent, power, oscillations, springiness, bounces, bounciness), 0.5));\n        }\n        break;\n    default:\n        return nTime;\n        break;\n    }\n}\nfunction animate() {\n    var t, d, sX, eX, sY, eY, sZ, eZ;\n    var n = 0;\n    if (numKeys > 0) {\n        n = nearestKey(time).index;\n        if (key(n).time > time) {\n            n--;\n        }\n    }\n    try {\n        var key1 = key(n);\n        var key2 = key($bm_sum(n, 1));\n    } catch (e) {\n        return null;\n    }\n    var dim = 1;\n    try {\n        key(1)[1];\n        dim = 2;\n        key(1)[2];\n        dim = 3;\n    } catch (e) {\n    }\n    t = $bm_sub(time, key1.time);\n    d = $bm_sub(key2.time, key1.time);\n    sX = key1[0];\n    eX = $bm_sub(key2[0], key1[0]);\n    if (dim >= 2) {\n        sY = key1[1];\n        eY = $bm_sub(key2[1], key1[1]);\n        if (dim >= 3) {\n            sZ = key1[2];\n            eZ = $bm_sub(key2[2], key1[2]);\n        }\n    }\n    var functionType = 'Linear';\n    try {\n        functionType = functionTypeAry[n];\n    } catch (e) {\n    }\n    var easingMode = 'Out';\n    try {\n        easingMode = easingModeAry[n];\n    } catch (e) {\n    }\n    var amplitude = 1;\n    try {\n        amplitude = amplitudeAry[n];\n    } catch (e) {\n    }\n    var exponent = 2;\n    try {\n        exponent = exponentAry[n];\n    } catch (e) {\n    }\n    var power = 2;\n    try {\n        power = powerAry[n];\n    } catch (e) {\n    }\n    var oscillations = 3;\n    try {\n        oscillations = oscillationsAry[n];\n    } catch (e) {\n    }\n    var springiness = 3;\n    try {\n        springiness = springinessAry[n];\n    } catch (e) {\n    }\n    var bounces = 3;\n    try {\n        bounces = bouncesAry[n];\n    } catch (e) {\n    }\n    var bounciness = 2;\n    try {\n        bounciness = bouncinessAry[n];\n    } catch (e) {\n    }\n    var nTime = $bm_div(t, d);\n    if (time == key1.time || time == key2.time) {\n        return value;\n    } else {\n        var val1 = $bm_sum(sX, $bm_mul(eX, easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness)));\n        switch (dim) {\n        case 1:\n            return val1;\n            break;\n        case 2:\n            var val2 = $bm_sum(sY, $bm_mul(eY, easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness)));\n            return [\n                val1,\n                val2\n            ];\n            break;\n        case 3:\n            var val2 = $bm_sum(sY, $bm_mul(eY, easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness)));\n            var val3 = $bm_sum(sZ, $bm_mul(eZ, easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness)));\n            return [\n                val1,\n                val2,\n                val3\n            ];\n            break;\n        default:\n            return null;\n        }\n    }\n}\n$bm_rt = animate() || value;"
+                  },
+                  "lc": 1,
+                  "lj": 1,
+                  "ml": 4,
+                  "bm": 0,
+                  "nm": "Stroke 1",
+                  "mn": "ADBE Vector Graphic - Stroke",
+                  "hd": false
+                },
+                {
+                  "ty": "tr",
+                  "p": { "a": 0, "k": [0.25, -209.75], "ix": 2 },
+                  "a": { "a": 0, "k": [0, 0], "ix": 1 },
+                  "s": { "a": 0, "k": [100, 100], "ix": 3 },
+                  "r": { "a": 0, "k": 0, "ix": 6 },
+                  "o": { "a": 0, "k": 100, "ix": 7 },
+                  "sk": { "a": 0, "k": 0, "ix": 4 },
+                  "sa": { "a": 0, "k": 0, "ix": 5 },
+                  "nm": "Transform"
+                }
+              ],
+              "nm": "Rectangle 1",
+              "np": 3,
+              "cix": 2,
+              "bm": 0,
+              "ix": 1,
+              "mn": "ADBE Vector Group",
+              "hd": false
+            }
+          ],
+          "ip": -1.00000004073083,
+          "op": 638.000025986273,
+          "st": 14.0000005702317,
+          "bm": 0
+        },
+        {
+          "ddd": 0,
+          "ind": 3,
+          "ty": 4,
+          "nm": "Shape Layer 3",
+          "sr": 1,
+          "ks": {
+            "o": { "a": 0, "k": 100, "ix": 11 },
+            "r": { "a": 0, "k": 0, "ix": 10 },
+            "p": { "a": 0, "k": [199.875, 1167, 0], "ix": 2, "l": 2 },
+            "a": { "a": 0, "k": [0, 0, 0], "ix": 1, "l": 2 },
+            "s": { "a": 0, "k": [99.672, 100, 100], "ix": 6, "l": 2 }
+          },
+          "ao": 0,
+          "shapes": [
+            {
+              "ty": "gr",
+              "it": [
+                {
+                  "ind": 0,
+                  "ty": "sh",
+                  "ix": 1,
+                  "ks": {
+                    "a": 0,
+                    "k": {
+                      "i": [
+                        [0, 0],
+                        [0, 0],
+                        [0, 0],
+                        [0, 0]
+                      ],
+                      "o": [
+                        [0, 0],
+                        [0, 0],
+                        [0, 0],
+                        [0, 0]
+                      ],
+                      "v": [
+                        [189.75, -98.75],
+                        [-189.75, -98.75],
+                        [-189.75, 98.75],
+                        [189.75, 98.75]
+                      ],
+                      "c": true
+                    },
+                    "ix": 2
+                  },
+                  "nm": "Path 1",
+                  "mn": "ADBE Vector Shape - Group",
+                  "hd": false
+                },
+                {
+                  "ty": "st",
+                  "c": { "a": 0, "k": [1, 1, 1, 1], "ix": 3 },
+                  "o": { "a": 0, "k": 100, "ix": 4 },
+                  "w": {
+                    "a": 0,
+                    "k": 0.2,
+                    "ix": 5,
+                    "x": "var $bm_rt;\nvar easingModeAry = [];\nvar functionTypeAry = [];\nvar amplitudeAry = [];\nvar exponentAry = [];\nvar powerAry = [];\nvar oscillationsAry = [];\nvar springinessAry = [];\nvar bouncesAry = [];\nvar bouncinessAry = [];\nfunctionTypeAry[1] = 'Exponent';\nfunctionTypeAry[2] = 'Linear';\nfunctionTypeAry[3] = 'Exponent';\neasingModeAry[1] = 'In';\neasingModeAry[2] = 'Out';\neasingModeAry[3] = 'In';\namplitudeAry[1] = '1';\namplitudeAry[2] = '1';\namplitudeAry[3] = '1';\npowerAry[1] = '2';\npowerAry[2] = '2';\npowerAry[3] = '2';\nexponentAry[1] = '7';\nexponentAry[2] = '2';\nexponentAry[3] = '7';\noscillationsAry[1] = '3';\noscillationsAry[2] = '3';\noscillationsAry[3] = '3';\nspringinessAry[1] = '3';\nspringinessAry[2] = '3';\nspringinessAry[3] = '3';\nbouncesAry[1] = '3';\nbouncesAry[2] = '3';\nbouncesAry[3] = '3';\nbouncinessAry[1] = '2';\nbouncinessAry[2] = '2';\nbouncinessAry[3] = '2';\nvar floatE = 2.718281828459045;\nvar floatEpsilon = 0.0001;\nfunction easeInCore(functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness) {\n    switch (functionType) {\n    case 'Linear':\n        return nTime;\n        break;\n    case 'Circle':\n        return $bm_mul(-1, $bm_sub(Math.sqrt($bm_sub(1, $bm_mul(nTime, nTime))), 1));\n        break;\n    case 'Back':\n        return $bm_sub($bm_mul($bm_mul(nTime, nTime), nTime), $bm_mul($bm_mul(nTime, amplitude), Math.sin($bm_mul(nTime, Math.PI))));\n        break;\n    case 'Exponent':\n        return $bm_div($bm_sub(Math.pow(floatE, $bm_mul(exponent, nTime)), 1), $bm_sub(Math.pow(floatE, exponent), 1));\n        break;\n    case 'Power':\n        var effectivePower = power;\n        return Math.pow(nTime, effectivePower);\n        break;\n    case 'Quadratic':\n        return $bm_mul(nTime, nTime);\n        break;\n    case 'Cubic':\n        return $bm_mul($bm_mul(nTime, nTime), nTime);\n        break;\n    case 'Quartic':\n        return $bm_mul($bm_mul($bm_mul(nTime, nTime), nTime), nTime);\n        break;\n    case 'Quintic':\n        return $bm_mul($bm_mul($bm_mul($bm_mul(nTime, nTime), nTime), nTime), nTime);\n        break;\n    case 'Elastic':\n        var expMod;\n        if (springiness >= -floatEpsilon && springiness <= floatEpsilon) {\n            expMod = nTime;\n        } else {\n            expMod = $bm_div($bm_sub(Math.pow(floatE, $bm_mul(springiness, nTime)), 1), $bm_sub(Math.pow(floatE, springiness), 1));\n        }\n        return $bm_mul(expMod, Math.sin($bm_mul(nTime, $bm_sum($bm_mul($bm_mul(2, Math.PI), oscillations), $bm_div(Math.PI, 2)))));\n        break;\n    case 'Bounce':\n        var bCount = bounces;\n        if (bounces < 0) {\n            bCount = 0;\n        }\n        var bouncy = bounciness;\n        if (bouncy <= $bm_sum(1, floatEpsilon)) {\n            bouncy = 1.01;\n        }\n        var pow = Math.pow(bouncy, bCount);\n        var oneMinusBounciness = $bm_sub(1, bouncy);\n        var sumOfUnits = $bm_sum($bm_div($bm_sub(1, pow), oneMinusBounciness), $bm_div(pow, 2));\n        var unitAtT = $bm_mul(nTime, sumOfUnits);\n        var bounceAtT = $bm_div(Math.log($bm_sum($bm_mul($bm_neg(unitAtT), $bm_sub(1, bouncy)), 1)), Math.log(bouncy));\n        var start = Math.floor(bounceAtT);\n        var end = $bm_sum(start, 1);\n        var startTime = $bm_div($bm_sub(1, Math.pow(bouncy, start)), $bm_mul(oneMinusBounciness, sumOfUnits));\n        var endTime = $bm_div($bm_sub(1, Math.pow(bouncy, end)), $bm_mul(oneMinusBounciness, sumOfUnits));\n        var fraction = $bm_div($bm_sub(nTime, startTime), $bm_sub(endTime, startTime));\n        var midTime = $bm_div($bm_sum(startTime, endTime), 2);\n        var timeRelativeToPeak = $bm_sub(nTime, midTime);\n        var radius = $bm_sub(midTime, startTime);\n        var am = Math.pow($bm_div(1, bouncy), $bm_sub(bCount, start));\n        return $bm_mul($bm_mul($bm_div($bm_neg(am), $bm_mul(radius, radius)), $bm_sub(timeRelativeToPeak, radius)), $bm_sum(timeRelativeToPeak, radius));\n        break;\n    case 'Sine':\n        return $bm_sub(1, Math.sin($bm_mul($bm_sub(1, nTime), $bm_div(Math.PI, 2))));\n        break;\n    default:\n        return nTime;\n    }\n}\nfunction easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness) {\n    switch (easingMode) {\n    case 'In':\n        return easeInCore(functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness);\n        break;\n    case 'Out':\n        return $bm_sub(1, easeInCore(functionType, $bm_sub(1, nTime), amplitude, exponent, power, oscillations, springiness, bounces, bounciness));\n        break;\n    case 'In + Out':\n        if (nTime < 0.5) {\n            return $bm_mul(easeInCore(functionType, $bm_mul(nTime, 2), amplitude, exponent, power, oscillations, springiness, bounces, bounciness), 0.5);\n        } else {\n            return $bm_sub(1, $bm_mul(easeInCore(functionType, $bm_sub(2, $bm_mul(nTime, 2)), amplitude, exponent, power, oscillations, springiness, bounces, bounciness), 0.5));\n        }\n        break;\n    default:\n        return nTime;\n        break;\n    }\n}\nfunction animate() {\n    var t, d, sX, eX, sY, eY, sZ, eZ;\n    var n = 0;\n    if (numKeys > 0) {\n        n = nearestKey(time).index;\n        if (key(n).time > time) {\n            n--;\n        }\n    }\n    try {\n        var key1 = key(n);\n        var key2 = key($bm_sum(n, 1));\n    } catch (e) {\n        return null;\n    }\n    var dim = 1;\n    try {\n        key(1)[1];\n        dim = 2;\n        key(1)[2];\n        dim = 3;\n    } catch (e) {\n    }\n    t = $bm_sub(time, key1.time);\n    d = $bm_sub(key2.time, key1.time);\n    sX = key1[0];\n    eX = $bm_sub(key2[0], key1[0]);\n    if (dim >= 2) {\n        sY = key1[1];\n        eY = $bm_sub(key2[1], key1[1]);\n        if (dim >= 3) {\n            sZ = key1[2];\n            eZ = $bm_sub(key2[2], key1[2]);\n        }\n    }\n    var functionType = 'Linear';\n    try {\n        functionType = functionTypeAry[n];\n    } catch (e) {\n    }\n    var easingMode = 'Out';\n    try {\n        easingMode = easingModeAry[n];\n    } catch (e) {\n    }\n    var amplitude = 1;\n    try {\n        amplitude = amplitudeAry[n];\n    } catch (e) {\n    }\n    var exponent = 2;\n    try {\n        exponent = exponentAry[n];\n    } catch (e) {\n    }\n    var power = 2;\n    try {\n        power = powerAry[n];\n    } catch (e) {\n    }\n    var oscillations = 3;\n    try {\n        oscillations = oscillationsAry[n];\n    } catch (e) {\n    }\n    var springiness = 3;\n    try {\n        springiness = springinessAry[n];\n    } catch (e) {\n    }\n    var bounces = 3;\n    try {\n        bounces = bouncesAry[n];\n    } catch (e) {\n    }\n    var bounciness = 2;\n    try {\n        bounciness = bouncinessAry[n];\n    } catch (e) {\n    }\n    var nTime = $bm_div(t, d);\n    if (time == key1.time || time == key2.time) {\n        return value;\n    } else {\n        var val1 = $bm_sum(sX, $bm_mul(eX, easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness)));\n        switch (dim) {\n        case 1:\n            return val1;\n            break;\n        case 2:\n            var val2 = $bm_sum(sY, $bm_mul(eY, easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness)));\n            return [\n                val1,\n                val2\n            ];\n            break;\n        case 3:\n            var val2 = $bm_sum(sY, $bm_mul(eY, easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness)));\n            var val3 = $bm_sum(sZ, $bm_mul(eZ, easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness)));\n            return [\n                val1,\n                val2,\n                val3\n            ];\n            break;\n        default:\n            return null;\n        }\n    }\n}\n$bm_rt = animate() || value;"
+                  },
+                  "lc": 1,
+                  "lj": 1,
+                  "ml": 4,
+                  "bm": 0,
+                  "nm": "Stroke 1",
+                  "mn": "ADBE Vector Graphic - Stroke",
+                  "hd": false
+                },
+                {
+                  "ty": "tr",
+                  "p": { "a": 0, "k": [0.25, -209.75], "ix": 2 },
+                  "a": { "a": 0, "k": [0, 0], "ix": 1 },
+                  "s": { "a": 0, "k": [100, 100], "ix": 3 },
+                  "r": { "a": 0, "k": 0, "ix": 6 },
+                  "o": { "a": 0, "k": 100, "ix": 7 },
+                  "sk": { "a": 0, "k": 0, "ix": 4 },
+                  "sa": { "a": 0, "k": 0, "ix": 5 },
+                  "nm": "Transform"
+                }
+              ],
+              "nm": "Rectangle 1",
+              "np": 3,
+              "cix": 2,
+              "bm": 0,
+              "ix": 1,
+              "mn": "ADBE Vector Group",
+              "hd": false
+            }
+          ],
+          "ip": -1.00000004073083,
+          "op": 638.000025986273,
+          "st": 14.0000005702317,
+          "bm": 0
+        },
+        {
+          "ddd": 0,
+          "ind": 4,
+          "ty": 4,
+          "nm": "Shape Layer 2",
+          "sr": 1,
+          "ks": {
+            "o": { "a": 0, "k": 100, "ix": 11 },
+            "r": { "a": 0, "k": 0, "ix": 10 },
+            "p": { "a": 0, "k": [199.875, 959, 0], "ix": 2, "l": 2 },
+            "a": { "a": 0, "k": [0, 0, 0], "ix": 1, "l": 2 },
+            "s": { "a": 0, "k": [99.672, 100, 100], "ix": 6, "l": 2 }
+          },
+          "ao": 0,
+          "shapes": [
+            {
+              "ty": "gr",
+              "it": [
+                {
+                  "ind": 0,
+                  "ty": "sh",
+                  "ix": 1,
+                  "ks": {
+                    "a": 0,
+                    "k": {
+                      "i": [
+                        [0, 0],
+                        [0, 0],
+                        [0, 0],
+                        [0, 0]
+                      ],
+                      "o": [
+                        [0, 0],
+                        [0, 0],
+                        [0, 0],
+                        [0, 0]
+                      ],
+                      "v": [
+                        [189.75, -98.75],
+                        [-189.75, -98.75],
+                        [-189.75, 98.75],
+                        [189.75, 98.75]
+                      ],
+                      "c": true
+                    },
+                    "ix": 2
+                  },
+                  "nm": "Path 1",
+                  "mn": "ADBE Vector Shape - Group",
+                  "hd": false
+                },
+                {
+                  "ty": "st",
+                  "c": { "a": 0, "k": [1, 1, 1, 1], "ix": 3 },
+                  "o": { "a": 0, "k": 100, "ix": 4 },
+                  "w": {
+                    "a": 1,
+                    "k": [
+                      {
+                        "i": { "x": [0.833], "y": [0.833] },
+                        "o": { "x": [0.167], "y": [0.167] },
+                        "t": 30,
+                        "s": [0.2]
+                      },
+                      {
+                        "i": { "x": [0.833], "y": [0.833] },
+                        "o": { "x": [0.167], "y": [0.167] },
+                        "t": 57,
+                        "s": [2]
+                      },
+                      {
+                        "i": { "x": [0.833], "y": [0.833] },
+                        "o": { "x": [0.167], "y": [0.167] },
+                        "t": 124,
+                        "s": [2]
+                      },
+                      { "t": 140.000005702317, "s": [0.2] }
+                    ],
+                    "ix": 5
+                  },
+                  "lc": 1,
+                  "lj": 1,
+                  "ml": 4,
+                  "bm": 0,
+                  "nm": "Stroke 1",
+                  "mn": "ADBE Vector Graphic - Stroke",
+                  "hd": false
+                },
+                {
+                  "ty": "tr",
+                  "p": { "a": 0, "k": [0.25, -209.75], "ix": 2 },
+                  "a": { "a": 0, "k": [0, 0], "ix": 1 },
+                  "s": { "a": 0, "k": [100, 100], "ix": 3 },
+                  "r": { "a": 0, "k": 0, "ix": 6 },
+                  "o": { "a": 0, "k": 100, "ix": 7 },
+                  "sk": { "a": 0, "k": 0, "ix": 4 },
+                  "sa": { "a": 0, "k": 0, "ix": 5 },
+                  "nm": "Transform"
+                }
+              ],
+              "nm": "Rectangle 1",
+              "np": 3,
+              "cix": 2,
+              "bm": 0,
+              "ix": 1,
+              "mn": "ADBE Vector Group",
+              "hd": false
+            }
+          ],
+          "ip": -1.00000004073083,
+          "op": 638.000025986273,
+          "st": 14.0000005702317,
+          "bm": 0
+        },
+        {
+          "ddd": 0,
+          "ind": 5,
+          "ty": 4,
+          "nm": "Shape Layer 1",
+          "sr": 1,
+          "ks": {
+            "o": { "a": 0, "k": 100, "ix": 11 },
+            "r": { "a": 0, "k": 0, "ix": 10 },
+            "p": { "a": 0, "k": [199.875, 750, 0], "ix": 2, "l": 2 },
+            "a": { "a": 0, "k": [0, 0, 0], "ix": 1, "l": 2 },
+            "s": { "a": 0, "k": [99.672, 100, 100], "ix": 6, "l": 2 }
+          },
+          "ao": 0,
+          "shapes": [
+            {
+              "ty": "gr",
+              "it": [
+                {
+                  "ind": 0,
+                  "ty": "sh",
+                  "ix": 1,
+                  "ks": {
+                    "a": 0,
+                    "k": {
+                      "i": [
+                        [0, 0],
+                        [0, 0],
+                        [0, 0],
+                        [0, 0]
+                      ],
+                      "o": [
+                        [0, 0],
+                        [0, 0],
+                        [0, 0],
+                        [0, 0]
+                      ],
+                      "v": [
+                        [189.75, -98.75],
+                        [-189.75, -98.75],
+                        [-189.75, 98.75],
+                        [189.75, 98.75]
+                      ],
+                      "c": true
+                    },
+                    "ix": 2
+                  },
+                  "nm": "Path 1",
+                  "mn": "ADBE Vector Shape - Group",
+                  "hd": false
+                },
+                {
+                  "ty": "st",
+                  "c": { "a": 0, "k": [1, 1, 1, 1], "ix": 3 },
+                  "o": { "a": 0, "k": 100, "ix": 4 },
+                  "w": {
+                    "a": 1,
+                    "k": [
+                      {
+                        "i": { "x": [0.833], "y": [0.833] },
+                        "o": { "x": [0.167], "y": [0.167] },
+                        "t": 26,
+                        "s": [2]
+                      },
+                      {
+                        "i": { "x": [0.833], "y": [0.833] },
+                        "o": { "x": [0.167], "y": [0.167] },
+                        "t": 52,
+                        "s": [0.2]
+                      },
+                      {
+                        "i": { "x": [0.833], "y": [0.833] },
+                        "o": { "x": [0.167], "y": [0.167] },
+                        "t": 119,
+                        "s": [0.2]
+                      },
+                      { "t": 147.000005987433, "s": [2] }
+                    ],
+                    "ix": 5
+                  },
+                  "lc": 1,
+                  "lj": 1,
+                  "ml": 4,
+                  "bm": 0,
+                  "nm": "Stroke 1",
+                  "mn": "ADBE Vector Graphic - Stroke",
+                  "hd": false
+                },
+                {
+                  "ty": "tr",
+                  "p": { "a": 0, "k": [0.25, -209.75], "ix": 2 },
+                  "a": { "a": 0, "k": [0, 0], "ix": 1 },
+                  "s": { "a": 0, "k": [100, 100], "ix": 3 },
+                  "r": { "a": 0, "k": 0, "ix": 6 },
+                  "o": { "a": 0, "k": 100, "ix": 7 },
+                  "sk": { "a": 0, "k": 0, "ix": 4 },
+                  "sa": { "a": 0, "k": 0, "ix": 5 },
+                  "nm": "Transform"
+                }
+              ],
+              "nm": "Rectangle 1",
+              "np": 3,
+              "cix": 2,
+              "bm": 0,
+              "ix": 1,
+              "mn": "ADBE Vector Group",
+              "hd": false
+            }
+          ],
+          "ip": 0,
+          "op": 624.000025416041,
+          "st": 0,
+          "bm": 0
+        },
+        {
+          "ddd": 0,
+          "ind": 6,
+          "ty": 2,
+          "nm": "FireTeam_04.png",
+          "cl": "png",
+          "refId": "image_4",
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 1,
+              "k": [
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 24,
+                  "s": [40]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 36,
+                  "s": [40]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 46,
+                  "s": [40]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 138,
+                  "s": [40]
+                },
+                { "t": 148.000006028164, "s": [40] }
+              ],
+              "ix": 11
+            },
+            "r": { "a": 0, "k": 0, "ix": 10 },
+            "p": { "a": 0, "k": [200, 1166, 0], "ix": 2, "l": 2 },
+            "a": { "a": 0, "k": [190.5, 99, 0], "ix": 1, "l": 2 },
+            "s": { "a": 0, "k": [100, 100, 100], "ix": 6, "l": 2 }
+          },
+          "ao": 0,
+          "ip": 0,
+          "op": 624.000025416041,
+          "st": 0,
+          "bm": 0
+        },
+        {
+          "ddd": 0,
+          "ind": 8,
+          "ty": 2,
+          "nm": "Halo_Infinite_Logo_4C_onDark 1.png",
+          "cl": "png",
+          "refId": "image_5",
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 1,
+              "k": [
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 24,
+                  "s": [100]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 36,
+                  "s": [100]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 46,
+                  "s": [100]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 60,
+                  "s": [40]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 127,
+                  "s": [40]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 138,
+                  "s": [100]
+                },
+                { "t": 148.000006028164, "s": [100] }
+              ],
+              "ix": 11
+            },
+            "r": { "a": 0, "k": 0, "ix": 10 },
+            "p": { "a": 0, "k": [200, 550, 0], "ix": 2, "l": 2 },
+            "a": { "a": 0, "k": [97.5, 28.5, 0], "ix": 1, "l": 2 },
+            "s": { "a": 0, "k": [100, 100, 100], "ix": 6, "l": 2 }
+          },
+          "ao": 0,
+          "ip": 0,
+          "op": 624.000025416041,
+          "st": 0,
+          "bm": 0
+        },
+        {
+          "ddd": 0,
+          "ind": 9,
+          "ty": 2,
+          "nm": "Infinite-Box_Art 1.png",
+          "cl": "png",
+          "refId": "image_6",
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 1,
+              "k": [
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 24,
+                  "s": [100]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 36,
+                  "s": [100]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 46,
+                  "s": [100]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 60,
+                  "s": [40]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 127,
+                  "s": [40]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 138,
+                  "s": [100]
+                },
+                { "t": 148.000006028164, "s": [100] }
+              ],
+              "ix": 11
+            },
+            "r": { "a": 0, "k": 0, "ix": 10 },
+            "p": { "a": 0, "k": [200, 541, 0], "ix": 2, "l": 2 },
+            "a": { "a": 0, "k": [190, 99, 0], "ix": 1, "l": 2 },
+            "s": { "a": 0, "k": [100, 100, 100], "ix": 6, "l": 2 }
+          },
+          "ao": 0,
+          "ip": 0,
+          "op": 624.000025416041,
+          "st": 0,
+          "bm": 0
+        },
+        {
+          "ddd": 0,
+          "ind": 10,
+          "ty": 2,
+          "nm": "H5-Cover 3.png",
+          "cl": "png",
+          "refId": "image_7",
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 1,
+              "k": [
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 24,
+                  "s": [40]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 36,
+                  "s": [40]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 46,
+                  "s": [40]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 60,
+                  "s": [100]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 127,
+                  "s": [100]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 138,
+                  "s": [40]
+                },
+                { "t": 148.000006028164, "s": [40] }
+              ],
+              "ix": 11
+            },
+            "r": { "a": 0, "k": 0, "ix": 10 },
+            "p": { "a": 0, "k": [200, 750, 0], "ix": 2, "l": 2 },
+            "a": { "a": 0, "k": [190, 99, 0], "ix": 1, "l": 2 },
+            "s": { "a": 0, "k": [100, 100, 100], "ix": 6, "l": 2 }
+          },
+          "ao": 0,
+          "ip": 0,
+          "op": 624.000025416041,
+          "st": 0,
+          "bm": 0
+        },
+        {
+          "ddd": 0,
+          "ind": 11,
+          "ty": 2,
+          "nm": "ComingSoon_03.png",
+          "cl": "png",
+          "refId": "image_8",
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 1,
+              "k": [
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 24,
+                  "s": [40]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 36,
+                  "s": [40]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 46,
+                  "s": [40]
+                },
+                {
+                  "i": { "x": [0.833], "y": [0.833] },
+                  "o": { "x": [0.167], "y": [0.167] },
+                  "t": 138,
+                  "s": [40]
+                },
+                { "t": 148.000006028164, "s": [40] }
+              ],
+              "ix": 11
+            },
+            "r": { "a": 0, "k": 0, "ix": 10 },
+            "p": { "a": 0, "k": [199, 958, 0], "ix": 2, "l": 2 },
+            "a": { "a": 0, "k": [190, 99, 0], "ix": 1, "l": 2 },
+            "s": { "a": 0, "k": [100, 100, 100], "ix": 6, "l": 2 }
+          },
+          "ao": 0,
+          "ip": 0,
+          "op": 624.000025416041,
+          "st": 0,
+          "bm": 0
+        }
+      ]
+    }
+  ],
+  "fonts": {
+    "list": [
+      {
+        "fName": "Industry-Medium",
+        "fFamily": "Industry",
+        "fStyle": "Medium",
+        "ascent": 72.9995727539062
+      }
+    ]
+  },
+  "layers": [
+    {
+      "ddd": 0,
+      "ind": 1,
+      "ty": 4,
+      "nm": "Shape Layer 4",
+      "sr": 1,
+      "ks": {
+        "o": { "a": 0, "k": 100, "ix": 11 },
+        "r": { "a": 0, "k": 0, "ix": 10 },
+        "p": { "a": 0, "k": [494.5, 1123.5, 0], "ix": 2, "l": 2 },
+        "a": { "a": 0, "k": [0, 0, 0], "ix": 1, "l": 2 },
+        "s": { "a": 0, "k": [100, 100, 100], "ix": 6, "l": 2 }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0, 0],
+                    [0, 0]
+                  ],
+                  "o": [
+                    [0, 0],
+                    [0, 0]
+                  ],
+                  "v": [
+                    [-20, 466],
+                    [18.5, 466]
+                  ],
+                  "c": false
+                },
+                "ix": 2
+              },
+              "nm": "Path 1",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ty": "st",
+              "c": { "a": 0, "k": [1, 1, 1, 1], "ix": 3 },
+              "o": { "a": 0, "k": 100, "ix": 4 },
+              "w": { "a": 0, "k": 2, "ix": 5 },
+              "lc": 1,
+              "lj": 1,
+              "ml": 4,
+              "bm": 0,
+              "nm": "Stroke 1",
+              "mn": "ADBE Vector Graphic - Stroke",
+              "hd": false
+            },
+            {
+              "ty": "fl",
+              "c": { "a": 0, "k": [1, 0, 0, 1], "ix": 4 },
+              "o": { "a": 0, "k": 100, "ix": 5 },
+              "r": 1,
+              "bm": 0,
+              "nm": "Fill 1",
+              "mn": "ADBE Vector Graphic - Fill",
+              "hd": false
+            },
+            {
+              "ty": "tr",
+              "p": { "a": 0, "k": [0, 0], "ix": 2 },
+              "a": { "a": 0, "k": [0, 0], "ix": 1 },
+              "s": { "a": 0, "k": [100, 100], "ix": 3 },
+              "r": { "a": 0, "k": 0, "ix": 6 },
+              "o": { "a": 0, "k": 100, "ix": 7 },
+              "sk": { "a": 0, "k": 0, "ix": 4 },
+              "sa": { "a": 0, "k": 0, "ix": 5 },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Shape 1",
+          "np": 3,
+          "cix": 2,
+          "bm": 0,
+          "ix": 1,
+          "mn": "ADBE Vector Group",
+          "hd": false
+        }
+      ],
+      "ip": 0,
+      "op": 624.000025416041,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 2,
+      "ty": 4,
+      "nm": "Shape Layer 3",
+      "sr": 1,
+      "ks": {
+        "o": { "a": 0, "k": 100, "ix": 11 },
+        "r": { "a": 0, "k": 0, "ix": 10 },
+        "p": { "a": 0, "k": [493.5, 1042, 0], "ix": 2, "l": 2 },
+        "a": { "a": 0, "k": [0, 0, 0], "ix": 1, "l": 2 },
+        "s": { "a": 0, "k": [100, 100, 100], "ix": 6, "l": 2 }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0, 0],
+                    [0, 0]
+                  ],
+                  "o": [
+                    [0, 0],
+                    [0, 0]
+                  ],
+                  "v": [
+                    [-20, 466],
+                    [18.5, 466]
+                  ],
+                  "c": false
+                },
+                "ix": 2
+              },
+              "nm": "Path 1",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ty": "st",
+              "c": { "a": 0, "k": [1, 1, 1, 1], "ix": 3 },
+              "o": { "a": 0, "k": 100, "ix": 4 },
+              "w": { "a": 0, "k": 2, "ix": 5 },
+              "lc": 1,
+              "lj": 1,
+              "ml": 4,
+              "bm": 0,
+              "nm": "Stroke 1",
+              "mn": "ADBE Vector Graphic - Stroke",
+              "hd": false
+            },
+            {
+              "ty": "fl",
+              "c": { "a": 0, "k": [1, 0, 0, 1], "ix": 4 },
+              "o": { "a": 0, "k": 100, "ix": 5 },
+              "r": 1,
+              "bm": 0,
+              "nm": "Fill 1",
+              "mn": "ADBE Vector Graphic - Fill",
+              "hd": false
+            },
+            {
+              "ty": "tr",
+              "p": { "a": 0, "k": [0, 0], "ix": 2 },
+              "a": { "a": 0, "k": [0, 0], "ix": 1 },
+              "s": { "a": 0, "k": [100, 100], "ix": 3 },
+              "r": { "a": 0, "k": 0, "ix": 6 },
+              "o": { "a": 0, "k": 100, "ix": 7 },
+              "sk": { "a": 0, "k": 0, "ix": 4 },
+              "sa": { "a": 0, "k": 0, "ix": 5 },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Shape 1",
+          "np": 3,
+          "cix": 2,
+          "bm": 0,
+          "ix": 1,
+          "mn": "ADBE Vector Group",
+          "hd": false
+        }
+      ],
+      "ip": 0,
+      "op": 624.000025416041,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 3,
+      "ty": 2,
+      "nm": "Untitled-1.png",
+      "cl": "png",
+      "refId": "image_0",
+      "sr": 1,
+      "ks": {
+        "o": { "a": 0, "k": 42, "ix": 11 },
+        "r": { "a": 0, "k": 0, "ix": 10 },
+        "p": { "a": 0, "k": [303.5, 429.5, 0], "ix": 2, "l": 2 },
+        "a": { "a": 0, "k": [500, 552, 0], "ix": 1, "l": 2 },
+        "s": { "a": 0, "k": [496, 496, 100], "ix": 6, "l": 2 }
+      },
+      "ao": 0,
+      "ip": 0,
+      "op": 624.000025416041,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 4,
+      "ty": 5,
+      "nm": "When you tap on a game you have played in the past you’ll notice a number of changes. The background changes, and the icons in the bottom navigation change to the coresponding title you have selected.",
+      "sr": 1,
+      "ks": {
+        "o": { "a": 0, "k": 100, "ix": 11 },
+        "r": { "a": 0, "k": 0, "ix": 10 },
+        "p": { "a": 0, "k": [495.5, 1712.5, 0], "ix": 2, "l": 2 },
+        "a": { "a": 0, "k": [0, 0, 0], "ix": 1, "l": 2 },
+        "s": { "a": 0, "k": [110.6, 110.6, 100], "ix": 6, "l": 2 }
+      },
+      "ao": 0,
+      "t": {
+        "d": {
+          "k": [
+            {
+              "s": {
+                "sz": [419, 155],
+                "ps": [-209.5, -77.5],
+                "s": 17,
+                "f": "Industry-Medium",
+                "t": "WHEN YOU TAP ON A GAME YOU HAVE PLAYED IN THE PAST YOU’LL NOTICE A NUMBER OF CHANGES. THE BACKGROUND CHANGES, AND THE ICONS IN THE BOTTOM NAVIGATION CHANGE TO THE CORESPONDING TITLE YOU HAVE SELECTED.",
+                "ca": 1,
+                "j": 2,
+                "tr": 250,
+                "lh": 20.4000015258789,
+                "ls": 0,
+                "fc": [0.247, 0.247, 0.247]
+              },
+              "t": 0
+            }
+          ]
+        },
+        "p": {},
+        "m": { "g": 1, "a": { "a": 0, "k": [0, 0], "ix": 2 } },
+        "a": []
+      },
+      "ip": 0,
+      "op": 624.000025416041,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 5,
+      "ty": 5,
+      "nm": "SWITCHING GAMES",
+      "sr": 1,
+      "ks": {
+        "o": { "a": 0, "k": 100, "ix": 11 },
+        "r": { "a": 0, "k": 0, "ix": 10 },
+        "p": { "a": 0, "k": [492.695, 1547.051, 0], "ix": 2, "l": 2 },
+        "a": { "a": 0, "k": [-210.305, -11.949, 0], "ix": 1, "l": 2 },
+        "s": { "a": 0, "k": [100, 100, 100], "ix": 6, "l": 2 }
+      },
+      "ao": 0,
+      "t": {
+        "d": {
+          "k": [
+            {
+              "s": {
+                "s": 33.9000015258789,
+                "f": "Industry-Medium",
+                "t": "SWITCHING GAMES",
+                "ca": 1,
+                "j": 1,
+                "tr": 250,
+                "lh": 40.6800018310547,
+                "ls": 0,
+                "fc": [1, 0.997, 0.997]
+              },
+              "t": 0
+            }
+          ]
+        },
+        "p": {},
+        "m": { "g": 1, "a": { "a": 0, "k": [0, 0], "ix": 2 } },
+        "a": []
+      },
+      "ip": 0,
+      "op": 624.000025416041,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 6,
+      "ty": 0,
+      "nm": "click",
+      "refId": "comp_0",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 1,
+          "k": [
+            {
+              "i": { "x": [0.833], "y": [0.833] },
+              "o": { "x": [0.167], "y": [0.167] },
+              "t": 139,
+              "s": [55]
+            },
+            { "t": 146.000005946702, "s": [0] }
+          ],
+          "ix": 11
+        },
+        "r": { "a": 0, "k": 0, "ix": 10 },
+        "p": { "a": 0, "k": [624.318, 687.494, 0], "ix": 2, "l": 2 },
+        "a": { "a": 0, "k": [200, 200, 0], "ix": 1, "l": 2 },
+        "s": { "a": 0, "k": [26, 26, 100], "ix": 6, "l": 2 }
+      },
+      "ao": 0,
+      "w": 400,
+      "h": 400,
+      "ip": 117.000004765508,
+      "op": 158.000006435472,
+      "st": 117.000004765508,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 7,
+      "ty": 0,
+      "nm": "click",
+      "refId": "comp_0",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 1,
+          "k": [
+            {
+              "i": { "x": [0.833], "y": [0.833] },
+              "o": { "x": [0.167], "y": [0.167] },
+              "t": 61,
+              "s": [55]
+            },
+            { "t": 68.0000027696968, "s": [0] }
+          ],
+          "ix": 11
+        },
+        "r": { "a": 0, "k": 0, "ix": 10 },
+        "p": { "a": 0, "k": [378.318, 905.494, 0], "ix": 2, "l": 2 },
+        "a": { "a": 0, "k": [200, 200, 0], "ix": 1, "l": 2 },
+        "s": { "a": 0, "k": [26, 26, 100], "ix": 6, "l": 2 }
+      },
+      "ao": 0,
+      "w": 400,
+      "h": 400,
+      "ip": 39.0000015885026,
+      "op": 80.0000032584668,
+      "st": 39.0000015885026,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 8,
+      "ty": 4,
+      "nm": "android Outlines",
+      "sr": 1,
+      "ks": {
+        "o": { "a": 0, "k": 100, "ix": 11 },
+        "r": { "a": 0, "k": 0, "ix": 10 },
+        "p": { "a": 0, "k": [501.5, 1291.5, 0], "ix": 2, "l": 2 },
+        "a": { "a": 0, "k": [495.5, 1033.5, 0], "ix": 1, "l": 2 },
+        "s": { "a": 0, "k": [117, 117, 100], "ix": 6, "l": 2 }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0, -4.89],
+                    [0, 0],
+                    [4.88, 0],
+                    [0, 0],
+                    [0, 4.891],
+                    [0, 0],
+                    [-4.88, 0],
+                    [0, 0]
+                  ],
+                  "o": [
+                    [0, 0],
+                    [0, 4.891],
+                    [0, 0],
+                    [-4.88, 0],
+                    [0, 0],
+                    [0, -4.89],
+                    [0, 0],
+                    [4.88, 0]
+                  ],
+                  "v": [
+                    [168.77, -324.31],
+                    [168.77, 324.32],
+                    [159.919, 333.18],
+                    [-159.92, 333.18],
+                    [-168.77, 324.32],
+                    [-168.77, -324.31],
+                    [-159.92, -333.18],
+                    [159.919, -333.18]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [0.181988121482, 0.167803551169, 0.170620428347, 1],
+                "ix": 3
+              },
+              "o": { "a": 0, "k": 100, "ix": 4 },
+              "w": { "a": 0, "k": 6, "ix": 5 },
+              "lc": 1,
+              "lj": 1,
+              "ml": 10,
+              "bm": 0,
+              "nm": "Stroke 1",
+              "mn": "ADBE Vector Graphic - Stroke",
+              "hd": false
+            },
+            {
+              "ty": "tr",
+              "p": { "a": 0, "k": [491.664, 763.62], "ix": 2 },
+              "a": { "a": 0, "k": [0, 0], "ix": 1 },
+              "s": { "a": 0, "k": [100, 100], "ix": 3 },
+              "r": { "a": 0, "k": 0, "ix": 6 },
+              "o": { "a": 0, "k": 100, "ix": 7 },
+              "sk": { "a": 0, "k": 0, "ix": 4 },
+              "sa": { "a": 0, "k": 0, "ix": 5 },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 1",
+          "np": 2,
+          "cix": 2,
+          "bm": 0,
+          "ix": 1,
+          "mn": "ADBE Vector Group",
+          "hd": false
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0, 0],
+                    [4.88, 0],
+                    [0, 0],
+                    [0, 4.891],
+                    [0, 0],
+                    [-4.88, 0],
+                    [0, 0],
+                    [0, -4.89]
+                  ],
+                  "o": [
+                    [0, 4.891],
+                    [0, 0],
+                    [-4.88, 0],
+                    [0, 0],
+                    [0, -4.89],
+                    [0, 0],
+                    [4.88, 0],
+                    [0, 0]
+                  ],
+                  "v": [
+                    [168.625, 320.84],
+                    [159.774, 329.7],
+                    [-160.065, 329.7],
+                    [-168.915, 320.84],
+                    [-168.915, -327.79],
+                    [-160.065, -336.66],
+                    [159.774, -336.66],
+                    [168.625, -327.79]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ind": 1,
+              "ty": "sh",
+              "ix": 2,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0.88, -0.87],
+                    [1.24, 0],
+                    [0.88, 0.88],
+                    [0, 0],
+                    [0.22, 0.551],
+                    [-1.349, 1.349],
+                    [0, 0],
+                    [-1.24, 0],
+                    [-0.88, -0.88],
+                    [0, -1.239],
+                    [0.88, -0.88],
+                    [0, 0],
+                    [0, 0],
+                    [0, -1.231]
+                  ],
+                  "o": [
+                    [-0.87, 0.88],
+                    [-1.241, 0],
+                    [0, 0],
+                    [-0.479, -0.439],
+                    [-0.79, -1.75],
+                    [0, 0],
+                    [0.87, -0.871],
+                    [1.241, 0],
+                    [0.88, 0.879],
+                    [0, 1.24],
+                    [0, 0],
+                    [0, 0],
+                    [0.88, 0.87],
+                    [0, 1.239]
+                  ],
+                  "v": [
+                    [106.675, 365.5],
+                    [103.395, 366.861],
+                    [100.114, 365.5],
+                    [95.494, 360.87],
+                    [94.425, 359.34],
+                    [95.364, 354.151],
+                    [100.074, 349.441],
+                    [103.354, 348.08],
+                    [106.635, 349.441],
+                    [107.994, 352.72],
+                    [106.635, 356],
+                    [105.175, 357.46],
+                    [106.675, 358.96],
+                    [108.034, 362.231]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 2",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ind": 2,
+              "ty": "sh",
+              "ix": 3,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0, 0],
+                    [2.691, 0],
+                    [0, 0],
+                    [0, 2.691],
+                    [0, 0],
+                    [-2.7, 0],
+                    [0, 0],
+                    [0, -2.699]
+                  ],
+                  "o": [
+                    [0, 2.691],
+                    [0, 0],
+                    [-2.7, 0],
+                    [0, 0],
+                    [0, -2.699],
+                    [0, 0],
+                    [2.691, 0],
+                    [0, 0]
+                  ],
+                  "v": [
+                    [6.614, 361.66],
+                    [1.734, 366.54],
+                    [-7.375, 366.54],
+                    [-12.266, 361.66],
+                    [-12.266, 352.55],
+                    [-7.375, 347.66],
+                    [1.734, 347.66],
+                    [6.614, 352.55]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 3",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ind": 3,
+              "ty": "sh",
+              "ix": 4,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0, -1.05],
+                    [0.59, -0.78],
+                    [0, -1.05],
+                    [2.56, 0],
+                    [0, 0],
+                    [0, 2.56],
+                    [-0.59, 0.769],
+                    [0, 1.051],
+                    [-0.59, 0.771],
+                    [0, 1.05],
+                    [-2.56, 0],
+                    [0, 0],
+                    [0, -2.559],
+                    [0.59, -0.779]
+                  ],
+                  "o": [
+                    [0, 1.051],
+                    [0.59, 0.769],
+                    [0, 2.56],
+                    [0, 0],
+                    [-2.56, 0],
+                    [0, -1.05],
+                    [-0.59, -0.78],
+                    [0, -1.05],
+                    [-0.59, -0.779],
+                    [0, -2.559],
+                    [0, 0],
+                    [2.56, 0],
+                    [0, 1.05],
+                    [0.59, 0.771]
+                  ],
+                  "v": [
+                    [-96.945, 358.63],
+                    [-97.885, 361.431],
+                    [-96.945, 364.22],
+                    [-101.585, 368.861],
+                    [-114.155, 368.861],
+                    [-118.795, 364.22],
+                    [-117.855, 361.431],
+                    [-118.795, 358.63],
+                    [-117.855, 355.84],
+                    [-118.795, 353.04],
+                    [-114.155, 348.401],
+                    [-101.585, 348.401],
+                    [-96.945, 353.04],
+                    [-97.885, 355.84]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 4",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ind": 4,
+              "ty": "sh",
+              "ix": 5,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [-3.509, 0],
+                    [0, -3.52],
+                    [3.52, 0],
+                    [0, 3.52]
+                  ],
+                  "o": [
+                    [3.52, 0],
+                    [0, 3.52],
+                    [-3.509, 0],
+                    [0, -3.52]
+                  ],
+                  "v": [
+                    [-57.956, -366.45],
+                    [-51.575, -360.079],
+                    [-57.956, -353.71],
+                    [-64.325, -360.079]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 5",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ind": 5,
+              "ty": "sh",
+              "ix": 6,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [-3.33, 0],
+                    [0, 0],
+                    [0, -3.33],
+                    [3.34, 0],
+                    [0, 0],
+                    [0, 3.331]
+                  ],
+                  "o": [
+                    [0, 0],
+                    [3.34, 0],
+                    [0, 3.331],
+                    [0, 0],
+                    [-3.33, 0],
+                    [0, -3.33]
+                  ],
+                  "v": [
+                    [-34.445, -365.96],
+                    [27.635, -365.96],
+                    [33.685, -359.91],
+                    [27.635, -353.86],
+                    [-34.445, -353.86],
+                    [-40.485, -359.91]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 6",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ind": 6,
+              "ty": "sh",
+              "ix": 7,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [20.481, 0],
+                    [0, 0],
+                    [0, -20.48],
+                    [0, 0],
+                    [-20.48, 0],
+                    [0, 0],
+                    [0, 20.479],
+                    [0, 0]
+                  ],
+                  "o": [
+                    [0, 0],
+                    [-20.48, 0],
+                    [0, 0],
+                    [0, 20.479],
+                    [0, 0],
+                    [20.481, 0],
+                    [0, 0],
+                    [0, -20.48]
+                  ],
+                  "v": [
+                    [137.574, -393.25],
+                    [-137.565, -393.25],
+                    [-174.715, -356.11],
+                    [-174.715, 356.111],
+                    [-137.565, 393.25],
+                    [137.574, 393.25],
+                    [174.715, 356.111],
+                    [174.715, -356.11]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 7",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ty": "mm",
+              "mm": 1,
+              "nm": "Merge Paths 1",
+              "mn": "ADBE Vector Filter - Merge",
+              "hd": false
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [0, 0.046213890524, 0.076484268787, 1],
+                "ix": 4
+              },
+              "o": { "a": 0, "k": 100, "ix": 5 },
+              "r": 1,
+              "bm": 0,
+              "nm": "Fill 1",
+              "mn": "ADBE Vector Graphic - Fill",
+              "hd": false
+            },
+            {
+              "ty": "tr",
+              "p": { "a": 0, "k": [491.809, 767.1], "ix": 2 },
+              "a": { "a": 0, "k": [0, 0], "ix": 1 },
+              "s": { "a": 0, "k": [100, 100], "ix": 3 },
+              "r": { "a": 0, "k": 0, "ix": 6 },
+              "o": { "a": 0, "k": 100, "ix": 7 },
+              "sk": { "a": 0, "k": 0, "ix": 4 },
+              "sa": { "a": 0, "k": 0, "ix": 5 },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 2",
+          "np": 9,
+          "cix": 2,
+          "bm": 0,
+          "ix": 2,
+          "mn": "ADBE Vector Group",
+          "hd": false
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0, 0],
+                    [22.07, 0],
+                    [0, 0],
+                    [0, 22.08],
+                    [0, 0],
+                    [-22.08, 0],
+                    [0, 0],
+                    [0, -22.08]
+                  ],
+                  "o": [
+                    [0, 22.08],
+                    [0, 0],
+                    [-22.08, 0],
+                    [0, 0],
+                    [0, -22.08],
+                    [0, 0],
+                    [22.07, 0],
+                    [0, 0]
+                  ],
+                  "v": [
+                    [179.315, 356.112],
+                    [139.275, 396.152],
+                    [-135.865, 396.152],
+                    [-175.905, 356.112],
+                    [-175.905, -356.111],
+                    [-135.865, -396.151],
+                    [139.275, -396.151],
+                    [179.315, -356.111]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ind": 1,
+              "ty": "sh",
+              "ix": 2,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [24.48, 0],
+                    [0, 0],
+                    [0, -24.47],
+                    [0, 0],
+                    [0, -2.02],
+                    [0, 0],
+                    [-1.929, -0.33],
+                    [0, 0],
+                    [-24.48, 0],
+                    [0, 0],
+                    [0, 24.47],
+                    [0, 0]
+                  ],
+                  "o": [
+                    [0, 0],
+                    [-24.48, 0],
+                    [0, 0],
+                    [-1.929, 0.35],
+                    [0, 0],
+                    [0, 2.03],
+                    [0, 0],
+                    [0, 24.47],
+                    [0, 0],
+                    [24.48, 0],
+                    [0, 0],
+                    [0, -24.47]
+                  ],
+                  "v": [
+                    [139.275, -400.501],
+                    [-135.865, -400.501],
+                    [-180.255, -356.111],
+                    [-180.255, -319.951],
+                    [-183.655, -315.922],
+                    [-183.655, -163.408],
+                    [-180.255, -159.388],
+                    [-180.255, 356.112],
+                    [-135.865, 400.501],
+                    [139.275, 400.501],
+                    [183.655, 356.112],
+                    [183.655, -356.111]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 2",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ty": "mm",
+              "mm": 1,
+              "nm": "Merge Paths 1",
+              "mn": "ADBE Vector Filter - Merge",
+              "hd": false
+            },
+            {
+              "ty": "fl",
+              "c": { "a": 0, "k": [1, 1, 1, 1], "ix": 4 },
+              "o": { "a": 0, "k": 100, "ix": 5 },
+              "r": 1,
+              "bm": 0,
+              "nm": "Fill 1",
+              "mn": "ADBE Vector Graphic - Fill",
+              "hd": false
+            },
+            {
+              "ty": "tr",
+              "p": { "a": 0, "k": [490.108, 767.099], "ix": 2 },
+              "a": { "a": 0, "k": [0, 0], "ix": 1 },
+              "s": { "a": 0, "k": [100, 100], "ix": 3 },
+              "r": { "a": 0, "k": 0, "ix": 6 },
+              "o": { "a": 0, "k": 100, "ix": 7 },
+              "sk": { "a": 0, "k": 0, "ix": 4 },
+              "sa": { "a": 0, "k": 0, "ix": 5 },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 3",
+          "np": 4,
+          "cix": 2,
+          "bm": 0,
+          "ix": 3,
+          "mn": "ADBE Vector Group",
+          "hd": false
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0, -0.971],
+                    [0.97, 0],
+                    [0, 0],
+                    [0, 0.956],
+                    [-0.956, 0],
+                    [0, 0]
+                  ],
+                  "o": [
+                    [0, 0.956],
+                    [0, 0],
+                    [-0.956, 0],
+                    [0, -0.971],
+                    [0, 0],
+                    [0.97, 0]
+                  ],
+                  "v": [
+                    [8.026, 0],
+                    [6.288, 1.739],
+                    [-6.288, 1.739],
+                    [-8.026, 0],
+                    [-6.288, -1.739],
+                    [6.288, -1.739]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [0.054346514683, 0.034621264888, 0.046213890524, 1],
+                "ix": 4
+              },
+              "o": { "a": 0, "k": 100, "ix": 5 },
+              "r": 1,
+              "bm": 0,
+              "nm": "Fill 1",
+              "mn": "ADBE Vector Graphic - Fill",
+              "hd": false
+            },
+            {
+              "ty": "tr",
+              "p": { "a": 0, "k": [383.937, 1131.323], "ix": 2 },
+              "a": { "a": 0, "k": [0, 0], "ix": 1 },
+              "s": { "a": 0, "k": [100, 100], "ix": 3 },
+              "r": { "a": 0, "k": 0, "ix": 6 },
+              "o": { "a": 0, "k": 100, "ix": 7 },
+              "sk": { "a": 0, "k": 0, "ix": 4 },
+              "sa": { "a": 0, "k": 0, "ix": 5 },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 4",
+          "np": 2,
+          "cix": 2,
+          "bm": 0,
+          "ix": 4,
+          "mn": "ADBE Vector Group",
+          "hd": false
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0, -0.956],
+                    [0.97, 0],
+                    [0, 0],
+                    [0, 0.956],
+                    [-0.956, 0],
+                    [0, 0]
+                  ],
+                  "o": [
+                    [0, 0.956],
+                    [0, 0],
+                    [-0.956, 0],
+                    [0, -0.956],
+                    [0, 0],
+                    [0.97, 0]
+                  ],
+                  "v": [
+                    [8.026, 0],
+                    [6.288, 1.738],
+                    [-6.288, 1.738],
+                    [-8.026, 0],
+                    [-6.288, -1.738],
+                    [6.288, -1.738]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [0.054346514683, 0.034621264888, 0.046213890524, 1],
+                "ix": 4
+              },
+              "o": { "a": 0, "k": 100, "ix": 5 },
+              "r": 1,
+              "bm": 0,
+              "nm": "Fill 1",
+              "mn": "ADBE Vector Graphic - Fill",
+              "hd": false
+            },
+            {
+              "ty": "tr",
+              "p": { "a": 0, "k": [383.937, 1125.731], "ix": 2 },
+              "a": { "a": 0, "k": [0, 0], "ix": 1 },
+              "s": { "a": 0, "k": [100, 100], "ix": 3 },
+              "r": { "a": 0, "k": 0, "ix": 6 },
+              "o": { "a": 0, "k": 100, "ix": 7 },
+              "sk": { "a": 0, "k": 0, "ix": 4 },
+              "sa": { "a": 0, "k": 0, "ix": 5 },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 5",
+          "np": 2,
+          "cix": 2,
+          "bm": 0,
+          "ix": 5,
+          "mn": "ADBE Vector Group",
+          "hd": false
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0.681, -0.681],
+                    [0.681, 0.681],
+                    [0, 0],
+                    [0.087, 0.217],
+                    [-0.521, 0.522],
+                    [0, 0],
+                    [-0.682, -0.68],
+                    [0.681, -0.681],
+                    [0, 0],
+                    [0, 0]
+                  ],
+                  "o": [
+                    [-0.681, 0.681],
+                    [0, 0],
+                    [-0.188, -0.174],
+                    [-0.29, -0.638],
+                    [0, 0],
+                    [0.681, -0.68],
+                    [0.681, 0.682],
+                    [0, 0],
+                    [0, 0],
+                    [0.681, 0.68]
+                  ],
+                  "v": [
+                    [3.586, 5.982],
+                    [1.123, 5.982],
+                    [-3.585, 1.274],
+                    [-3.976, 0.667],
+                    [-3.628, -1.276],
+                    [1.08, -5.984],
+                    [3.543, -5.984],
+                    [3.543, -3.521],
+                    [0.037, -0.015],
+                    [3.586, 3.534]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [0.054346514683, 0.034621264888, 0.046213890524, 1],
+                "ix": 4
+              },
+              "o": { "a": 0, "k": 100, "ix": 5 },
+              "r": 1,
+              "bm": 0,
+              "nm": "Fill 1",
+              "mn": "ADBE Vector Graphic - Fill",
+              "hd": false
+            },
+            {
+              "ty": "tr",
+              "p": { "a": 0, "k": [592.851, 1124.573], "ix": 2 },
+              "a": { "a": 0, "k": [0, 0], "ix": 1 },
+              "s": { "a": 0, "k": [100, 100], "ix": 3 },
+              "r": { "a": 0, "k": 0, "ix": 6 },
+              "o": { "a": 0, "k": 100, "ix": 7 },
+              "sk": { "a": 0, "k": 0, "ix": 4 },
+              "sa": { "a": 0, "k": 0, "ix": 5 },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 6",
+          "np": 2,
+          "cix": 2,
+          "bm": 0,
+          "ix": 6,
+          "mn": "ADBE Vector Group",
+          "hd": false
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0, -0.957],
+                    [0.97, 0],
+                    [0, 0],
+                    [0, 0.97],
+                    [-0.956, 0],
+                    [0, 0]
+                  ],
+                  "o": [
+                    [0, 0.97],
+                    [0, 0],
+                    [-0.956, 0],
+                    [0, -0.957],
+                    [0, 0],
+                    [0.97, 0]
+                  ],
+                  "v": [
+                    [8.026, 0],
+                    [6.288, 1.739],
+                    [-6.288, 1.739],
+                    [-8.026, 0],
+                    [-6.288, -1.739],
+                    [6.288, -1.739]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [0.054346514683, 0.034621264888, 0.046213890524, 1],
+                "ix": 4
+              },
+              "o": { "a": 0, "k": 100, "ix": 5 },
+              "r": 1,
+              "bm": 0,
+              "nm": "Fill 1",
+              "mn": "ADBE Vector Graphic - Fill",
+              "hd": false
+            },
+            {
+              "ty": "tr",
+              "p": { "a": 0, "k": [383.937, 1120.14], "ix": 2 },
+              "a": { "a": 0, "k": [0, 0], "ix": 1 },
+              "s": { "a": 0, "k": [100, 100], "ix": 3 },
+              "r": { "a": 0, "k": 0, "ix": 6 },
+              "o": { "a": 0, "k": 100, "ix": 7 },
+              "sk": { "a": 0, "k": 0, "ix": 4 },
+              "sa": { "a": 0, "k": 0, "ix": 5 },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 7",
+          "np": 2,
+          "cix": 2,
+          "bm": 0,
+          "ix": 7,
+          "mn": "ADBE Vector Group",
+          "hd": false
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0, -1.101],
+                    [0, 0],
+                    [1.1, 0],
+                    [0, 0],
+                    [0, 1.086],
+                    [0, 0],
+                    [-1.087, 0],
+                    [0, 0]
+                  ],
+                  "o": [
+                    [0, 0],
+                    [0, 1.086],
+                    [0, 0],
+                    [-1.087, 0],
+                    [0, 0],
+                    [0, -1.101],
+                    [0, 0],
+                    [1.1, 0]
+                  ],
+                  "v": [
+                    [6.541, -4.557],
+                    [6.541, 4.555],
+                    [4.557, 6.541],
+                    [-4.555, 6.541],
+                    [-6.54, 4.555],
+                    [-6.54, -4.557],
+                    [-4.555, -6.541],
+                    [4.557, -6.541]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [0.054346514683, 0.034621264888, 0.046213890524, 1],
+                "ix": 4
+              },
+              "o": { "a": 0, "k": 100, "ix": 5 },
+              "r": 1,
+              "bm": 0,
+              "nm": "Fill 1",
+              "mn": "ADBE Vector Graphic - Fill",
+              "hd": false
+            },
+            {
+              "ty": "tr",
+              "p": { "a": 0, "k": [488.984, 1124.204], "ix": 2 },
+              "a": { "a": 0, "k": [0, 0], "ix": 1 },
+              "s": { "a": 0, "k": [100, 100], "ix": 3 },
+              "r": { "a": 0, "k": 0, "ix": 6 },
+              "o": { "a": 0, "k": 100, "ix": 7 },
+              "sk": { "a": 0, "k": 0, "ix": 4 },
+              "sa": { "a": 0, "k": 0, "ix": 5 },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 8",
+          "np": 2,
+          "cix": 2,
+          "bm": 0,
+          "ix": 8,
+          "mn": "ADBE Vector Group",
+          "hd": false
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0, -1.912],
+                    [1.913, 0],
+                    [0, 1.927],
+                    [-1.926, 0]
+                  ],
+                  "o": [
+                    [0, 1.927],
+                    [-1.926, 0],
+                    [0, -1.912],
+                    [1.913, 0]
+                  ],
+                  "v": [
+                    [3.477, 0],
+                    [0, 3.477],
+                    [-3.477, 0],
+                    [0, -3.477]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [0.181988121482, 0.167803551169, 0.170620428347, 1],
+                "ix": 4
+              },
+              "o": { "a": 0, "k": 100, "ix": 5 },
+              "r": 1,
+              "bm": 0,
+              "nm": "Fill 1",
+              "mn": "ADBE Vector Graphic - Fill",
+              "hd": false
+            },
+            {
+              "ty": "tr",
+              "p": { "a": 0, "k": [433.857, 407.018], "ix": 2 },
+              "a": { "a": 0, "k": [0, 0], "ix": 1 },
+              "s": { "a": 0, "k": [100, 100], "ix": 3 },
+              "r": { "a": 0, "k": 0, "ix": 6 },
+              "o": { "a": 0, "k": 100, "ix": 7 },
+              "sk": { "a": 0, "k": 0, "ix": 4 },
+              "sa": { "a": 0, "k": 0, "ix": 5 },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 9",
+          "np": 2,
+          "cix": 2,
+          "bm": 0,
+          "ix": 9,
+          "mn": "ADBE Vector Group",
+          "hd": false
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0, -1.739],
+                    [1.738, 0],
+                    [0, 0],
+                    [0, 1.724],
+                    [-1.738, 0],
+                    [0, 0]
+                  ],
+                  "o": [
+                    [0, 1.724],
+                    [0, 0],
+                    [-1.738, 0],
+                    [0, -1.739],
+                    [0, 0],
+                    [1.738, 0]
+                  ],
+                  "v": [
+                    [34.188, 0.007],
+                    [31.029, 3.151],
+                    [-31.045, 3.151],
+                    [-34.188, 0.007],
+                    [-31.045, -3.151],
+                    [31.029, -3.151]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [0.181988121482, 0.167803551169, 0.170620428347, 1],
+                "ix": 4
+              },
+              "o": { "a": 0, "k": 100, "ix": 5 },
+              "r": 1,
+              "bm": 0,
+              "nm": "Fill 1",
+              "mn": "ADBE Vector Graphic - Fill",
+              "hd": false
+            },
+            {
+              "ty": "tr",
+              "p": { "a": 0, "k": [488.413, 407.185], "ix": 2 },
+              "a": { "a": 0, "k": [0, 0], "ix": 1 },
+              "s": { "a": 0, "k": [100, 100], "ix": 3 },
+              "r": { "a": 0, "k": 0, "ix": 6 },
+              "o": { "a": 0, "k": 100, "ix": 7 },
+              "sk": { "a": 0, "k": 0, "ix": 4 },
+              "sa": { "a": 0, "k": 0, "ix": 5 },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 10",
+          "np": 2,
+          "cix": 2,
+          "bm": 0,
+          "ix": 10,
+          "mn": "ADBE Vector Group",
+          "hd": false
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0, 0],
+                    [4.88, 0],
+                    [0, 0],
+                    [0, 4.889],
+                    [0, 0],
+                    [-4.88, 0],
+                    [0, 0],
+                    [0, -4.891]
+                  ],
+                  "o": [
+                    [0, 4.891],
+                    [0, 0],
+                    [-4.88, 0],
+                    [0, 0],
+                    [0, -4.891],
+                    [0, 0],
+                    [4.88, 0],
+                    [0, 0]
+                  ],
+                  "v": [
+                    [168.983, 100.504],
+                    [160.132, 109.364],
+                    [-163.207, 108.164],
+                    [-172.057, 99.305],
+                    [-174.157, -636.165],
+                    [-165.307, -645.036],
+                    [160.132, -645.036],
+                    [168.983, -636.165]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ind": 1,
+              "ty": "sh",
+              "ix": 2,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0, 0],
+                    [0, 0],
+                    [0, 0],
+                    [0, 0]
+                  ],
+                  "o": [
+                    [0, 0],
+                    [0, 0],
+                    [0, 0],
+                    [0, 0]
+                  ],
+                  "v": [
+                    [-481.642, -1020.336],
+                    [-481.642, 1020.336],
+                    [481.642, 1016.179],
+                    [481.642, -1018.864]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 2",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ty": "mm",
+              "mm": 1,
+              "nm": "Merge Paths 1",
+              "mn": "ADBE Vector Filter - Merge",
+              "hd": false
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [0, 0.061372996312, 0.089044271731, 1],
+                "ix": 4
+              },
+              "o": { "a": 0, "k": 100, "ix": 5 },
+              "r": 1,
+              "bm": 0,
+              "nm": "Fill 1",
+              "mn": "ADBE Vector Graphic - Fill",
+              "hd": false
+            },
+            {
+              "ty": "tr",
+              "p": { "a": 0, "k": [492.793, 1032.09], "ix": 2 },
+              "a": { "a": 0, "k": [0, 0], "ix": 1 },
+              "s": { "a": 0, "k": [100, 100], "ix": 3 },
+              "r": { "a": 0, "k": 0, "ix": 6 },
+              "o": { "a": 0, "k": 100, "ix": 7 },
+              "sk": { "a": 0, "k": 0, "ix": 4 },
+              "sa": { "a": 0, "k": 0, "ix": 5 },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 11",
+          "np": 4,
+          "cix": 2,
+          "bm": 0,
+          "ix": 11,
+          "mn": "ADBE Vector Group",
+          "hd": false
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [0, 0],
+                    [0, 0],
+                    [0, 0],
+                    [0, 0]
+                  ],
+                  "o": [
+                    [0, 0],
+                    [0, 0],
+                    [0, 0],
+                    [0, 0]
+                  ],
+                  "v": [
+                    [136.628, 18.343],
+                    [-136.629, 18.343],
+                    [-136.629, -18.343],
+                    [136.628, -18.343]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1",
+              "mn": "ADBE Vector Shape - Group",
+              "hd": false
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [0.290041575712, 0.290041575712, 0.293824917662, 1],
+                "ix": 4
+              },
+              "o": { "a": 0, "k": 100, "ix": 5 },
+              "r": 1,
+              "bm": 0,
+              "nm": "Fill 1",
+              "mn": "ADBE Vector Graphic - Fill",
+              "hd": false
+            },
+            {
+              "ty": "tr",
+              "p": { "a": 0, "k": [487.351, 1127.569], "ix": 2 },
+              "a": { "a": 0, "k": [0, 0], "ix": 1 },
+              "s": { "a": 0, "k": [100, 100], "ix": 3 },
+              "r": { "a": 0, "k": 0, "ix": 6 },
+              "o": { "a": 0, "k": 100, "ix": 7 },
+              "sk": { "a": 0, "k": 0, "ix": 4 },
+              "sa": { "a": 0, "k": 0, "ix": 5 },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 12",
+          "np": 2,
+          "cix": 2,
+          "bm": 0,
+          "ix": 12,
+          "mn": "ADBE Vector Group",
+          "hd": false
+        }
+      ],
+      "ip": 0,
+      "op": 624.000025416041,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 9,
+      "ty": 2,
+      "nm": "Screen-Header.png",
+      "cl": "png",
+      "refId": "image_1",
+      "sr": 1,
+      "ks": {
+        "o": { "a": 0, "k": 100, "ix": 11 },
+        "r": { "a": 0, "k": 0, "ix": 10 },
+        "p": { "a": 0, "k": [495.5, 578.5, 0], "ix": 2, "l": 2 },
+        "a": { "a": 0, "k": [207, 13, 0], "ix": 1, "l": 2 },
+        "s": { "a": 0, "k": [100, 100, 100], "ix": 6, "l": 2 }
+      },
+      "ao": 0,
+      "ip": 0,
+      "op": 624.000025416041,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 10,
+      "ty": 2,
+      "nm": "infinite_nav.png",
+      "cl": "png",
+      "refId": "image_2",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 1,
+          "k": [
+            {
+              "i": { "x": [0.833], "y": [0.833] },
+              "o": { "x": [0.167], "y": [0.167] },
+              "t": 15,
+              "s": [100]
+            },
+            {
+              "i": { "x": [0.833], "y": [0.833] },
+              "o": { "x": [0.167], "y": [0.167] },
+              "t": 64,
+              "s": [0]
+            },
+            {
+              "i": { "x": [0.833], "y": [0.833] },
+              "o": { "x": [0.167], "y": [0.167] },
+              "t": 94,
+              "s": [0]
+            },
+            { "t": 141.000005743048, "s": [100] }
+          ],
+          "ix": 11
+        },
+        "r": { "a": 0, "k": 0, "ix": 10 },
+        "p": { "a": 0, "k": [495.5, 1333.5, 0], "ix": 2, "l": 2 },
+        "a": { "a": 0, "k": [207, 43.5, 0], "ix": 1, "l": 2 },
+        "s": { "a": 0, "k": [100, 100, 100], "ix": 6, "l": 2 }
+      },
+      "ao": 0,
+      "ip": 0,
+      "op": 624.000025416041,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 11,
+      "ty": 2,
+      "nm": "halo5_nav.png",
+      "cl": "png",
+      "refId": "image_3",
+      "sr": 1,
+      "ks": {
+        "o": { "a": 0, "k": 100, "ix": 11 },
+        "r": { "a": 0, "k": 0, "ix": 10 },
+        "p": { "a": 0, "k": [495.5, 1333.5, 0], "ix": 2, "l": 2 },
+        "a": { "a": 0, "k": [207, 43.5, 0], "ix": 1, "l": 2 },
+        "s": { "a": 0, "k": [100, 100, 100], "ix": 6, "l": 2 }
+      },
+      "ao": 0,
+      "ip": 0,
+      "op": 624.000025416041,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 12,
+      "ty": 0,
+      "nm": "_Android_4",
+      "refId": "comp_1",
+      "sr": 1,
+      "ks": {
+        "o": { "a": 0, "k": 100, "ix": 11 },
+        "r": { "a": 0, "k": 0, "ix": 10 },
+        "p": { "a": 0, "k": [495.5, 886.5, 0], "ix": 2, "l": 2 },
+        "a": { "a": 0, "k": [200, 750, 0], "ix": 1, "l": 2 },
+        "s": { "a": 0, "k": [93, 93, 100], "ix": 6, "l": 2 }
+      },
+      "ao": 0,
+      "w": 400,
+      "h": 1500,
+      "ip": 0,
+      "op": 624.000025416041,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 13,
+      "ty": 2,
+      "nm": "ininite_bg.png",
+      "cl": "png",
+      "refId": "image_9",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 1,
+          "k": [
+            {
+              "i": { "x": [0.833], "y": [0.833] },
+              "o": { "x": [0.167], "y": [0.167] },
+              "t": 17,
+              "s": [100]
+            },
+            {
+              "i": { "x": [0.833], "y": [0.833] },
+              "o": { "x": [0.167], "y": [0.167] },
+              "t": 64,
+              "s": [0]
+            },
+            {
+              "i": { "x": [0.833], "y": [0.833] },
+              "o": { "x": [0.167], "y": [0.167] },
+              "t": 94,
+              "s": [0]
+            },
+            { "t": 141.000005743048, "s": [100] }
+          ],
+          "ix": 11
+        },
+        "r": { "a": 0, "k": 0, "ix": 10 },
+        "p": { "a": 0, "k": [495.5, 965.5, 0], "ix": 2, "l": 2 },
+        "a": { "a": 0, "k": [207, 448, 0], "ix": 1, "l": 2 },
+        "s": { "a": 0, "k": [100, 100, 100], "ix": 6, "l": 2 }
+      },
+      "ao": 0,
+      "ip": 0,
+      "op": 624.000025416041,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 14,
+      "ty": 2,
+      "nm": "halo_5_BG.png",
+      "cl": "png",
+      "refId": "image_10",
+      "sr": 1,
+      "ks": {
+        "o": { "a": 0, "k": 100, "ix": 11 },
+        "r": { "a": 0, "k": 0, "ix": 10 },
+        "p": { "a": 0, "k": [495.5, 965.5, 0], "ix": 2, "l": 2 },
+        "a": { "a": 0, "k": [207, 448, 0], "ix": 1, "l": 2 },
+        "s": { "a": 0, "k": [100, 100, 100], "ix": 6, "l": 2 }
+      },
+      "ao": 0,
+      "ip": 0,
+      "op": 624.000025416041,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 15,
+      "ty": 1,
+      "nm": "Dark Royal Blue Solid 1",
+      "sr": 1,
+      "ks": {
+        "o": { "a": 0, "k": 100, "ix": 11 },
+        "r": { "a": 0, "k": 0, "ix": 10 },
+        "p": { "a": 0, "k": [495.5, 1033.5, 0], "ix": 2, "l": 2 },
+        "a": { "a": 0, "k": [495.5, 1033.5, 0], "ix": 1, "l": 2 },
+        "s": { "a": 0, "k": [100, 100, 100], "ix": 6, "l": 2 }
+      },
+      "ao": 0,
+      "sw": 991,
+      "sh": 2067,
+      "sc": "#040e18",
+      "ip": 0,
+      "op": 624.000025416041,
+      "st": 0,
+      "bm": 0
+    }
+  ],
+  "markers": [],
+  "chars": [
+    {
+      "ch": "S",
+      "size": 33.9000015258789,
+      "style": "Medium",
+      "w": 62.3,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [9.567, 0],
+                      [0, 0],
+                      [0, -9.567],
+                      [0, 0],
+                      [-8.157, -1.813],
+                      [0, 0],
+                      [0, -4.33],
+                      [0, 0],
+                      [4.028, 0],
+                      [0, 0],
+                      [0, 3.928],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [-9.567, 0],
+                      [0, 0],
+                      [0, 9.567],
+                      [0, 0],
+                      [8.157, 1.813],
+                      [0, 0],
+                      [0, 4.33],
+                      [0, 0],
+                      [-4.028, 0],
+                      [0, 0],
+                      [0, -3.928]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, -9.567],
+                      [0, 0],
+                      [-9.567, 0],
+                      [0, 0],
+                      [0, 10.071],
+                      [0, 0],
+                      [4.129, 1.007],
+                      [0, 0],
+                      [0, 3.928],
+                      [0, 0],
+                      [-3.928, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 9.567],
+                      [0, 0],
+                      [9.567, 0],
+                      [0, 0],
+                      [0, -10.071],
+                      [0, 0],
+                      [-4.129, -0.906],
+                      [0, 0],
+                      [0, -3.928],
+                      [0, 0],
+                      [4.028, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [45.721, -49.448],
+                      [55.188, -49.448],
+                      [55.188, -56.396],
+                      [41.089, -70.496],
+                      [20.847, -70.496],
+                      [6.747, -56.396],
+                      [6.747, -47.836],
+                      [21.249, -33.435],
+                      [40.686, -29.105],
+                      [46.628, -22.458],
+                      [46.628, -13.998],
+                      [41.089, -8.56],
+                      [21.552, -8.56],
+                      [16.113, -13.998],
+                      [16.113, -21.854],
+                      [6.546, -21.854],
+                      [6.546, -14.099],
+                      [20.645, 0],
+                      [42.197, 0],
+                      [56.296, -14.099],
+                      [56.296, -23.767],
+                      [41.794, -38.168],
+                      [22.357, -42.599],
+                      [16.415, -49.146],
+                      [16.415, -56.497],
+                      [21.954, -61.935],
+                      [40.182, -61.935],
+                      [45.721, -56.497]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "S",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "S",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "W",
+      "size": 33.9000015258789,
+      "style": "Medium",
+      "w": 92.2,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [71.301, 0],
+                      [89.932, -70.496],
+                      [79.962, -70.496],
+                      [66.266, -12.387],
+                      [50.656, -70.496],
+                      [42.197, -70.496],
+                      [26.587, -12.387],
+                      [12.891, -70.496],
+                      [2.618, -70.496],
+                      [21.149, 0],
+                      [31.723, 0],
+                      [46.426, -54.684],
+                      [61.13, 0]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "W",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "W",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "I",
+      "size": 33.9000015258789,
+      "style": "Medium",
+      "w": 27.7,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [9.064, 0],
+                      [18.732, 0],
+                      [18.732, -70.496],
+                      [9.064, -70.496]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "I",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "I",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "T",
+      "size": 33.9000015258789,
+      "style": "Medium",
+      "w": 57.5,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [54.282, -61.734],
+                      [54.282, -70.496],
+                      [3.021, -70.496],
+                      [3.021, -61.734],
+                      [23.868, -61.734],
+                      [23.868, 0],
+                      [33.536, 0],
+                      [33.536, -61.734]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "T",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "T",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "C",
+      "size": 33.9000015258789,
+      "style": "Medium",
+      "w": 62.9,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 9.265],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [4.028, 0],
+                      [0, 0],
+                      [0, 4.028],
+                      [0, 0],
+                      [-4.028, 0],
+                      [0, 0],
+                      [0, -4.028],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [9.567, 0],
+                      [0, 0],
+                      [0, -9.567],
+                      [0, 0],
+                      [-9.567, 0]
+                    ],
+                    "o": [
+                      [9.567, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 4.028],
+                      [0, 0],
+                      [-4.028, 0],
+                      [0, 0],
+                      [0, -4.028],
+                      [0, 0],
+                      [4.028, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, -9.567],
+                      [0, 0],
+                      [-9.567, 0],
+                      [0, 0],
+                      [0, 9.265],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [43.204, 0],
+                      [57.303, -14.099],
+                      [57.303, -23.062],
+                      [47.635, -23.062],
+                      [47.635, -14.401],
+                      [42.096, -8.862],
+                      [22.559, -8.862],
+                      [17.02, -14.401],
+                      [17.02, -56.094],
+                      [22.559, -61.633],
+                      [42.096, -61.633],
+                      [47.635, -56.094],
+                      [47.635, -47.433],
+                      [57.303, -47.433],
+                      [57.303, -56.396],
+                      [43.204, -70.496],
+                      [21.451, -70.496],
+                      [7.352, -56.396],
+                      [7.352, -14.099],
+                      [21.451, 0]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "C",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "C",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "H",
+      "size": 33.9000015258789,
+      "style": "Medium",
+      "w": 69.4,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [9.064, 0],
+                      [18.732, 0],
+                      [18.732, -31.622],
+                      [51.059, -31.622],
+                      [51.059, 0],
+                      [60.727, 0],
+                      [60.727, -70.496],
+                      [51.059, -70.496],
+                      [51.059, -40.485],
+                      [18.732, -40.485],
+                      [18.732, -70.496],
+                      [9.064, -70.496]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "H",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "H",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "N",
+      "size": 33.9000015258789,
+      "style": "Medium",
+      "w": 71,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [53.073, -70.496],
+                      [53.073, -15.61],
+                      [19.437, -70.496],
+                      [9.064, -70.496],
+                      [9.064, 0],
+                      [18.329, 0],
+                      [18.329, -55.994],
+                      [52.67, 0],
+                      [62.338, 0],
+                      [62.338, -70.496]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "N",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "N",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "G",
+      "size": 33.9000015258789,
+      "style": "Medium",
+      "w": 64.7,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [9.567, 0],
+                      [0, 0],
+                      [0, -9.567],
+                      [0, 0],
+                      [-9.567, 0],
+                      [0, 0],
+                      [0, 9.567],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [4.028, 0],
+                      [0, 0],
+                      [0, 4.028],
+                      [0, 0],
+                      [-4.028, 0],
+                      [0, 0],
+                      [0, -4.028]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, -9.567],
+                      [0, 0],
+                      [-9.567, 0],
+                      [0, 0],
+                      [0, 9.567],
+                      [0, 0],
+                      [9.567, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 4.028],
+                      [0, 0],
+                      [-4.028, 0],
+                      [0, 0],
+                      [0, -4.028],
+                      [0, 0],
+                      [4.028, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [48.441, -48.843],
+                      [58.109, -48.843],
+                      [58.109, -56.396],
+                      [44.009, -70.496],
+                      [21.451, -70.496],
+                      [7.352, -56.396],
+                      [7.352, -14.099],
+                      [21.451, 0],
+                      [44.009, 0],
+                      [58.109, -14.099],
+                      [58.109, -37.363],
+                      [31.723, -37.363],
+                      [31.723, -28.702],
+                      [48.441, -28.702],
+                      [48.441, -14.401],
+                      [42.902, -8.862],
+                      [22.559, -8.862],
+                      [17.02, -14.401],
+                      [17.02, -56.094],
+                      [22.559, -61.633],
+                      [42.902, -61.633],
+                      [48.441, -56.094]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "G",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "G",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": " ",
+      "size": 33.9000015258789,
+      "style": "Medium",
+      "w": 22.4,
+      "data": {},
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "A",
+      "size": 33.9000015258789,
+      "style": "Medium",
+      "w": 66,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [46.93, -19.235],
+                      [53.375, 0],
+                      [63.849, 0],
+                      [39.478, -70.496],
+                      [26.889, -70.496],
+                      [2.518, 0],
+                      [12.589, 0],
+                      [19.034, -19.235]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "A",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              },
+              {
+                "ind": 1,
+                "ty": "sh",
+                "ix": 2,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [44.009, -28.098],
+                      [21.954, -28.098],
+                      [32.932, -61.13]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "A",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "A",
+            "np": 5,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "M",
+      "size": 33.9000015258789,
+      "style": "Medium",
+      "w": 84.1,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [75.632, -70.496],
+                      [64.252, -70.496],
+                      [42.297, -22.256],
+                      [20.444, -70.496],
+                      [9.064, -70.496],
+                      [9.064, 0],
+                      [18.228, 0],
+                      [18.228, -54.785],
+                      [38.269, -9.869],
+                      [46.124, -9.869],
+                      [66.165, -54.785],
+                      [66.165, 0],
+                      [75.632, 0]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "M",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "M",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "E",
+      "size": 33.9000015258789,
+      "style": "Medium",
+      "w": 59.5,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [9.064, -70.496],
+                      [9.064, 0],
+                      [54.584, 0],
+                      [54.584, -8.862],
+                      [18.732, -8.862],
+                      [18.732, -31.622],
+                      [48.642, -31.622],
+                      [48.642, -40.485],
+                      [18.732, -40.485],
+                      [18.732, -61.633],
+                      [54.584, -61.633],
+                      [54.584, -70.496]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "E",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "E",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "Y",
+      "size": 17,
+      "style": "Medium",
+      "w": 60.5,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [35.349, 0],
+                      [35.349, -24.673],
+                      [59.72, -70.496],
+                      [49.448, -70.496],
+                      [30.615, -34.543],
+                      [11.783, -70.496],
+                      [1.309, -70.496],
+                      [25.681, -24.673],
+                      [25.681, 0]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "Y",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "Y",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "O",
+      "size": 17,
+      "style": "Medium",
+      "w": 65.8,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 9.567],
+                      [0, 0],
+                      [9.567, 0],
+                      [0, 0],
+                      [0, -9.567],
+                      [0, 0],
+                      [-9.567, 0]
+                    ],
+                    "o": [
+                      [9.567, 0],
+                      [0, 0],
+                      [0, -9.567],
+                      [0, 0],
+                      [-9.567, 0],
+                      [0, 0],
+                      [0, 9.567],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [44.916, 0],
+                      [59.015, -14.099],
+                      [59.015, -56.396],
+                      [44.916, -70.496],
+                      [21.451, -70.496],
+                      [7.352, -56.396],
+                      [7.352, -14.099],
+                      [21.451, 0]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "O",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              },
+              {
+                "ind": 1,
+                "ty": "sh",
+                "ix": 2,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [-4.028, 0],
+                      [0, 0],
+                      [0, -4.028],
+                      [0, 0],
+                      [4.028, 0],
+                      [0, 0],
+                      [0, 4.028]
+                    ],
+                    "o": [
+                      [0, -4.028],
+                      [0, 0],
+                      [4.028, 0],
+                      [0, 0],
+                      [0, 4.028],
+                      [0, 0],
+                      [-4.028, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [17.02, -56.094],
+                      [22.559, -61.633],
+                      [43.808, -61.633],
+                      [49.347, -56.094],
+                      [49.347, -14.401],
+                      [43.808, -8.862],
+                      [22.559, -8.862],
+                      [17.02, -14.401]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "O",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "O",
+            "np": 5,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "U",
+      "size": 17,
+      "style": "Medium",
+      "w": 66.3,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [3.928, 0],
+                      [0, 0],
+                      [0, 4.028],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [-9.567, 0],
+                      [0, 0],
+                      [0, 9.567]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 4.028],
+                      [0, 0],
+                      [-4.028, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 9.567],
+                      [0, 0],
+                      [9.567, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [58.612, -70.496],
+                      [48.944, -70.496],
+                      [48.944, -14.401],
+                      [43.506, -8.862],
+                      [23.364, -8.862],
+                      [17.825, -14.401],
+                      [17.825, -70.496],
+                      [8.157, -70.496],
+                      [8.157, -14.099],
+                      [22.256, 0],
+                      [44.513, 0],
+                      [58.612, -14.099]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "U",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "U",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "P",
+      "size": 17,
+      "style": "Medium",
+      "w": 63,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 9.265],
+                      [0, 0],
+                      [9.366, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [9.366, 0],
+                      [0, 0],
+                      [0, -9.265],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [9.064, -70.496],
+                      [9.064, 0],
+                      [18.732, 0],
+                      [18.732, -26.083],
+                      [44.412, -26.083],
+                      [58.511, -40.182],
+                      [58.511, -56.396],
+                      [44.412, -70.496]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "P",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              },
+              {
+                "ind": 1,
+                "ty": "sh",
+                "ix": 2,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, -3.726],
+                      [0, 0],
+                      [3.625, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [3.625, 0],
+                      [0, 0],
+                      [0, 3.625],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [18.732, -34.946],
+                      [18.732, -61.633],
+                      [43.405, -61.633],
+                      [48.843, -56.094],
+                      [48.843, -40.485],
+                      [43.405, -34.946]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "P",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "P",
+            "np": 5,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "V",
+      "size": 17,
+      "style": "Medium",
+      "w": 63.1,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [60.727, -70.496],
+                      [50.555, -70.496],
+                      [31.723, -10.675],
+                      [13.193, -70.496],
+                      [2.618, -70.496],
+                      [26.083, 0],
+                      [37.262, 0]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "V",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "V",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "L",
+      "size": 17,
+      "style": "Medium",
+      "w": 55.4,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [9.064, -70.496],
+                      [9.064, 0],
+                      [52.066, 0],
+                      [52.066, -8.862],
+                      [18.732, -8.862],
+                      [18.732, -70.496]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "L",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "L",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "D",
+      "size": 17,
+      "style": "Medium",
+      "w": 66.3,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 9.567],
+                      [0, 0],
+                      [9.567, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [9.567, 0],
+                      [0, 0],
+                      [0, -9.567],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [9.064, -70.496],
+                      [9.064, 0],
+                      [45.319, 0],
+                      [59.418, -14.099],
+                      [59.418, -56.396],
+                      [45.319, -70.496]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "D",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              },
+              {
+                "ind": 1,
+                "ty": "sh",
+                "ix": 2,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, -4.028],
+                      [0, 0],
+                      [3.928, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [3.928, 0],
+                      [0, 0],
+                      [0, 4.028],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [18.732, -8.862],
+                      [18.732, -61.633],
+                      [44.312, -61.633],
+                      [49.75, -56.094],
+                      [49.75, -14.401],
+                      [44.312, -8.862]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "D",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "D",
+            "np": 5,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "’",
+      "size": 17,
+      "style": "Medium",
+      "w": 23.3,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 3.625]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [3.323, -4.834],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [17.624, -70.496],
+                      [5.841, -70.496],
+                      [5.841, -58.411],
+                      [11.078, -58.411],
+                      [4.23, -45.621],
+                      [8.762, -45.621],
+                      [13.495, -52.066],
+                      [17.624, -61.935]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "’",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "’",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "B",
+      "size": 17,
+      "style": "Medium",
+      "w": 64.6,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 15.308],
+                      [5.136, 1.813],
+                      [0, 9.97],
+                      [9.668, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [9.668, 0],
+                      [0, -10.977],
+                      [4.33, -1.913],
+                      [0, -14.301],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [9.064, -70.496],
+                      [9.064, 0],
+                      [44.714, 0],
+                      [58.914, -19.839],
+                      [51.462, -36.356],
+                      [58.109, -51.663],
+                      [43.909, -70.496]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "B",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              },
+              {
+                "ind": 1,
+                "ty": "sh",
+                "ix": 2,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, -9.064],
+                      [4.028, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [4.028, 0],
+                      [0, 9.064],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [18.732, -40.585],
+                      [18.732, -61.734],
+                      [42.801, -61.734],
+                      [48.34, -51.16],
+                      [42.801, -40.585]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "B",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              },
+              {
+                "ind": 2,
+                "ty": "sh",
+                "ix": 3,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, -10.172],
+                      [4.028, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [4.028, 0],
+                      [0, 10.172],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [18.732, -8.762],
+                      [18.732, -32.126],
+                      [43.607, -32.126],
+                      [49.146, -20.444],
+                      [43.607, -8.762]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "B",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "B",
+            "np": 6,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "R",
+      "size": 17,
+      "style": "Medium",
+      "w": 65.4,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 8.862],
+                      [0, 0],
+                      [9.567, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [8.258, -0.604],
+                      [0, 0],
+                      [0, -9.567],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [60.626, 0],
+                      [46.225, -27.896],
+                      [58.411, -41.895],
+                      [58.411, -56.396],
+                      [44.312, -70.496],
+                      [9.064, -70.496],
+                      [9.064, 0],
+                      [18.732, 0],
+                      [18.732, -27.695],
+                      [35.751, -27.695],
+                      [50.052, 0]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "R",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              },
+              {
+                "ind": 1,
+                "ty": "sh",
+                "ix": 2,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, -4.028],
+                      [0, 0],
+                      [3.928, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [3.928, 0],
+                      [0, 0],
+                      [0, 3.928],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [18.732, -36.456],
+                      [18.732, -61.734],
+                      [43.304, -61.734],
+                      [48.743, -56.195],
+                      [48.743, -41.895],
+                      [43.304, -36.456]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "R",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "R",
+            "np": 5,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "F",
+      "size": 17,
+      "style": "Medium",
+      "w": 57.8,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [9.064, 0],
+                      [18.732, 0],
+                      [18.732, -30.917],
+                      [48.642, -30.917],
+                      [48.642, -39.679],
+                      [18.732, -39.679],
+                      [18.732, -61.633],
+                      [54.584, -61.633],
+                      [54.584, -70.496],
+                      [9.064, -70.496]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "F",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "F",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": ".",
+      "size": 17,
+      "style": "Medium",
+      "w": 23.3,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [17.624, 0],
+                      [17.624, -12.085],
+                      [5.841, -12.085],
+                      [5.841, 0]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": ".",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": ".",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": "K",
+      "size": 17,
+      "style": "Medium",
+      "w": 64.3,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [53.577, 0],
+                      [64.655, 0],
+                      [38.672, -42.297],
+                      [62.842, -70.496],
+                      [51.16, -70.496],
+                      [18.631, -31.924],
+                      [18.631, -70.496],
+                      [9.064, -70.496],
+                      [9.064, 0],
+                      [18.631, 0],
+                      [18.631, -19.034],
+                      [32.227, -34.845]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": "K",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": "K",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    },
+    {
+      "ch": ",",
+      "size": 17,
+      "style": "Medium",
+      "w": 23.3,
+      "data": {
+        "shapes": [
+          {
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0,
+                "ty": "sh",
+                "ix": 1,
+                "ks": {
+                  "a": 0,
+                  "k": {
+                    "i": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 3.625]
+                    ],
+                    "o": [
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [0, 0],
+                      [3.323, -4.834],
+                      [0, 0]
+                    ],
+                    "v": [
+                      [17.624, -12.085],
+                      [5.841, -12.085],
+                      [5.841, 0],
+                      [11.078, 0],
+                      [4.23, 12.79],
+                      [8.762, 12.79],
+                      [13.495, 6.345],
+                      [17.624, -3.525]
+                    ],
+                    "c": true
+                  },
+                  "ix": 2
+                },
+                "nm": ",",
+                "mn": "ADBE Vector Shape - Group",
+                "hd": false
+              }
+            ],
+            "nm": ",",
+            "np": 3,
+            "cix": 2,
+            "bm": 0,
+            "ix": 1,
+            "mn": "ADBE Vector Group",
+            "hd": false
+          }
+        ]
+      },
+      "fFamily": "Industry"
+    }
+  ]
+}

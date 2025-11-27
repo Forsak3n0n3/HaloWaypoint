@@ -1,0 +1,17 @@
+{
+  "Error.500.StatusText": "500 Internal Server Error",
+  "Error.500.Title": "Slipspace Disruption.",
+  "Error.500.AlternateTitle": "Connection severed. Engage Cole Protocol.",
+  "Error.500.Description": "Service currently unavailable, please try again later.",
+  "Error.500.TopEngineerFlavorDescription": "Engineers are engaged.",
+  "Error.404.StatusText": "404 Not Found",
+  "Error.404.Title": "Content unavailable.",
+  "Error.404.AlternateTitle": "We're Sorry",
+  "Error.404.Description": "We're experiencing a problem, try again later.",
+  "Error.403.StatusText": "Access Forbidden",
+  "Error.403.Title": "Access Restricted",
+  "Error.403.AlternateTitle": "Additional Clearance Required",
+  "Error.403.Description": "You are not authorized view this content. Please go back and try again if you think this is in error.",
+  "Alert.NoGameDataFound": "Play the game to enable stat tracking and in-game integrations.",
+  "Error.NoScreenshotFound": "No screenshot found"
+}

@@ -1,0 +1,2101 @@
+{
+  "v": "5.6.10",
+  "fr": 30,
+  "ip": 0,
+  "op": 48,
+  "w": 350,
+  "h": 100,
+  "nm": "Waypoint Logo_LoadingBar_size_3",
+  "ddd": 0,
+  "assets": [
+    {
+      "id": "image_0",
+      "w": 414,
+      "h": 896,
+      "u": "images/",
+      "p": "loader-gradient.png",
+      "e": 0
+    },
+    {
+      "id": "image_1",
+      "w": 2000,
+      "h": 1372,
+      "u": "images/",
+      "p": "loader-chevron.png",
+      "e": 0
+    },
+    {
+      "id": "comp_0",
+      "layers": [
+        {
+          "ddd": 0,
+          "ind": 1,
+          "ty": 0,
+          "nm": "loop_bar",
+          "refId": "comp_1",
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 0,
+              "k": 100,
+              "ix": 11
+            },
+            "r": {
+              "a": 0,
+              "k": -45,
+              "ix": 10
+            },
+            "p": {
+              "a": 0,
+              "k": [
+                204.143,
+                453.698,
+                0
+              ],
+              "ix": 2
+            },
+            "a": {
+              "a": 0,
+              "k": [
+                60.877,
+                586.224,
+                0
+              ],
+              "ix": 1
+            },
+            "s": {
+              "a": 0,
+              "k": [
+                -28.9,
+                28.9,
+                100
+              ],
+              "ix": 6
+            }
+          },
+          "ao": 0,
+          "hasMask": true,
+          "masksProperties": [
+            {
+              "inv": false,
+              "mode": "a",
+              "pt": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      367.415,
+                      262.761
+                    ],
+                    [
+                      62.194,
+                      567.23
+                    ],
+                    [
+                      60.877,
+                      586.224
+                    ],
+                    [
+                      66.143,
+                      585.472
+                    ],
+                    [
+                      368.92,
+                      284.199
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 1
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 3
+              },
+              "x": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "nm": "Mask 1"
+            }
+          ],
+          "tm": {
+            "a": 1,
+            "k": [
+              {
+                "i": {
+                  "x": [
+                    0.833
+                  ],
+                  "y": [
+                    0.833
+                  ]
+                },
+                "o": {
+                  "x": [
+                    0.167
+                  ],
+                  "y": [
+                    0.167
+                  ]
+                },
+                "t": -1,
+                "s": [
+                  0
+                ]
+              },
+              {
+                "t": 66,
+                "s": [
+                  2.233
+                ]
+              }
+            ],
+            "ix": 2
+          },
+          "w": 414,
+          "h": 896,
+          "ip": -1,
+          "op": 1057,
+          "st": -1,
+          "bm": 0
+        },
+        {
+          "ddd": 0,
+          "ind": 2,
+          "ty": 0,
+          "nm": "loop_bar",
+          "refId": "comp_1",
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 0,
+              "k": 100,
+              "ix": 11
+            },
+            "r": {
+              "a": 0,
+              "k": 45,
+              "ix": 10
+            },
+            "p": {
+              "a": 0,
+              "k": [
+                214.893,
+                453.761,
+                0
+              ],
+              "ix": 2
+            },
+            "a": {
+              "a": 0,
+              "k": [
+                60.877,
+                586.224,
+                0
+              ],
+              "ix": 1
+            },
+            "s": {
+              "a": 0,
+              "k": [
+                28.9,
+                28.9,
+                100
+              ],
+              "ix": 6
+            }
+          },
+          "ao": 0,
+          "hasMask": true,
+          "masksProperties": [
+            {
+              "inv": false,
+              "mode": "a",
+              "pt": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      367.415,
+                      262.761
+                    ],
+                    [
+                      62.194,
+                      567.23
+                    ],
+                    [
+                      60.877,
+                      586.224
+                    ],
+                    [
+                      66.143,
+                      585.472
+                    ],
+                    [
+                      368.92,
+                      284.199
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 1
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 3
+              },
+              "x": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "nm": "Mask 1"
+            }
+          ],
+          "tm": {
+            "a": 1,
+            "k": [
+              {
+                "i": {
+                  "x": [
+                    0.833
+                  ],
+                  "y": [
+                    0.833
+                  ]
+                },
+                "o": {
+                  "x": [
+                    0.167
+                  ],
+                  "y": [
+                    0.167
+                  ]
+                },
+                "t": -1,
+                "s": [
+                  0
+                ]
+              },
+              {
+                "t": 66,
+                "s": [
+                  2.233
+                ]
+              }
+            ],
+            "ix": 2
+          },
+          "w": 414,
+          "h": 896,
+          "ip": -1,
+          "op": 1057,
+          "st": -1,
+          "bm": 0
+        }
+      ]
+    },
+    {
+      "id": "comp_1",
+      "layers": [
+        {
+          "ddd": 0,
+          "ind": 1,
+          "ty": 2,
+          "nm": "Shape Layer 3",
+          "refId": "image_0",
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 0,
+              "k": 100,
+              "ix": 11
+            },
+            "r": {
+              "a": 0,
+              "k": 0,
+              "ix": 10
+            },
+            "p": {
+              "a": 1,
+              "k": [
+                {
+                  "i": {
+                    "x": 0.667,
+                    "y": 1
+                  },
+                  "o": {
+                    "x": 0.333,
+                    "y": 0
+                  },
+                  "t": 0,
+                  "s": [
+                    -208,
+                    448,
+                    0
+                  ],
+                  "to": [
+                    137.5,
+                    0,
+                    0
+                  ],
+                  "ti": [
+                    -137.5,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "t": 63,
+                  "s": [
+                    617,
+                    448,
+                    0
+                  ]
+                }
+              ],
+              "ix": 2
+            },
+            "a": {
+              "a": 0,
+              "k": [
+                207,
+                448,
+                0
+              ],
+              "ix": 1
+            },
+            "s": {
+              "a": 0,
+              "k": [
+                100,
+                100,
+                100
+              ],
+              "ix": 6
+            }
+          },
+          "ao": 0,
+          "ip": 0,
+          "op": 2700,
+          "st": 0,
+          "bm": 0
+        }
+      ]
+    },
+    {
+      "id": "comp_2",
+      "layers": [
+        {
+          "ddd": 0,
+          "ind": 6,
+          "ty": 0,
+          "nm": "Bar",
+          "refId": "comp_3",
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 0,
+              "k": 100,
+              "ix": 11
+            },
+            "r": {
+              "a": 0,
+              "k": 0,
+              "ix": 10
+            },
+            "p": {
+              "a": 0,
+              "k": [
+                1029.5,
+                1000,
+                0
+              ],
+              "ix": 2
+            },
+            "a": {
+              "a": 0,
+              "k": [
+                999.5,
+                396,
+                0
+              ],
+              "ix": 1
+            },
+            "s": {
+              "a": 0,
+              "k": [
+                -100,
+                100,
+                100
+              ],
+              "ix": 6
+            }
+          },
+          "ao": 0,
+          "hasMask": true,
+          "masksProperties": [
+            {
+              "inv": false,
+              "mode": "a",
+              "pt": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      1020,
+                      389
+                    ],
+                    [
+                      1013,
+                      458
+                    ],
+                    [
+                      1851,
+                      449
+                    ],
+                    [
+                      1902,
+                      398
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 1
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 3
+              },
+              "x": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "nm": "Mask 1"
+            }
+          ],
+          "w": 1999,
+          "h": 792,
+          "ip": 0,
+          "op": 2700,
+          "st": 0,
+          "bm": 0
+        },
+        {
+          "ddd": 0,
+          "ind": 7,
+          "ty": 0,
+          "nm": "Bar",
+          "refId": "comp_3",
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 0,
+              "k": 100,
+              "ix": 11
+            },
+            "r": {
+              "a": 0,
+              "k": 0,
+              "ix": 10
+            },
+            "p": {
+              "a": 0,
+              "k": [
+                999.5,
+                1000,
+                0
+              ],
+              "ix": 2
+            },
+            "a": {
+              "a": 0,
+              "k": [
+                999.5,
+                396,
+                0
+              ],
+              "ix": 1
+            },
+            "s": {
+              "a": 0,
+              "k": [
+                100,
+                100,
+                100
+              ],
+              "ix": 6
+            }
+          },
+          "ao": 0,
+          "hasMask": true,
+          "masksProperties": [
+            {
+              "inv": false,
+              "mode": "a",
+              "pt": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      1017,
+                      388
+                    ],
+                    [
+                      1014,
+                      455
+                    ],
+                    [
+                      1856,
+                      450
+                    ],
+                    [
+                      1904,
+                      403
+                    ],
+                    [
+                      1882,
+                      390
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 1
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 3
+              },
+              "x": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "nm": "Mask 1"
+            }
+          ],
+          "w": 1999,
+          "h": 792,
+          "ip": 0,
+          "op": 2700,
+          "st": 0,
+          "bm": 0
+        },
+        {
+          "ddd": 0,
+          "ind": 8,
+          "ty": 4,
+          "nm": "arow_blue 2 Outlines",
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 0,
+              "k": 100,
+              "ix": 11
+            },
+            "r": {
+              "a": 0,
+              "k": 0,
+              "ix": 10
+            },
+            "p": {
+              "a": 0,
+              "k": [
+                1015.291,
+                1025.699,
+                0
+              ],
+              "ix": 2
+            },
+            "a": {
+              "a": 0,
+              "k": [
+                50.099,
+                22.469,
+                0
+              ],
+              "ix": 1
+            },
+            "s": {
+              "a": 0,
+              "k": [
+                100,
+                100,
+                100
+              ],
+              "ix": 6
+            }
+          },
+          "ao": 0,
+          "ef": [
+            {
+              "ty": 5,
+              "nm": "Fast Box Blur",
+              "np": 6,
+              "mn": "ADBE Box Blur2",
+              "ix": 1,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "Blur Radius",
+                  "mn": "ADBE Box Blur2-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 0,
+                    "k": 10,
+                    "ix": 1
+                  }
+                },
+                {
+                  "ty": 0,
+                  "nm": "Iterations",
+                  "mn": "ADBE Box Blur2-0002",
+                  "ix": 2,
+                  "v": {
+                    "a": 0,
+                    "k": 19,
+                    "ix": 2
+                  }
+                },
+                {
+                  "ty": 7,
+                  "nm": "Blur Dimensions",
+                  "mn": "ADBE Box Blur2-0003",
+                  "ix": 3,
+                  "v": {
+                    "a": 0,
+                    "k": 3,
+                    "ix": 3
+                  }
+                },
+                {
+                  "ty": 7,
+                  "nm": "Repeat Edge Pixels",
+                  "mn": "ADBE Box Blur2-0004",
+                  "ix": 4,
+                  "v": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 4
+                  }
+                }
+              ]
+            }
+          ],
+          "shapes": [
+            {
+              "ty": "gr",
+              "it": [
+                {
+                  "ind": 0,
+                  "ty": "sh",
+                  "ix": 1,
+                  "ks": {
+                    "a": 0,
+                    "k": {
+                      "i": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ]
+                      ],
+                      "o": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ]
+                      ],
+                      "v": [
+                        [
+                          44.297,
+                          -17.27
+                        ],
+                        [
+                          49.849,
+                          -22.219
+                        ],
+                        [
+                          25.921,
+                          -22.219
+                        ],
+                        [
+                          20.368,
+                          -17.27
+                        ],
+                        [
+                          0,
+                          0.877
+                        ],
+                        [
+                          -20.364,
+                          -17.27
+                        ],
+                        [
+                          -25.916,
+                          -22.219
+                        ],
+                        [
+                          -49.849,
+                          -22.219
+                        ],
+                        [
+                          -44.297,
+                          -17.27
+                        ],
+                        [
+                          0,
+                          22.219
+                        ]
+                      ],
+                      "c": false
+                    },
+                    "ix": 2
+                  },
+                  "nm": "Path 1",
+                  "mn": "ADBE Vector Shape - Group",
+                  "hd": false
+                },
+                {
+                  "ty": "fl",
+                  "c": {
+                    "a": 0,
+                    "k": [
+                      0.37454142851,
+                      0.765642353133,
+                      0.859458773744,
+                      1
+                    ],
+                    "ix": 4
+                  },
+                  "o": {
+                    "a": 0,
+                    "k": 100,
+                    "ix": 5
+                  },
+                  "r": 1,
+                  "bm": 0,
+                  "nm": "Fill 1",
+                  "mn": "ADBE Vector Graphic - Fill",
+                  "hd": false
+                },
+                {
+                  "ty": "tr",
+                  "p": {
+                    "a": 0,
+                    "k": [
+                      50.099,
+                      22.469
+                    ],
+                    "ix": 2
+                  },
+                  "a": {
+                    "a": 0,
+                    "k": [
+                      0,
+                      0
+                    ],
+                    "ix": 1
+                  },
+                  "s": {
+                    "a": 0,
+                    "k": [
+                      100,
+                      100
+                    ],
+                    "ix": 3
+                  },
+                  "r": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 6
+                  },
+                  "o": {
+                    "a": 0,
+                    "k": 100,
+                    "ix": 7
+                  },
+                  "sk": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 4
+                  },
+                  "sa": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 5
+                  },
+                  "nm": "Transform"
+                }
+              ],
+              "nm": "Group 1",
+              "np": 2,
+              "cix": 2,
+              "bm": 0,
+              "ix": 1,
+              "mn": "ADBE Vector Group",
+              "hd": false
+            }
+          ],
+          "ip": 0,
+          "op": 2700,
+          "st": 0,
+          "bm": 0
+        },
+        {
+          "ddd": 0,
+          "ind": 10,
+          "ty": 2,
+          "nm": "arow_blue 3",
+          "parent": 8,
+          "refId": "image_1",
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 1,
+              "k": [
+                {
+                  "i": {
+                    "x": [
+                      0.833
+                    ],
+                    "y": [
+                      0.833
+                    ]
+                  },
+                  "o": {
+                    "x": [
+                      0.167
+                    ],
+                    "y": [
+                      0.167
+                    ]
+                  },
+                  "t": 8,
+                  "s": [
+                    0
+                  ]
+                },
+                {
+                  "i": {
+                    "x": [
+                      0.833
+                    ],
+                    "y": [
+                      0.833
+                    ]
+                  },
+                  "o": {
+                    "x": [
+                      0.167
+                    ],
+                    "y": [
+                      0.167
+                    ]
+                  },
+                  "t": 10,
+                  "s": [
+                    29
+                  ]
+                },
+                {
+                  "t": 18,
+                  "s": [
+                    9
+                  ]
+                }
+              ],
+              "ix": 11
+            },
+            "r": {
+              "a": 0,
+              "k": 0,
+              "ix": 10
+            },
+            "p": {
+              "a": 0,
+              "k": [
+                50.099,
+                15.571,
+                0
+              ],
+              "ix": 2
+            },
+            "a": {
+              "a": 0,
+              "k": [
+                1034.06,
+                735.055,
+                0
+              ],
+              "ix": 1
+            },
+            "s": {
+              "a": 0,
+              "k": [
+                14,
+                14,
+                100
+              ],
+              "ix": 6
+            }
+          },
+          "ao": 0,
+          "ef": [
+            {
+              "ty": 5,
+              "nm": "Fast Box Blur",
+              "np": 6,
+              "mn": "ADBE Box Blur2",
+              "ix": 1,
+              "en": 1,
+              "ef": [
+                {
+                  "ty": 0,
+                  "nm": "Blur Radius",
+                  "mn": "ADBE Box Blur2-0001",
+                  "ix": 1,
+                  "v": {
+                    "a": 1,
+                    "k": [
+                      {
+                        "i": {
+                          "x": [
+                            0.833
+                          ],
+                          "y": [
+                            0.833
+                          ]
+                        },
+                        "o": {
+                          "x": [
+                            0.167
+                          ],
+                          "y": [
+                            0.167
+                          ]
+                        },
+                        "t": 8,
+                        "s": [
+                          4
+                        ]
+                      },
+                      {
+                        "i": {
+                          "x": [
+                            0.833
+                          ],
+                          "y": [
+                            0.833
+                          ]
+                        },
+                        "o": {
+                          "x": [
+                            0.167
+                          ],
+                          "y": [
+                            0.167
+                          ]
+                        },
+                        "t": 10,
+                        "s": [
+                          5
+                        ]
+                      },
+                      {
+                        "t": 17,
+                        "s": [
+                          10
+                        ]
+                      }
+                    ],
+                    "ix": 1,
+                    "x": "var $bm_rt;   var easingModeAry = [];   var functionTypeAry = [];   var amplitudeAry = [];   var exponentAry = [];   var powerAry = [];   var oscillationsAry = [];   var springinessAry = [];   var bouncesAry = [];   var bouncinessAry = [];   functionTypeAry[1] = 'Linear';   functionTypeAry[2] = 'Linear';   functionTypeAry[3] = 'Linear';   functionTypeAry[4] = 'Exponent';   functionTypeAry[5] = 'Linear';   functionTypeAry[6] = 'Exponent';   easingModeAry[1] = 'Out';   easingModeAry[2] = 'Out';   easingModeAry[3] = 'Out';   easingModeAry[4] = 'In + Out';   easingModeAry[5] = 'Out';   easingModeAry[6] = 'In + Out';   amplitudeAry[1] = '1';   amplitudeAry[2] = '1';   amplitudeAry[3] = '1';   amplitudeAry[4] = '1';   amplitudeAry[5] = '1';   amplitudeAry[6] = '1';   powerAry[1] = '2';   powerAry[2] = '2';   powerAry[3] = '2';   powerAry[4] = '2';   powerAry[5] = '2';   powerAry[6] = '2';   exponentAry[1] = '2';   exponentAry[2] = '2';   exponentAry[3] = '2';   exponentAry[4] = '5';   exponentAry[5] = '2';   exponentAry[6] = '5';   oscillationsAry[1] = '3';   oscillationsAry[2] = '3';   oscillationsAry[3] = '3';   oscillationsAry[4] = '3';   oscillationsAry[5] = '3';   oscillationsAry[6] = '3';   springinessAry[1] = '3';   springinessAry[2] = '3';   springinessAry[3] = '3';   springinessAry[4] = '3';   springinessAry[5] = '3';   springinessAry[6] = '3';   bouncesAry[1] = '3';   bouncesAry[2] = '3';   bouncesAry[3] = '3';   bouncesAry[4] = '3';   bouncesAry[5] = '3';   bouncesAry[6] = '3';   bouncinessAry[1] = '2';   bouncinessAry[2] = '2';   bouncinessAry[3] = '2';   bouncinessAry[4] = '2';   bouncinessAry[5] = '2';   bouncinessAry[6] = '2';   var floatE = 2.71828182845905;   var floatEpsilon = 0.0001;   function easeInCore(functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness) {       switch (functionType) {       case 'Linear':           return nTime;           break;       case 'Circle':           return $bm_mul(-1, $bm_sub(Math.sqrt($bm_sub(1, $bm_mul(nTime, nTime))), 1));           break;       case 'Back':           return $bm_sub($bm_mul($bm_mul(nTime, nTime), nTime), $bm_mul($bm_mul(nTime, amplitude), Math.sin($bm_mul(nTime, Math.PI))));           break;       case 'Exponent':           return $bm_div($bm_sub(Math.pow(floatE, $bm_mul(exponent, nTime)), 1), $bm_sub(Math.pow(floatE, exponent), 1));           break;       case 'Power':           var effectivePower = power;           return Math.pow(nTime, effectivePower);           break;       case 'Quadratic':           return $bm_mul(nTime, nTime);           break;       case 'Cubic':           return $bm_mul($bm_mul(nTime, nTime), nTime);           break;       case 'Quartic':           return $bm_mul($bm_mul($bm_mul(nTime, nTime), nTime), nTime);           break;       case 'Quintic':           return $bm_mul($bm_mul($bm_mul($bm_mul(nTime, nTime), nTime), nTime), nTime);           break;       case 'Elastic':           var expMod;           if (springiness >= -floatEpsilon && springiness <= floatEpsilon) {               expMod = nTime;           } else {               expMod = $bm_div($bm_sub(Math.pow(floatE, $bm_mul(springiness, nTime)), 1), $bm_sub(Math.pow(floatE, springiness), 1));           }           return $bm_mul(expMod, Math.sin($bm_mul(nTime, $bm_sum($bm_mul($bm_mul(2, Math.PI), oscillations), $bm_div(Math.PI, 2)))));           break;       case 'Bounce':           var bCount = bounces;           if (bounces < 0) {               bCount = 0;           }           var bouncy = bounciness;           if (bouncy <= $bm_sum(1, floatEpsilon)) {               bouncy = 1.01;           }           var pow = Math.pow(bouncy, bCount);           var oneMinusBounciness = $bm_sub(1, bouncy);           var sumOfUnits = $bm_sum($bm_div($bm_sub(1, pow), oneMinusBounciness), $bm_div(pow, 2));           var unitAtT = $bm_mul(nTime, sumOfUnits);           var bounceAtT = $bm_div(Math.log($bm_sum($bm_mul($bm_neg(unitAtT), $bm_sub(1, bouncy)), 1)), Math.log(bouncy));           var start = Math.floor(bounceAtT);           var end = $bm_sum(start, 1);           var startTime = $bm_div($bm_sub(1, Math.pow(bouncy, start)), $bm_mul(oneMinusBounciness, sumOfUnits));           var endTime = $bm_div($bm_sub(1, Math.pow(bouncy, end)), $bm_mul(oneMinusBounciness, sumOfUnits));           var fraction = $bm_div($bm_sub(nTime, startTime), $bm_sub(endTime, startTime));           var midTime = $bm_div($bm_sum(startTime, endTime), 2);           var timeRelativeToPeak = $bm_sub(nTime, midTime);           var radius = $bm_sub(midTime, startTime);           var am = Math.pow($bm_div(1, bouncy), $bm_sub(bCount, start));           return $bm_mul($bm_mul($bm_div($bm_neg(am), $bm_mul(radius, radius)), $bm_sub(timeRelativeToPeak, radius)), $bm_sum(timeRelativeToPeak, radius));           break;       case 'Sine':           return $bm_sub(1, Math.sin($bm_mul($bm_sub(1, nTime), $bm_div(Math.PI, 2))));           break;       default:           return nTime;       }   }   function easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness) {       switch (easingMode) {       case 'In':           return easeInCore(functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness);           break;       case 'Out':           return $bm_sub(1, easeInCore(functionType, $bm_sub(1, nTime), amplitude, exponent, power, oscillations, springiness, bounces, bounciness));           break;       case 'In + Out':           if (nTime < 0.5) {               return $bm_mul(easeInCore(functionType, $bm_mul(nTime, 2), amplitude, exponent, power, oscillations, springiness, bounces, bounciness), 0.5);           } else {               return $bm_sub(1, $bm_mul(easeInCore(functionType, $bm_sub(2, $bm_mul(nTime, 2)), amplitude, exponent, power, oscillations, springiness, bounces, bounciness), 0.5));           }           break;       default:           return nTime;           break;       }   }   function animate() {       var t, d, sX, eX, sY, eY, sZ, eZ;       var n = 0;       if (numKeys > 0) {           n = nearestKey(time).index;           if (key(n).time > time) {               n--;           }       }       try {           var key1 = key(n);           var key2 = key($bm_sum(n, 1));       } catch (e) {           return null;       }       var dim = 1;       try {           key(1)[1];           dim = 2;           key(1)[2];           dim = 3;       } catch (e) {       }       t = $bm_sub(time, key1.time);       d = $bm_sub(key2.time, key1.time);       sX = key1[0];       eX = $bm_sub(key2[0], key1[0]);       if (dim >= 2) {           sY = key1[1];           eY = $bm_sub(key2[1], key1[1]);           if (dim >= 3) {               sZ = key1[2];               eZ = $bm_sub(key2[2], key1[2]);           }       }       var functionType = 'Linear';       try {           functionType = functionTypeAry[n];       } catch (e) {       }       var easingMode = 'Out';       try {           easingMode = easingModeAry[n];       } catch (e) {       }       var amplitude = 1;       try {           amplitude = amplitudeAry[n];       } catch (e) {       }       var exponent = 2;       try {           exponent = exponentAry[n];       } catch (e) {       }       var power = 2;       try {           power = powerAry[n];       } catch (e) {       }       var oscillations = 3;       try {           oscillations = oscillationsAry[n];       } catch (e) {       }       var springiness = 3;       try {           springiness = springinessAry[n];       } catch (e) {       }       var bounces = 3;       try {           bounces = bouncesAry[n];       } catch (e) {       }       var bounciness = 2;       try {           bounciness = bouncinessAry[n];       } catch (e) {       }       var nTime = $bm_div(t, d);       if (time == key1.time || time == key2.time) {           return value;       } else {           var val1 = $bm_sum(sX, $bm_mul(eX, easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness)));           switch (dim) {           case 1:               return val1;               break;           case 2:               var val2 = $bm_sum(sY, $bm_mul(eY, easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness)));               return [                   val1,                   val2               ];               break;           case 3:               var val2 = $bm_sum(sY, $bm_mul(eY, easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness)));               var val3 = $bm_sum(sZ, $bm_mul(eZ, easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness)));               return [                   val1,                   val2,                   val3               ];               break;           default:               return null;           }       }   }   $bm_rt = animate() || value;"
+                  }
+                },
+                {
+                  "ty": 0,
+                  "nm": "Iterations",
+                  "mn": "ADBE Box Blur2-0002",
+                  "ix": 2,
+                  "v": {
+                    "a": 0,
+                    "k": 5,
+                    "ix": 2,
+                    "x": "var $bm_rt;   var easingModeAry = [];   var functionTypeAry = [];   var amplitudeAry = [];   var exponentAry = [];   var powerAry = [];   var oscillationsAry = [];   var springinessAry = [];   var bouncesAry = [];   var bouncinessAry = [];   functionTypeAry[1] = 'Exponent';   functionTypeAry[2] = 'Linear';   functionTypeAry[3] = 'Exponent';   easingModeAry[1] = 'In + Out';   easingModeAry[2] = 'Out';   easingModeAry[3] = 'In + Out';   amplitudeAry[1] = '1';   amplitudeAry[2] = '1';   amplitudeAry[3] = '1';   powerAry[1] = '2';   powerAry[2] = '2';   powerAry[3] = '2';   exponentAry[1] = '5';   exponentAry[2] = '2';   exponentAry[3] = '5';   oscillationsAry[1] = '3';   oscillationsAry[2] = '3';   oscillationsAry[3] = '3';   springinessAry[1] = '3';   springinessAry[2] = '3';   springinessAry[3] = '3';   bouncesAry[1] = '3';   bouncesAry[2] = '3';   bouncesAry[3] = '3';   bouncinessAry[1] = '2';   bouncinessAry[2] = '2';   bouncinessAry[3] = '2';   var floatE = 2.71828182845905;   var floatEpsilon = 0.0001;   function easeInCore(functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness) {       switch (functionType) {       case 'Linear':           return nTime;           break;       case 'Circle':           return $bm_mul(-1, $bm_sub(Math.sqrt($bm_sub(1, $bm_mul(nTime, nTime))), 1));           break;       case 'Back':           return $bm_sub($bm_mul($bm_mul(nTime, nTime), nTime), $bm_mul($bm_mul(nTime, amplitude), Math.sin($bm_mul(nTime, Math.PI))));           break;       case 'Exponent':           return $bm_div($bm_sub(Math.pow(floatE, $bm_mul(exponent, nTime)), 1), $bm_sub(Math.pow(floatE, exponent), 1));           break;       case 'Power':           var effectivePower = power;           return Math.pow(nTime, effectivePower);           break;       case 'Quadratic':           return $bm_mul(nTime, nTime);           break;       case 'Cubic':           return $bm_mul($bm_mul(nTime, nTime), nTime);           break;       case 'Quartic':           return $bm_mul($bm_mul($bm_mul(nTime, nTime), nTime), nTime);           break;       case 'Quintic':           return $bm_mul($bm_mul($bm_mul($bm_mul(nTime, nTime), nTime), nTime), nTime);           break;       case 'Elastic':           var expMod;           if (springiness >= -floatEpsilon && springiness <= floatEpsilon) {               expMod = nTime;           } else {               expMod = $bm_div($bm_sub(Math.pow(floatE, $bm_mul(springiness, nTime)), 1), $bm_sub(Math.pow(floatE, springiness), 1));           }           return $bm_mul(expMod, Math.sin($bm_mul(nTime, $bm_sum($bm_mul($bm_mul(2, Math.PI), oscillations), $bm_div(Math.PI, 2)))));           break;       case 'Bounce':           var bCount = bounces;           if (bounces < 0) {               bCount = 0;           }           var bouncy = bounciness;           if (bouncy <= $bm_sum(1, floatEpsilon)) {               bouncy = 1.01;           }           var pow = Math.pow(bouncy, bCount);           var oneMinusBounciness = $bm_sub(1, bouncy);           var sumOfUnits = $bm_sum($bm_div($bm_sub(1, pow), oneMinusBounciness), $bm_div(pow, 2));           var unitAtT = $bm_mul(nTime, sumOfUnits);           var bounceAtT = $bm_div(Math.log($bm_sum($bm_mul($bm_neg(unitAtT), $bm_sub(1, bouncy)), 1)), Math.log(bouncy));           var start = Math.floor(bounceAtT);           var end = $bm_sum(start, 1);           var startTime = $bm_div($bm_sub(1, Math.pow(bouncy, start)), $bm_mul(oneMinusBounciness, sumOfUnits));           var endTime = $bm_div($bm_sub(1, Math.pow(bouncy, end)), $bm_mul(oneMinusBounciness, sumOfUnits));           var fraction = $bm_div($bm_sub(nTime, startTime), $bm_sub(endTime, startTime));           var midTime = $bm_div($bm_sum(startTime, endTime), 2);           var timeRelativeToPeak = $bm_sub(nTime, midTime);           var radius = $bm_sub(midTime, startTime);           var am = Math.pow($bm_div(1, bouncy), $bm_sub(bCount, start));           return $bm_mul($bm_mul($bm_div($bm_neg(am), $bm_mul(radius, radius)), $bm_sub(timeRelativeToPeak, radius)), $bm_sum(timeRelativeToPeak, radius));           break;       case 'Sine':           return $bm_sub(1, Math.sin($bm_mul($bm_sub(1, nTime), $bm_div(Math.PI, 2))));           break;       default:           return nTime;       }   }   function easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness) {       switch (easingMode) {       case 'In':           return easeInCore(functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness);           break;       case 'Out':           return $bm_sub(1, easeInCore(functionType, $bm_sub(1, nTime), amplitude, exponent, power, oscillations, springiness, bounces, bounciness));           break;       case 'In + Out':           if (nTime < 0.5) {               return $bm_mul(easeInCore(functionType, $bm_mul(nTime, 2), amplitude, exponent, power, oscillations, springiness, bounces, bounciness), 0.5);           } else {               return $bm_sub(1, $bm_mul(easeInCore(functionType, $bm_sub(2, $bm_mul(nTime, 2)), amplitude, exponent, power, oscillations, springiness, bounces, bounciness), 0.5));           }           break;       default:           return nTime;           break;       }   }   function animate() {       var t, d, sX, eX, sY, eY, sZ, eZ;       var n = 0;       if (numKeys > 0) {           n = nearestKey(time).index;           if (key(n).time > time) {               n--;           }       }       try {           var key1 = key(n);           var key2 = key($bm_sum(n, 1));       } catch (e) {           return null;       }       var dim = 1;       try {           key(1)[1];           dim = 2;           key(1)[2];           dim = 3;       } catch (e) {       }       t = $bm_sub(time, key1.time);       d = $bm_sub(key2.time, key1.time);       sX = key1[0];       eX = $bm_sub(key2[0], key1[0]);       if (dim >= 2) {           sY = key1[1];           eY = $bm_sub(key2[1], key1[1]);           if (dim >= 3) {               sZ = key1[2];               eZ = $bm_sub(key2[2], key1[2]);           }       }       var functionType = 'Linear';       try {           functionType = functionTypeAry[n];       } catch (e) {       }       var easingMode = 'Out';       try {           easingMode = easingModeAry[n];       } catch (e) {       }       var amplitude = 1;       try {           amplitude = amplitudeAry[n];       } catch (e) {       }       var exponent = 2;       try {           exponent = exponentAry[n];       } catch (e) {       }       var power = 2;       try {           power = powerAry[n];       } catch (e) {       }       var oscillations = 3;       try {           oscillations = oscillationsAry[n];       } catch (e) {       }       var springiness = 3;       try {           springiness = springinessAry[n];       } catch (e) {       }       var bounces = 3;       try {           bounces = bouncesAry[n];       } catch (e) {       }       var bounciness = 2;       try {           bounciness = bouncinessAry[n];       } catch (e) {       }       var nTime = $bm_div(t, d);       if (time == key1.time || time == key2.time) {           return value;       } else {           var val1 = $bm_sum(sX, $bm_mul(eX, easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness)));           switch (dim) {           case 1:               return val1;               break;           case 2:               var val2 = $bm_sum(sY, $bm_mul(eY, easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness)));               return [                   val1,                   val2               ];               break;           case 3:               var val2 = $bm_sum(sY, $bm_mul(eY, easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness)));               var val3 = $bm_sum(sZ, $bm_mul(eZ, easeValue(easingMode, functionType, nTime, amplitude, exponent, power, oscillations, springiness, bounces, bounciness)));               return [                   val1,                   val2,                   val3               ];               break;           default:               return null;           }       }   }   $bm_rt = animate() || value;"
+                  }
+                },
+                {
+                  "ty": 7,
+                  "nm": "Blur Dimensions",
+                  "mn": "ADBE Box Blur2-0003",
+                  "ix": 3,
+                  "v": {
+                    "a": 0,
+                    "k": 1,
+                    "ix": 3
+                  }
+                },
+                {
+                  "ty": 7,
+                  "nm": "Repeat Edge Pixels",
+                  "mn": "ADBE Box Blur2-0004",
+                  "ix": 4,
+                  "v": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 4
+                  }
+                }
+              ]
+            }
+          ],
+          "ip": 0,
+          "op": 2700,
+          "st": 0,
+          "bm": 0
+        }
+      ]
+    },
+    {
+      "id": "comp_3",
+      "layers": [
+        {
+          "ddd": 0,
+          "ind": 2,
+          "ty": 0,
+          "nm": "L-Line",
+          "refId": "comp_4",
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 0,
+              "k": 100,
+              "ix": 11
+            },
+            "r": {
+              "a": 0,
+              "k": 0,
+              "ix": 10
+            },
+            "p": {
+              "a": 0,
+              "k": [
+                1475.6,
+                421.304,
+                0
+              ],
+              "ix": 2
+            },
+            "a": {
+              "a": 0,
+              "k": [
+                418.27,
+                13.826,
+                0
+              ],
+              "ix": 1
+            },
+            "s": {
+              "a": 0,
+              "k": [
+                100,
+                100,
+                100
+              ],
+              "ix": 6
+            }
+          },
+          "ao": 0,
+          "w": 837,
+          "h": 28,
+          "ip": 0,
+          "op": 2700,
+          "st": 0,
+          "bm": 0
+        }
+      ]
+    },
+    {
+      "id": "comp_4",
+      "layers": [
+        {
+          "ddd": 0,
+          "ind": 3,
+          "ty": 4,
+          "nm": "Shape Layer 2",
+          "td": 1,
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 0,
+              "k": 100,
+              "ix": 11
+            },
+            "r": {
+              "a": 0,
+              "k": 0,
+              "ix": 10
+            },
+            "p": {
+              "a": 0,
+              "k": [
+                418.5,
+                14,
+                0
+              ],
+              "ix": 2
+            },
+            "a": {
+              "a": 0,
+              "k": [
+                0,
+                0,
+                0
+              ],
+              "ix": 1
+            },
+            "s": {
+              "a": 0,
+              "k": [
+                100,
+                100,
+                100
+              ],
+              "ix": 6
+            }
+          },
+          "ao": 0,
+          "hasMask": true,
+          "masksProperties": [
+            {
+              "inv": false,
+              "mode": "a",
+              "pt": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      1603.5,
+                      -418
+                    ],
+                    [
+                      187.5,
+                      -418
+                    ],
+                    [
+                      187.5,
+                      500
+                    ],
+                    [
+                      1603.5,
+                      500
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 1
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 3
+              },
+              "x": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "nm": "Mask 1"
+            }
+          ],
+          "shapes": [
+            {
+              "ty": "gr",
+              "it": [
+                {
+                  "ind": 0,
+                  "ty": "sh",
+                  "ix": 1,
+                  "ks": {
+                    "a": 0,
+                    "k": {
+                      "i": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ]
+                      ],
+                      "o": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ]
+                      ],
+                      "v": [
+                        [
+                          433.5,
+                          -30
+                        ],
+                        [
+                          -433.5,
+                          -30
+                        ],
+                        [
+                          -433.5,
+                          30
+                        ],
+                        [
+                          433.5,
+                          30
+                        ]
+                      ],
+                      "c": true
+                    },
+                    "ix": 2
+                  },
+                  "nm": "Path 1",
+                  "mn": "ADBE Vector Shape - Group",
+                  "hd": false
+                },
+                {
+                  "ty": "fl",
+                  "c": {
+                    "a": 0,
+                    "k": [
+                      0.096939827414,
+                      0.963398652918,
+                      0.054151815527,
+                      1
+                    ],
+                    "ix": 4
+                  },
+                  "o": {
+                    "a": 0,
+                    "k": 100,
+                    "ix": 5
+                  },
+                  "r": 1,
+                  "bm": 0,
+                  "nm": "Fill 1",
+                  "mn": "ADBE Vector Graphic - Fill",
+                  "hd": false
+                },
+                {
+                  "ty": "tr",
+                  "p": {
+                    "a": 0,
+                    "k": [
+                      6.5,
+                      4
+                    ],
+                    "ix": 2
+                  },
+                  "a": {
+                    "a": 0,
+                    "k": [
+                      0,
+                      0
+                    ],
+                    "ix": 1
+                  },
+                  "s": {
+                    "a": 0,
+                    "k": [
+                      100,
+                      100
+                    ],
+                    "ix": 3
+                  },
+                  "r": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 6
+                  },
+                  "o": {
+                    "a": 0,
+                    "k": 100,
+                    "ix": 7
+                  },
+                  "sk": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 4
+                  },
+                  "sa": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 5
+                  },
+                  "nm": "Transform"
+                }
+              ],
+              "nm": "Rectangle 1",
+              "np": 3,
+              "cix": 2,
+              "bm": 0,
+              "ix": 1,
+              "mn": "ADBE Vector Group",
+              "hd": false
+            }
+          ],
+          "ip": 0,
+          "op": 2700,
+          "st": 0,
+          "bm": 0
+        },
+        {
+          "ddd": 0,
+          "ind": 4,
+          "ty": 4,
+          "nm": "Shape Layer 1",
+          "tt": 2,
+          "sr": 1,
+          "ks": {
+            "o": {
+              "a": 0,
+              "k": 100,
+              "ix": 11
+            },
+            "r": {
+              "a": 0,
+              "k": 0,
+              "ix": 10
+            },
+            "p": {
+              "a": 0,
+              "k": [
+                418.5,
+                14,
+                0
+              ],
+              "ix": 2
+            },
+            "a": {
+              "a": 0,
+              "k": [
+                0,
+                0,
+                0
+              ],
+              "ix": 1
+            },
+            "s": {
+              "a": 0,
+              "k": [
+                100,
+                100,
+                100
+              ],
+              "ix": 6
+            }
+          },
+          "ao": 0,
+          "shapes": [
+            {
+              "ty": "gr",
+              "it": [
+                {
+                  "ind": 0,
+                  "ty": "sh",
+                  "ix": 1,
+                  "ks": {
+                    "a": 0,
+                    "k": {
+                      "i": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ]
+                      ],
+                      "o": [
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          0
+                        ]
+                      ],
+                      "v": [
+                        [
+                          419.5,
+                          -14.5
+                        ],
+                        [
+                          -394.5,
+                          -14.5
+                        ],
+                        [
+                          -419,
+                          8
+                        ],
+                        [
+                          -411,
+                          14.5
+                        ],
+                        [
+                          -389,
+                          -5.5
+                        ],
+                        [
+                          410,
+                          -5.5
+                        ]
+                      ],
+                      "c": true
+                    },
+                    "ix": 2
+                  },
+                  "nm": "Path 1",
+                  "mn": "ADBE Vector Shape - Group",
+                  "hd": false
+                },
+                {
+                  "ty": "fl",
+                  "c": {
+                    "a": 0,
+                    "k": [
+                      0.564705882353,
+                      0.533333333333,
+                      0.509803921569,
+                      1
+                    ],
+                    "ix": 4
+                  },
+                  "o": {
+                    "a": 0,
+                    "k": 100,
+                    "ix": 5
+                  },
+                  "r": 1,
+                  "bm": 0,
+                  "nm": "Fill 1",
+                  "mn": "ADBE Vector Graphic - Fill",
+                  "hd": false
+                },
+                {
+                  "ty": "tr",
+                  "p": {
+                    "a": 0,
+                    "k": [
+                      0,
+                      0
+                    ],
+                    "ix": 2
+                  },
+                  "a": {
+                    "a": 0,
+                    "k": [
+                      0,
+                      0
+                    ],
+                    "ix": 1
+                  },
+                  "s": {
+                    "a": 0,
+                    "k": [
+                      100,
+                      100
+                    ],
+                    "ix": 3
+                  },
+                  "r": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 6
+                  },
+                  "o": {
+                    "a": 0,
+                    "k": 100,
+                    "ix": 7
+                  },
+                  "sk": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 4
+                  },
+                  "sa": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 5
+                  },
+                  "nm": "Transform"
+                }
+              ],
+              "nm": "Shape 1",
+              "np": 3,
+              "cix": 2,
+              "bm": 0,
+              "ix": 1,
+              "mn": "ADBE Vector Group",
+              "hd": false
+            }
+          ],
+          "ip": 0,
+          "op": 2700,
+          "st": 0,
+          "bm": 0
+        }
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "ddd": 0,
+      "ind": 1,
+      "ty": 0,
+      "nm": "Loop_Bar",
+      "refId": "comp_0",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 0,
+          "k": 100,
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": 0,
+          "ix": 10
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            174.75,
+            56,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            209.5,
+            453.75,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 0,
+          "k": [
+            95,
+            95,
+            100
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "hasMask": true,
+      "masksProperties": [
+        {
+          "inv": false,
+          "mode": "s",
+          "pt": {
+            "a": 0,
+            "k": {
+              "i": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "o": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "v": [
+                [
+                  200,
+                  438.5
+                ],
+                [
+                  194,
+                  447.563
+                ],
+                [
+                  208.313,
+                  462.938
+                ],
+                [
+                  211,
+                  463.063
+                ],
+                [
+                  227.688,
+                  444.813
+                ],
+                [
+                  222.813,
+                  438.625
+                ]
+              ],
+              "c": true
+            },
+            "ix": 1
+          },
+          "o": {
+            "a": 0,
+            "k": 100,
+            "ix": 3
+          },
+          "x": {
+            "a": 0,
+            "k": 0,
+            "ix": 4
+          },
+          "nm": "Mask 1"
+        }
+      ],
+      "w": 414,
+      "h": 896,
+      "ip": 0,
+      "op": 2700,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 3,
+      "ty": 0,
+      "nm": "4_Waypoint Logo",
+      "refId": "comp_2",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 0,
+          "k": 100,
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": 0,
+          "ix": 10
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            175.027,
+            57.387,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            1016.339,
+            1044.041,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 0,
+          "k": [
+            19.7,
+            19.7,
+            100
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "w": 1999,
+      "h": 2000,
+      "ip": 0,
+      "op": 2700,
+      "st": 0,
+      "bm": 0
+    }
+  ],
+  "markers": []
+}

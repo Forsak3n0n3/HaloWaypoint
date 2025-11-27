@@ -1,0 +1,16 @@
+{
+  "Error.500.StatusText": "500 内部サーバー エラー",
+  "Error.500.Title": "スリップスペースが混乱中です。",
+  "Error.500.AlternateTitle": "接続が切断されました。コール議定書に抵触します。",
+  "Error.500.Description": "現在サービスを利用できません。後でもう一度お試しください。",
+  "Error.500.TopEngineerFlavorDescription": "エンジニアが対処しています。",
+  "Error.404.StatusText": "404 見つかりません",
+  "Error.404.Title": "コンテンツを利用できません。",
+  "Error.404.AlternateTitle": "申し訳ありません",
+  "Error.404.Description": "ただ今問題が発生しています。後でもう一度お試しください。",
+  "Error.403.StatusText": "アクセス不可",
+  "Error.403.Title": "アクセス制限",
+  "Error.403.AlternateTitle": "追加クリアランスが必要",
+  "Error.403.Description": "このコンテンツの表示は許可されていません。エラーが発生していると思われる場合は、戻ってもう一度お試しください。",
+  "Alert.NoGameDataFound": "ゲームをプレイしてデータの追跡とゲーム内への統合を有効化"
+}

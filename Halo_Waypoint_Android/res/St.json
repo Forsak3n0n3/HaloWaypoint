@@ -1,0 +1,20 @@
+{
+  "GameManagementFtueTitle": "遊戲管理",
+  "GameManagementFtueDescription": "您可以在這裡管理過去進行過的遊戲，並了解您尚未玩過的遊戲。",
+  "SwitchingGamesFtueTitle": "切換遊戲",
+  "SwitchingGamesFtueDescription": "點擊遊戲後，畫面會出現幾項變動。背景會改變，下方導覽列的的圖示也會隨著您選取的遊戲作品更改。",
+  "SwitchingGamesTapToProceedMessage": "點按 [Master Chief Collection] 繼續",
+  "HomeFtueTitle": "首頁",
+  "NewsFtueTitle": "新聞",
+  "HomeFtueDescription": "您可以在這裡了解遊戲更新、預定活動和 Halo 影集的最新內容。",
+  "ProfileFtueSettingsDescription": "前往「設定」區更新您的聯絡資訊、通知設定和 Halo Insider 設定等。",
+  "ProfileFtueInsiderDescription": "今天就加入，提供批評指教與見解，協助我們塑造目前系列作的走向，以及 Halo 世界的未來樣貌。",
+  "ProfileFtueEditProfileDescription": "在 Halo Waypoint，您的 Xbox Live 玩家代號和玩家圖示代表您本人。",
+  "ProfileFtueViewProfileDescription": "自訂您的設定檔，盡情展現自我風格！",
+  "Got it": "了解",
+  "SummaryFtueSwipableNavDescription": "選單項目超出螢幕可容納空間時，往左右滑動即可檢視完整的選單內容。",
+  "SummaryFtueContextualUiDescription": "瀏覽列會根據您選取的遊戲即時更新，並反映出可使用功能。您可以在這裡找到統計資料、挑戰與自訂項目及更多！",
+  "FtueWelcomeMessage": "歡迎來到 Halo Waypoint",
+  "Sub Navigation": "子導覽",
+  "Contextual UI": "遊戲內容 UI"
+}

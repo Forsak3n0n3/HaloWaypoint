@@ -1,0 +1,20 @@
+{
+  "GameManagementFtueTitle": "Zarządzanie grami",
+  "GameManagementFtueDescription": "Tutaj można zarządzać grami rozgrywanymi w przeszłości i dowiedzieć się więcej na temat tytułów, w które jeszcze nie grano.",
+  "SwitchingGamesFtueTitle": "Zmienianie gier",
+  "SwitchingGamesFtueDescription": "Gdy naciśniesz na grę zobaczysz kilka zmian. Zmieni się tło, a ikony na dole nawigacji odpowiednio zmienią się zgodnie z wybraną grą.",
+  "SwitchingGamesTapToProceedMessage": "Naciśnij pozycję Kolekcja Master Chief, aby kontynuować",
+  "HomeFtueTitle": "Dom",
+  "NewsFtueTitle": "Aktualności",
+  "HomeFtueDescription": "Tutaj możesz dowiedzieć się więcej na temat aktualizacji gier, nadchodzących wydarzeń i serialu telewizyjnego Halo.",
+  "ProfileFtueSettingsDescription": "Wejdź w sekcję ustawień, aby zaktualizować swoje dane kontaktowe, ustawienia powiadomień, ustawienia Halo Insider i nie tylko.",
+  "ProfileFtueInsiderDescription": "Dołącz już dziś, aby przesłać nam opinie i spostrzeżenia, które pomogą nam ukształtować i wpłynąć na obecne inicjatywy oraz przyszłość Halo.",
+  "ProfileFtueEditProfileDescription": "Reprezentuje cię twój tag gracza Xbox Live i awatar gracza w Halo Waypoint.",
+  "ProfileFtueViewProfileDescription": "Spersonalizuj swój profil i wyraź siebie!",
+  "Got it": "Mam",
+  "SummaryFtueSwipableNavDescription": "Jeśli w menu znajduje się więcej elementów, niż mieści się na ekranie, możesz przesunąć w lewo lub prawo, aby zobaczyć pełne menu.",
+  "SummaryFtueContextualUiDescription": "Zależnie od wybranej gry pasek nawigacji aktualizuje się tak, aby odzwierciedlać dostępne funkcje. Tutaj znajdziesz swoje statystyki, wyzwania, modyfikacje i nie tylko!",
+  "FtueWelcomeMessage": "Witamy w Halo Waypoint",
+  "Sub Navigation": "Nawigacja",
+  "Contextual UI": "Kontekstowy interfejs użytkownika"
+}

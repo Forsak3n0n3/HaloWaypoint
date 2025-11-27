@@ -1,0 +1,20 @@
+{
+  "GameManagementFtueTitle": "Game management",
+  "GameManagementFtueDescription": "This is where you manage the games you have played in the past, and where you can learn about titles you haven’t played.",
+  "SwitchingGamesFtueTitle": "Switching games",
+  "SwitchingGamesFtueDescription": "When you tap on a game, you’ll notice a number of changes. The background changes, and the icons in the bottom navigation change to the coresponding title you have selected.",
+  "SwitchingGamesTapToProceedMessage": "Tap Master Chief Collection to proceed",
+  "HomeFtueTitle": "Home",
+  "NewsFtueTitle": "News",
+  "HomeFtueDescription": "This is where you can learn about game updates, upcoming events and get the latest on the Halo TV series.",
+  "ProfileFtueSettingsDescription": "Visit the Settings section to update your contact information, notification settings, Halo Insider settings, and more.",
+  "ProfileFtueInsiderDescription": "Join today to provide feedback and insights that help to shape and inform current franchise initiatives and the future of Halo.",
+  "ProfileFtueEditProfileDescription": "You are represented by your Xbox Live gamertag and gamer picture within Halo Waypoint.",
+  "ProfileFtueViewProfileDescription": "Customize your profile to express yourself!",
+  "Got it": "Got it",
+  "SummaryFtueSwipableNavDescription": "When there are more menu items than can fit on-screen, swipe left and right to view the full menu.",
+  "SummaryFtueContextualUiDescription": "Depending on which game is selected, the nav bar updates to reflect the features available. Here you’ll find stats, challenges, customization and more!",
+  "FtueWelcomeMessage": "Welcome to Halo Waypoint",
+  "Sub Navigation": "Sub Navigation",
+  "Contextual UI": "Contextual UI"
+}

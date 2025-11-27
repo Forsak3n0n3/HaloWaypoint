@@ -1,0 +1,16 @@
+{
+  "Error.500.StatusText": "500 Erreur interne du serveur",
+  "Error.500.Title": "Perturbation du sous-espace.",
+  "Error.500.AlternateTitle": "Connexion interrompue. Lancement du protocole Cole.",
+  "Error.500.Description": "Service actuellement indisponible. Veuillez réessayer ultérieurement.",
+  "Error.500.TopEngineerFlavorDescription": "Les ingénieurs sont sur le coup.",
+  "Error.404.StatusText": "404 Introuvable",
+  "Error.404.Title": "Contenu non disponible.",
+  "Error.404.AlternateTitle": "Nous sommes désolés",
+  "Error.404.Description": "Un problème est survenu. Veuillez réessayer ultérieurement.",
+  "Error.403.StatusText": "Accès interdit",
+  "Error.403.Title": "Accès limité",
+  "Error.403.AlternateTitle": "Autorisation supplémentaire requise",
+  "Error.403.Description": "Vous n'avez pas l'autorisation de consulter ce contenu. Veuillez revenir en arrière et réessayer si vous pensez qu'il s'agit d'une erreur.",
+  "Alert.NoGameDataFound": "Jouez pour activer le suivi des stats et les intégrations en jeu."
+}

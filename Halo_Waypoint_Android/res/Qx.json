@@ -1,0 +1,16 @@
+{
+  "Error.500.StatusText": "500 내부 서버 오류",
+  "Error.500.Title": "슬립스페이스에 문제 발생.",
+  "Error.500.AlternateTitle": "연결이 끊겼습니다. 콜 프로토콜을 사용하십시오.",
+  "Error.500.Description": "현재 서비스를 이용할 수 없습니다. 나중에 다시 시도하십시오.",
+  "Error.500.TopEngineerFlavorDescription": "엔지니어들이 수리 중입니다.",
+  "Error.404.StatusText": "404 찾을 수 없음",
+  "Error.404.Title": "콘텐츠를 사용할 수 없습니다.",
+  "Error.404.AlternateTitle": "죄송합니다",
+  "Error.404.Description": "문제가 발생했습니다. 나중에 다시 시도하십시오.",
+  "Error.403.StatusText": "액세스 금지",
+  "Error.403.Title": "액세스 제한됨",
+  "Error.403.AlternateTitle": "추가 권한 필요",
+  "Error.403.Description": "이 콘텐츠를 열람할 권한이 없습니다. 이 현상이 오류라고 생각되면 뒤로 간 다음 다시 시도하십시오.",
+  "Alert.NoGameDataFound": "통계 추적과 게임과의 통합을 활성화하려면 게임을 플레이하세요."
+}

@@ -1,0 +1,16 @@
+{
+  "Error.500.StatusText": "500 Interner Serverfehler",
+  "Error.500.Title": "Hyperraumstörung.",
+  "Error.500.AlternateTitle": "Verbindung getrennt. Initialisiere Cole-Protokoll.",
+  "Error.500.Description": "Dienst ist aktuell nicht verfügbar. Bitte versuche es später erneut.",
+  "Error.500.TopEngineerFlavorDescription": "Techniker sind informiert.",
+  "Error.404.StatusText": "404 Nicht gefunden",
+  "Error.404.Title": "Inhalt nicht verfügbar.",
+  "Error.404.AlternateTitle": "Tut uns leid",
+  "Error.404.Description": "Es liegt ein Problem vor. Bitte versuche es später erneut.",
+  "Error.403.StatusText": "Zugriff verweigert",
+  "Error.403.Title": "Zugriff beschränkt",
+  "Error.403.AlternateTitle": "Zusätzliche Freigabe benötigt",
+  "Error.403.Description": "Du hast keine Berechtigung, diese Inhalte anzusehen. Falls du glaubst, dass ein Fehler vorliegt, probiere es bitte noch mal.",
+  "Alert.NoGameDataFound": "Spiele das Spiel, um Statistiknachverfolgung und Integrationen im Spiel zu aktivieren."
+}

@@ -1,0 +1,20 @@
+{
+  "GameManagementFtueTitle": "Gestion des jeux",
+  "GameManagementFtueDescription": "C'est ici que vous gérez les jeux auxquels vous avez déjà joué, et que vous pouvez vous informer sur les titres auxquels vous n'avez pas encore joué.",
+  "SwitchingGamesFtueTitle": "Changer de jeu",
+  "SwitchingGamesFtueDescription": "Lorsque vous appuyez sur un jeu, vous remarquerez un certain nombre de changements. L'arrière-plan change et les icônes de navigation inférieures s'adaptent en fonction du titre sélectionné.",
+  "SwitchingGamesTapToProceedMessage": "Toucher La collection le Major pour continuer",
+  "HomeFtueTitle": "Accueil",
+  "NewsFtueTitle": "Actus",
+  "HomeFtueDescription": "C'est ici que vous pouvez vous tenir au courant des mises à jour des jeux, des événements à venir et des dernières actualités concernant la série télé Halo.",
+  "ProfileFtueSettingsDescription": "Rendez-vous dans la section Paramètres pour mettre à jour vos coordonnées, vos paramètres de notifications, vos paramètres Halo Insider, etc.",
+  "ProfileFtueInsiderDescription": "Inscrivez-vous dès aujourd'hui pour fournir des commentaires et des suggestions. Ces derniers aideront à orienter les initiatives prises vis-à-vis de la franchise et de l'avenir de Halo.",
+  "ProfileFtueEditProfileDescription": "Sur Halo Waypoint, votre profil est représenté par votre gamertag Xbox Live et votre image du joueur.",
+  "ProfileFtueViewProfileDescription": "Personnalisez votre profil pour exprimer votre personnalité !",
+  "Got it": "Compris",
+  "SummaryFtueSwipableNavDescription": "Lorsqu'il y a plus d'éléments de menu que ce qui peut tenir à l'écran, balayez vers la gauche et vers la droite pour afficher le menu complet.",
+  "SummaryFtueContextualUiDescription": "Selon le jeu sélectionné, la barre de navigation se met à jour pour refléter les fonctionnalités disponibles. Vous trouverez ici les statistiques, les défis, la personnalisation et bien plus encore !",
+  "FtueWelcomeMessage": "Bienvenue sur Halo Waypoint.",
+  "Sub Navigation": "Sous-navigation",
+  "Contextual UI": "IU contextuelle"
+}

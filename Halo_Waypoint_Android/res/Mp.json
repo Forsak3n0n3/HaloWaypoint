@@ -1,0 +1,16 @@
+{
+  "Error.500.StatusText": "500 Errore interno del server",
+  "Error.500.Title": "Perturbazione nell'iperspazio.",
+  "Error.500.AlternateTitle": "Connessione terminata. Inizializzazione Protocollo Cole.",
+  "Error.500.Description": "Servizio attualmente non disponibile, riprova più tardi.",
+  "Error.500.TopEngineerFlavorDescription": "I tecnici sono impegnati.",
+  "Error.404.StatusText": "404 Non trovato",
+  "Error.404.Title": "Contenuto non disponibile.",
+  "Error.404.AlternateTitle": "Siamo spiacenti",
+  "Error.404.Description": "Stiamo riscontrando un problema, riprova più tardi.",
+  "Error.403.StatusText": "Accesso negato",
+  "Error.403.Title": "Accesso limitato",
+  "Error.403.AlternateTitle": "Autorizzazione aggiuntiva richiesta",
+  "Error.403.Description": "Non disponi dell'autorizzazione per visualizzare questo contenuto. Se credi ci sia un errore, torna indietro e riprova.",
+  "Alert.NoGameDataFound": "Gioca per abilitare il monitoraggio delle statistiche e le integrazioni all'interno del gioco."
+}
