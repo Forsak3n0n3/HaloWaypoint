@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<commands>
+	<control name="Btn_BCapture">
+		<event type="XM_PRESS">
+			<command>
+				<response>navigateto</response>
+				<param name="xpath">%PARENT_XPATH</param>
+			</command>
+			<command>
+				<response>closelayer</response>
+				<param name="layer">overlay</param>
+			</command>
+			<command>
+				<response>closelayer</response>
+				<param name="layer">dialogtemp</param>
+			</command>
+		</event>
+	</control>
+</commands>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

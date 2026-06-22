@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<commands> <!--
+  <control name="cat_icons">
+    <event type="XM_AURIC_INIT">
+      <command>
+        <response>playanimation</response>
+        <param name="target">cat_icons</param>
+        <param name="anim">Career</param>
+      </command>
+    </event>
+  </control> -->
+</commands>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

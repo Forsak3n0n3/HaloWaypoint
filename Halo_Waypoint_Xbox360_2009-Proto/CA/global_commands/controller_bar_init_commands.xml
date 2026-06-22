@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<commands>
+	<control name="Controller_BtnBar">
+		<event type="XM_AURIC_INIT">
+			<command>
+				<response>settext</response>
+				<param name="target">Controller_BtnBar</param>
+				<param name="xpath" data_assoc="0">%BASE_XPATH/xui_template/controller_button_bar/a_button/label_text/text()</param>
+				<param name="xpath" data_assoc="1">%BASE_XPATH/xui_template/controller_button_bar/b_button/label_text/text()</param>
+				<param name="xpath" data_assoc="2">%BASE_XPATH/xui_template/controller_button_bar/y_button/label_text/text()</param>
+				<param name="xpath" data_assoc="3">%BASE_XPATH/xui_template/controller_button_bar/friends_button/label_text/text()</param>
+				<param name="xpath" data_assoc="4">%BASE_XPATH/xui_template/controller_button_bar/friends_button/label_contextual_text/text()</param>
+			</command>
+		</event>
+	</control>
+</commands>

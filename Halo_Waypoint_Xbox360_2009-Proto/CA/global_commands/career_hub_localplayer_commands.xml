@@ -1,0 +1,16 @@
+<commands>
+	<control name="TopScene">
+		<event type="XM_AURIC_INIT">
+			<command>
+				<response>setshow</response>
+				<param name="target">Scn_FriendCompare</param>
+				<param name="value">false</param>
+			</command>
+			<command>
+				<response>setshow</response>
+				<param name="target">Btn_List_AD</param>
+				<param name="value">true</param>
+			</command>
+		</event>
+	</control>
+</commands>

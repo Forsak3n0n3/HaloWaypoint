@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<commands>
+	<control name="Btn_YCapture">
+		<event type="XM_PRESS">
+			<command>
+				<response>showgamercard</response>
+			</command>
+		</event>
+	</control>
+</commands>

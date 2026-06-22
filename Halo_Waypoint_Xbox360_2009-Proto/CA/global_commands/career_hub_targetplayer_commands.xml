@@ -1,0 +1,36 @@
+<commands>
+	<control name="TopScene">
+		<event type="XM_AURIC_INIT">
+			<command>
+				<response>setshow</response>
+				<param name="target">Scn_FriendCompare</param>
+				<param name="value">true</param>
+			</command>
+			<command>
+				<response>setshow</response>
+				<param name="target">Btn_List_AD</param>
+				<param name="value">false</param>
+			</command>
+			<command>
+				<response>settext</response>
+				<param name="target">Lbl_Btm_AwardsUnlocked</param>
+				<param name="xpath">%BASE_XPATH/contents/compare_friend/label_awards_unlocked/text()</param>
+			</command>
+			<command>
+				<response>settext</response>
+				<param name="target">Lbl_Btm_AchievementsUnlocked</param>
+				<param name="xpath">%BASE_XPATH/contents/compare_friend/label_achievements_unlocked/text()</param>
+			</command>
+			<command>
+				<response>settext</response>
+				<param name="target">Lbl_Btm_NextLevel</param>
+				<param name="xpath">%BASE_XPATH/contents/compare_friend/label_nextlevel/text()</param>
+			</command>
+			<command>
+				<response>settext</response>
+				<param name="target">Btn_Bottom_HaloGamerscore</param>
+				<param name="xpath">%BASE_XPATH/contents/compare_friend/label_halogamerscore/text()</param>
+			</command>
+		</event>
+	</control>
+</commands>
