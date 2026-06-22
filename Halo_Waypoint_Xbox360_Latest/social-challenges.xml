@@ -1,0 +1,31 @@
+﻿<challenges>
+  <active>11</active>
+  <completed>3245</completed>
+  <pending>6</pending>
+  <challenge>
+    <type>Firefight</type>
+    <name>moo</name>
+    <time_limit>15m</time_limit>
+    <expiration>May 31, 2012 1:24am</expiration>
+    <constraints>
+      <constraint>
+        <type>one</type>
+        <choice>Bar</choice>
+      </constraint>
+    </constraints>
+    <goal>Shoot 15 goblins in 15m. pew pew pew</goal>
+  </challenge>
+  <challenge>
+    <type>Firefight</type>
+    <name>foo</name>
+    <time_limit>15m</time_limit>
+    <expiration>May 31, 2012 1:24am</expiration>
+    <constraints>
+      <constraint>
+        <type>one</type>
+        <choice>Bar</choice>
+      </constraint>
+    </constraints>
+    <goal>Shoot 15 goblins in 15m. pew pew pew</goal>
+  </challenge>
+</challenges>

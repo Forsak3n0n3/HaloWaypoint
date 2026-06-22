@@ -1,0 +1,80 @@
+<root>
+  <metadata>
+    <stats>
+      <weapons>
+  <!-- Weapon Name and Descriptions Mapped to the ID from the service call-->
+        <weaponlist>
+          <!-- the local configuration -->
+          <_locDefinition>
+            <_locTag _locAttrData="officialName,display,desc">weapon</_locTag>
+          </_locDefinition>
+          <weapon _locID="reach_weapon_0" id="0" officialName="不明事件" display="不明事件" desc="這些不是您要找的統計資料。"/>
+          <!-- Used for everything considered "legacy" as well-->
+          <weapon _locID="reach_weapon_1" id="1" officialName="守護者" display="守護者" desc="再次死於非命。"/>
+          <weapon _locID="reach_weapon_2" id="2" officialName="機密" display="機密" desc="每個人都有秘密。"/>
+          <weapon _locID="reach_weapon_3" id="3" officialName="人工智慧自殺" display="人工智慧自殺" desc="現在就不太有智慧了，對吧？"/>
+          <weapon _locID="reach_weapon_4" id="4" officialName="麥格農手槍：M6G" display="麥格農手槍" desc="所有 UNSC 人員的標準裝備，因它的高耐用性及可靠性而大受讚揚。其中還有數種搭配了智慧連結 KFA-2 雙倍狙擊鏡。"/>
+          <weapon _locID="reach_weapon_5" id="5" officialName="衝鋒槍：MA37 ICWS" display="衝鋒槍" desc="能夠持續射擊的氣動式全自動步槍，點放射擊時的準確度最高，近距離戰鬥時的威力極強。"/>
+          <weapon _locID="reach_weapon_6" id="6" officialName="神射手步槍：M392" display="神射手步槍" desc="在 2548 年前，神射手步槍是 UNSC 各部門廣為使用的武器。但現在除了陸軍之外的其他 UNSC 部門，已經使用 BR55 來取代神射手步槍。"/>
+          <weapon _locID="reach_weapon_7" id="7" officialName="霰彈槍：M45 TS" display="霰彈槍" desc="特殊用途武器，適合在各種交火距離有限、不需要穿透目標，但需要高嚇阻力的狀況下使用。"/>
+          <weapon _locID="reach_weapon_8" id="8" officialName="狙擊步槍：SRS99" display="狙擊步槍" desc="陸軍在 2460 年首次將 SRS 引進軍隊。而因為 SRS99 本身的模組擴充能力及製造商持續提供的支援服務，讓 SRS99 從 2521 年開始，成為 UNSC 各部門所採用的武器。"/>
+          <weapon _locID="reach_weapon_9" id="9" officialName="火箭發射筒：M41 SSR" display="火箭發射筒" desc="M41 能夠對步兵及載具發射雙 M19 SSM 102 公釐高爆性錐形裝藥炸彈，結果通常相當令人滿意。"/>
+          <weapon _locID="reach_weapon_10" id="10" officialName="斯巴達雷射：WAV M6 GGNR" display="斯巴達雷射" desc="導向能源武器，它的電池節能設計讓使用者必須先把瞄準雷射照在目標上，然後雷射槍會隨即充能並發射。雖然它的發射速率較慢，但卻是 UNSC 軍火庫中威力最強大的攜帶型武器之一。"/>
+          <weapon _locID="reach_weapon_11" id="11" officialName="破片手榴彈：M9 HE-DP" display="破片手榴彈" desc="屬於 UNSC 的標準配備的破片手榴彈。"/>
+          <weapon _locID="reach_weapon_12" id="12" officialName="榴彈槍：M319 IGL" display="榴彈槍" desc="M319 的操作簡單、耐用，且火力強大，因此自從 2263 年正式引進 UNSC 陸軍後，M319 就成為 UNSC 陸軍軍火庫中的重要武器。"/>
+          <weapon _locID="reach_weapon_13" id="13" officialName="電漿手槍：T-25 DEP" display="電漿手槍" desc="這種小型能量武器有兩種發射模式：半自動導向及半導向範圍性。但如果使用第二種範圍性發射模式，會大幅縮短電池壽命。"/>
+          <weapon _locID="reach_weapon_14" id="14" officialName="刺針槍：T-33 GML" display="刺針槍" desc="它會發射非常長、非常尖的子彈，因此被稱為「刺針槍」。這些子彈會在發射後會受某種不明機制的引導，並在射進目標柔軟身體組織的數秒後爆炸。"/>
+          <weapon _locID="reach_weapon_15" id="15" officialName="電漿槍：T-25 DER" display="電漿槍" desc="常見的輕型電漿武器，深受星盟軍隊的喜愛。"/>
+          <weapon _locID="reach_weapon_16" id="16" officialName="電漿連發槍：T-51 DER/I" display="電漿連發槍" desc="我們直到最近才發現星盟使用這種武器，而且數量非常稀少。這很有可能是星盟的新武器，或是某個部門專屬的武器。"/>
+          <weapon _locID="reach_weapon_17" id="17" officialName="刺針步槍：T-31 步槍" display="刺針步槍" desc="它的子彈飛行速度比刺針槍的子彈快，而且彈道也比較直，但仍會在射進目標柔軟的身體組織數秒後爆炸。"/>
+          <weapon _locID="reach_weapon_18" id="18" officialName="釘槍：T-25 卡賓槍" display="釘槍" desc="邪惡、危險的釘槍是根據鬼面獸在加入星盟之前的科技技術所製造的武器，因此深受鬼面獸的喜愛。它所使用的彈匣裡有 48 根釘子。"/>
+          <weapon _locID="reach_weapon_19" id="19" officialName="電漿發射器：T-52 GML/E" display="電漿發射器" desc="這個武器系統能夠向單一目標發射並引導最多 4 發超熱電漿束，而且在操作者死亡後，電漿束仍會繼續朝目標射去。"/>
+          <weapon _locID="reach_weapon_20" id="20" officialName="重力鎚：T-2 EW/H" display="重力鎚" desc="它的頭部有個會放射出動力脈衝 (可達 4.5 公尺) 的力場產生器。至於這種武器功能的確實產生機制，我們仍在調查中。"/>
+          <weapon _locID="reach_weapon_21" id="21" officialName="能量劍：T-1 EW/S" display="能量劍" desc="這種武器是由握把及劍身投射器所組成。握把裡有個能量儲存及產生裝置，而當劍身投射器啟動時，會產生由被固定在能量場內的電漿所組成的劍身。"/>
+          <weapon _locID="reach_weapon_22" id="22" officialName="電漿手榴彈：T-1 AP-G" display="電漿手榴彈" desc="有危險吸附功能的高爆性星盟手榴彈。"/>
+          <weapon _locID="reach_weapon_23" id="23" officialName="衝擊步槍：T-50 DER/H" display="衝擊步槍" desc="這種武器使用小型彈匣，且影響範圍很大，因此特別適合用來讓載具翻覆。"/>
+          <weapon _locID="reach_weapon_24" id="24" officialName="幽靈號：T-32 RAV" display="幽靈號" desc="這是星盟的基本地面攻擊及偵查載具，配備了兩座發射速度極快的電漿加農砲。"/>
+          <weapon _locID="reach_weapon_25" id="25" officialName="幽魂號：T-32 RAV" display="幽魂號" desc="擁有輕型裝甲的機動砲兵載具，但開放式座位的設計對乘客的保護性不佳。"/>
+          <weapon _locID="reach_weapon_26" id="26" officialName="幽魂號：T-32 RAV (砲手)" display="幽魂號乘客" desc="與 T-26 型幽魂號相較之下，T-32 型幽魂號的電漿迫擊砲發射速度較快，但威力較低。"/>
+          <weapon _locID="reach_weapon_27" id="27" officialName="亡魂號：T-26 AGC (駕駛)" display="亡魂號" desc="被稱為亡魂號的攻擊砲座是星盟的主要戰鬥裝甲載具。它有圓弧狀的外表及厚重的裝甲，但操控性卻意外地好。"/>
+          <weapon _locID="reach_weapon_28" id="28" officialName="亡魂號：T-26 AGC (砲手)" display="亡魂號砲手" desc="許多在 2549 年後生產的亡魂號都多了 1 個乘客座位，而該乘客可操作環狀砲座上的 T-52 DESW 電漿加農砲。"/>
+          <weapon _locID="reach_weapon_29" id="29" officialName="妖姬號：T-26 GSA" display="妖姬號" desc="星盟軍隊的主要地面支援飛行載具。" image="/images/reachstats/weapons/banshee.png"/>
+          <weapon _locID="reach_weapon_30" id="30" officialName="妖姬號炸彈：T-26 GSA" display="妖姬號炸彈" desc="標準 T-26 平台的次要武器，裝填速度較慢，但直接命中的破壞力很驚人。"/>
+          <weapon _locID="reach_weapon_31" id="31" officialName="天使號：T-31 XMF" display="天使號" desc="戰鬥力非常強的載具，擁有厚實的護盾，而且操控性極佳。" image="/images/reachstats/weapons/seraph.png"/>
+          <weapon _locID="reach_weapon_32" id="32" officialName="貓鼬號：M274 ULATV" display="貓鼬號" desc="這是純運輸用載具，它的移動速度快，且操控性強，但卻沒有攻擊或防禦的能力。"/>
+          <weapon _locID="reach_weapon_33" id="33" officialName="疣豬號：M12 FAV" display="疣豬號" desc="疣豬號很常見，可說是由 3,000 公斤的燃料噴射彈道聚碳酸酯、鈦金屬及奈米碳管所組成的載具。"/>
+          <weapon _locID="reach_weapon_34" id="34" officialName="疣豬號：M41 LAAG" display="疣豬號砲手" desc="M41 輕型防空砲是外部動力、三砲管、旋轉射擊的機槍。雖然對於長程目標的準確度不高，但它的穿透力極佳，而且還有高發射速率。"/>
+          <weapon _locID="reach_weapon_35" id="35" officialName="疣豬號：M68 ALIM" display="疣豬號電磁砲砲手" desc="電磁砲是極佳的反載具武器，但不大適合用來對付大批的步兵單位。"/>
+          <weapon _locID="reach_weapon_36" id="36" officialName="疣豬號：M79 MLRS" display="疣豬號火箭砲手" desc="這個多重砲管火箭發射系統可 360 度轉動，還擁有致命的摧毀能力。"/>
+          <weapon _locID="reach_weapon_37" id="37" officialName="天蠍號：M808 MBT" display="天蠍號" desc="UNSC 的主要戰鬥坦克，即使到了戰爭晚期的現在，仍為戰鬥效率非常高的載具。"/>
+          <weapon _locID="reach_weapon_38" id="38" officialName="天蠍號：M247 MMG" display="天蠍號砲手" desc="使用 M247T 7.62 公釐子彈的中型機槍。"/>
+          <weapon _locID="reach_weapon_39" id="39" officialName="獵鷹號 UH-144" display="獵鷹號" desc="許多獵鷹號都配備了前射式武器平台。"/>
+          <weapon _locID="reach_weapon_40" id="40" officialName="獵鷹號 UH-144" display="獵鷹號砲手" desc="每架 UH-144 的側邊，都裝有針對載具的戰鬥角色所設計的武器系統。"/>
+          <weapon _locID="reach_weapon_41" id="41" officialName="掉落傷害" display="掉落傷害" desc="啊啊啊啊！"/>
+          <weapon _locID="reach_weapon_42" id="42" officialName="碰撞傷害" display="碰撞" desc="我要打電話給律師！"/>
+          <weapon _locID="reach_weapon_43" id="43" officialName="近戰" display="近戰" desc="別打臉！"/>
+          <weapon _locID="reach_weapon_44" id="44" officialName="爆炸" display="爆炸" desc="轟！"/>
+          <weapon _locID="reach_weapon_45" id="45" officialName="生日派對爆炸" display="生日派對爆炸" desc="許個願吧！"/>
+          <weapon _locID="reach_weapon_46" id="46" officialName="旗幟" display="旗幟" desc="它就在一個意想不到的地方。"/>
+          <weapon _locID="reach_weapon_47" id="47" officialName="炸彈：第 14 號反坦克地雷" display="炸彈近戰" desc="我要報復你！"/>
+          <weapon _locID="reach_weapon_48" id="48" officialName="炸彈爆炸" display="炸彈爆炸" desc="有人陷害我。"/>
+          <weapon _locID="reach_weapon_49" id="49" officialName="聖骸：頭顱" display="聖骸近戰" desc="具備標準的資訊儲存功能及知覺感官的外殼。"/>
+          <weapon _locID="reach_weapon_50" id="50" officialName="傳送器" display="遙控手榴彈" desc="把我傳送上去！"/>
+          <weapon _locID="reach_weapon_51" id="51" officialName="傳送傷害" display="傳送傷害" desc="牛頓大反擊！"/>
+          <weapon _locID="reach_weapon_52" id="52" officialName="護甲鎖" display="護甲鎖" desc="雖然護甲鎖目前仍在開發階段的前期，但已經是效果極佳的武器。它的本質幾乎和產生它的星盟配備一模一樣。"/>
+          <weapon _locID="reach_weapon_53" id="53" officialName="目標定位器：H-165 FOM" display="目標定位器" desc="只要有目標定位器，砲擊或空襲的準確性就會非常高。"/>
+          <weapon _locID="reach_weapon_54" id="54" officialName="重型機槍：M247H" display="砲座機槍" desc="超級戰士強壯到可以輕易地移除，或說得更精確點，扯下機槍三腳臺座上的砲座機槍。雖然這會中斷機槍原本的自動彈藥供應，但超級戰士只要使用機槍裡剩餘的彈藥，就能發揮驚人的戰鬥能力。"/>
+          <weapon _locID="reach_weapon_55" id="55" officialName="電漿加農砲：T-52 DESW" display="電漿砲塔" desc="自從鬼面獸在星盟裡有顯著的地位後，T-52 DESW 電漿加農砲就成為戰場上非常常見的武器。"/>
+          <!-- this is the support weapon plasma turret, mounted or otherwise -->
+          <weapon _locID="reach_weapon_56" id="56" officialName="機密" display="機密" desc="機密"/>
+          <weapon _locID="reach_weapon_57" id="57" officialName="機密" display="機密" desc="機密"/>
+          <weapon _locID="reach_weapon_58" id="58" officialName="暗影砲塔：T-26 ASG" display="暗影砲塔" desc="星盟地面部隊通常會佈署固定式能量武器砲塔來提高防禦能力。"/>
+          <weapon _locID="reach_weapon_59" id="59" officialName="軍刀號：YSS-1000" display="軍刀號" desc="威力強大的軍刀號是專為軌道戰鬥而設計的多功能太空用原型船艦。"/>
+          <weapon _locID="reach_weapon_63" id="63" officialName="瞄準步槍：T-52 SAR" display="瞄準步槍" desc="據說這種導向能量武器的能源來自電池，只要長時間使用就會過熱。"/>
+          <weapon _locID="reach_weapon_64" id="64" officialName="燃料槍：T-33 LAAW" display="燃料槍" desc="肩上型的星盟彈道武器，常用來執行反人員及反載具的任務。"/>
+          <weapon _locID="reach_weapon_74" id="74" officialName="磁力加速砲：15 公分 Mark/2488 1.1GJ MAC 砲" display="MAC 砲" desc="就是這把武器了！"/>
+        </weaponlist>
+      </weapons>
+    </stats>
+  </metadata>
+</root>

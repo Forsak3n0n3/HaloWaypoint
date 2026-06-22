@@ -1,0 +1,1025 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+<!-- use_auric_site=true means connect to auric server, use_auric_site=means use local file system on the xbox -->
+	<use_auric_site>false</use_auric_site>
+
+	<!-- disables exiting waypoint at the start screen -->
+	<disable_exit>false</disable_exit>
+
+	<!-- use_auric_site=true means we will enable business inteligence to work even when using local files -->
+	<!-- it is ignored when running from web -->
+	<test_bi_with_local_content>false</test_bi_with_local_content>
+
+	<!-- Transport.Local.ini for local server on certain9, or Transport.Partner.ini to connect to auric server on partnernet -->
+	<auric_transport_ini>Transport.Partner.ini</auric_transport_ini>
+
+	<!-- skips esrb and start screeen -->
+    <!--<quick_startup>true</quick_startup>-->
+    <!--<quick_start_screen>Complex</quick_start_screen>-->
+    <!--<quick_start_screen_guid>15f9212a-2754-4e19-9759-ff2a2de4a111</quick_start_screen_guid>-->
+    <!--<quick_start_xui>..\data\dynamic\template_article\template_longlist_article.xur</quick_start_xui>-->
+	<!-- <quick_stats_startup>true</quick_stats_startup> -->
+	<!-- <quick_start_launch_halo>true</quick_start_launch_halo> -->
+	<!-- <quick_start_article_list>true</quick_start_article_list> -->
+
+	<!-- 
+		disable the button bar? can be useful to debug memory issues since the button bar is one of those things that happens every frame
+		<disable_button_bar>true</disable_button_bar>
+		<disable_ticker>true</disable_ticker>
+	-->  
+    <!-- Enable/Disable Wonder Wall tilting capability using the right stick -->
+    <wonder_wall_tilt>false</wonder_wall_tilt>
+    <console_overlay>false</console_overlay>
+    <console_overlay_line_count>4</console_overlay_line_count>
+	
+    <asset_cache_size>50</asset_cache_size>
+
+	<stats>
+		<!--
+			show 'max image' for all commendations?
+			<force_max_image>true</force_max_image>
+		-->
+		<!--
+			show the grey'd image iron tate for all commendations?
+			<force_grey_image>true</force_grey_image>
+		-->
+		<!--
+			show the '?' for bpr values
+			<force_invalid_bpr>true</force_invalid_bpr>
+		-->
+		<!--
+			<override_daily_expired>2011-02-11T11:00:00Z</override_daily_expired>
+			<override_weekly_expired>2011-03-15T11:32:20Z</override_weekly_expired>    
+		-->
+			<!--<user_remap>
+				<user>
+					<prod>cocopjojo</prod>
+					<partner>Xe48a7b9acHHIEJ</partner>
+				</user>
+				<user>
+					<prod>c0uchm0nster</prod>
+					<partner>Xe483b7258LLMDR</partner>
+				</user>
+				<user>
+					<prod>mafkis</prod>
+					<partner></partner>
+				</user>
+				<user>
+					<prod>vWv KANON vWv</prod>
+					<partner></partner>
+				</user>
+				<user>
+					<prod>vWv BLACKY vWv</prod>
+					<partner>Xe48a7b9acRBLEM</partner>
+				</user>
+				<user>
+					<prod>HoBbYlObBy09</prod>
+					<partner>Xe48a7b9acHHIEJ</partner>
+				</user>
+			</user_remap>-->
+	</stats>
+
+	<!-- profiler settings -->
+	<profiler>
+		<!--
+		this toggles the activation of profile scope timers in code
+		(see D3D_TIMED_CALL(), XUI_TIMED_CALL() etc...)
+		-->
+		<scope_timer_enable>false</scope_timer_enable>
+		<!--
+		this sets a minimum profile section time threshold for logging a profile section to disk
+		Use any value <=0 to have no threshold (log everything)
+		units == microseconds
+		-->
+		<section_logging_time_threshold>75000</section_logging_time_threshold>
+	</profiler>
+  
+	<!-- Default xui files and paths -->
+
+	<dynamic_xui_package>game:\auric_xui_dynamic_content.xzp</dynamic_xui_package>
+	<static_xui_package>game:\auric_xui_static_content.xzp</static_xui_package>
+	<static_xui_scene_path>/config/static_xui_package#..\Data\</static_xui_scene_path>
+	<dynamic_xui_scene_name>/root/packed_resource[@name="dynamic_xui"]</dynamic_xui_scene_name>
+	<dynamic_xui_scene_path>/root/packed_resource[@name="dynamic_xui"]#..\Data\</dynamic_xui_scene_path>
+	<dynamic_xui_skin_path>dynamic\skin\auric_skin.xur</dynamic_xui_skin_path>
+	<xui_default_commands_path>game:\</xui_default_commands_path>  
+	<xui_layer_scene_resource>static\layer\layer.xur</xui_layer_scene_resource>
+	<xui_esrb_screen_resource>static\ESRB_screen\ESRB_screen.xur</xui_esrb_screen_resource>
+	<xui_first_screen_resource>static\start_screen\start_screen.xur</xui_first_screen_resource>
+	<xui_loading_screen_resource>static\loading_screen\loading_screen.xur</xui_loading_screen_resource>
+	<xui_animated_background>static\background\background.xur</xui_animated_background>
+	<xui_career_welcome_screen>dynamic\template_career_welcome\template_career_welcome.xur</xui_career_welcome_screen>
+	<notifications_root>/root/category[@name="notifications"]</notifications_root>
+
+	<!-- 
+	This affects when the next level of priority loading will start.
+	This really has changed since it was named, and is now the number of commands which are being processed starting at the
+    highest priority and working down.  Once this number is reached then no more commands will be processed until one has
+    completed.  This does not mean that only 8 commands are being processed at a time since a very low priority could be loading
+    when 8 high priority items come in.  The low priority are still being processed, but the 8 higher priority items will be
+    added to be loaded.
+	-->
+	<auric_connection_count>100</auric_connection_count>
+	
+	<!-- fonts and resx files (the 1st one is implicitly considered to be the default font) -->
+	<!-- fonts and resx files ( the first font defined for a language gets used as the xui "default font" ) -->
+	<localization>
+
+    <language id="XC_LANGUAGE_ENGLISH">
+      <!--  these fonts are legacy support for Reach panels -->
+      <font>
+        <name>BaksheeshBold</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Baksheesh</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensStenMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Spherograms</name>
+        <path>/config/static_xui_package#..\data\static\skin\Spherograms_104.ttf.compressed</path>
+      </font>
+      <font>
+        <name>Subtitle</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <resx>/config/static_xui_package#..\data\static\dialog\EN_DIALOG_MESSAGES.xus</resx>
+		</language>
+
+    <!--Japanese Fonts -->
+	  <language id="XC_LANGUAGE_JAPANESE">
+      <!--  these fonts are legacy support for Reach panels -->
+      <font>
+        <name>BaksheeshBold</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularJPN.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Baksheesh</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularJPN.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularJPN.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensStenMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularJPN.TTF.compressed</path>
+      </font>
+	    <font>
+		    <name>Spherograms</name>
+		    <path>/config/static_xui_package#..\data\static\skin\Spherograms_104.ttf.compressed</path>
+	    </font>
+      <font>
+        <name>Subtitle</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularJPN.TTF.compressed</path>
+      </font>
+		  <resx>/config/static_xui_package#..\data\static\dialog\JA_DIALOG_MESSAGES.xus</resx>
+	  </language>
+
+	  <language id="XC_LANGUAGE_GERMAN">
+      <!--  these fonts are legacy support for Reach panels -->
+      <font>
+        <name>BaksheeshBold</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Baksheesh</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensStenMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Spherograms</name>
+        <path>/config/static_xui_package#..\data\static\skin\Spherograms_104.ttf.compressed</path>
+      </font>
+      <font>
+        <name>Subtitle</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <resx>/config/static_xui_package#..\data\static\dialog\DE_DIALOG_MESSAGES.xus</resx>
+	  </language>
+
+    <language id="XC_LANGUAGE_FRENCH">
+      <!--  these fonts are legacy support for Reach panels -->
+      <font>
+        <name>BaksheeshBold</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Baksheesh</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensStenMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Spherograms</name>
+        <path>/config/static_xui_package#..\data\static\skin\Spherograms_104.ttf.compressed</path>
+      </font>
+      <font>
+        <name>Subtitle</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+		  <resx>/config/static_xui_package#..\data\static\dialog\FR_DIALOG_MESSAGES.xus</resx>
+	  </language>
+
+    <language id="XC_LANGUAGE_SPANISH_ES">
+      <!--  these fonts are legacy support for Reach panels -->
+      <font>
+        <name>BaksheeshBold</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Baksheesh</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensStenMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Spherograms</name>
+        <path>/config/static_xui_package#..\data\static\skin\Spherograms_104.ttf.compressed</path>
+      </font>
+      <font>
+        <name>Subtitle</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <resx>/config/static_xui_package#..\data\static\dialog\ES-ES_DIALOG_MESSAGES.xus</resx>
+    </language>
+
+    <language id="XC_LANGUAGE_SPANISH_MX">
+      <!--  these fonts are legacy support for Reach panels -->
+      <font>
+        <name>BaksheeshBold</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Baksheesh</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensStenMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Spherograms</name>
+        <path>/config/static_xui_package#..\data\static\skin\Spherograms_104.ttf.compressed</path>
+      </font>
+      <font>
+        <name>Subtitle</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <resx>/config/static_xui_package#..\data\static\dialog\ES-MX_DIALOG_MESSAGES.xus</resx>
+    </language>
+
+    <language id="XC_LANGUAGE_ITALIAN">
+      <!--  these fonts are legacy support for Reach panels -->
+      <font>
+        <name>BaksheeshBold</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Baksheesh</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensStenMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Spherograms</name>
+        <path>/config/static_xui_package#..\data\static\skin\Spherograms_104.ttf.compressed</path>
+      </font>
+      <font>
+        <name>Subtitle</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <resx>/config/static_xui_package#..\data\static\dialog\IT_DIALOG_MESSAGES.xus</resx>
+    </language>
+
+    <language id="XC_LANGUAGE_KOREAN">
+      <!--  these fonts are legacy support for Reach panels -->
+      <font>
+        <name>BaksheeshBold</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularKOR.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Baksheesh</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularKOR.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularKOR.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensStenMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularKOR.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Spherograms</name>
+        <path>/config/static_xui_package#..\data\static\skin\Spherograms_104.ttf.compressed</path>
+      </font>
+      <font>
+        <name>Subtitle</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularKOR.TTF.compressed</path>
+      </font>
+      <resx>/config/static_xui_package#..\data\static\dialog\KO_DIALOG_MESSAGES.xus</resx>
+    </language>
+
+    <language id="XC_LANGUAGE_TCHINESE">
+      <!--  these fonts are legacy support for Reach panels -->
+      <font>
+        <name>BaksheeshBold</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularCHT.TTF</path>
+      </font>
+      <font>
+        <name>Baksheesh</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularCHT.TTF</path>
+      </font>
+      <font>
+        <name>KonsensMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularCHT.TTF</path>
+      </font>
+      <font>
+        <name>KonsensStenMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularCHT.TTF</path>
+      </font>
+      <font>
+        <name>Spherograms</name>
+        <path>/config/static_xui_package#..\data\static\skin\Spherograms_104.ttf.compressed</path>
+      </font>
+      <font>
+        <name>Subtitle</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularCHT.TTF</path>
+      </font>
+      <resx>/config/static_xui_package#..\data\static\dialog\ZH-CHT_DIALOG_MESSAGES.xus</resx>
+    </language>
+
+    <language id="XC_LANGUAGE_PORTUGUESE">
+      <!--  these fonts are legacy support for Reach panels -->
+      <font>
+        <name>BaksheeshBold</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Baksheesh</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensStenMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Spherograms</name>
+        <path>/config/static_xui_package#..\data\static\skin\Spherograms_104.ttf.compressed</path>
+      </font>
+      <font>
+        <name>Subtitle</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <resx>/config/static_xui_package#..\data\static\dialog\PT-BR_DIALOG_MESSAGES.xus</resx>
+    </language>
+
+    <language id="XC_LANGUAGE_POLISH">
+      <!--  these fonts are legacy support for Reach panels -->
+      <font>
+        <name>BaksheeshBold</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularRUPO.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Baksheesh</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularRUPO.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularRUPO.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensStenMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularRUPO.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Spherograms</name>
+        <path>/config/static_xui_package#..\data\static\skin\Spherograms_104.ttf.compressed</path>
+      </font>
+      <font>
+        <name>Subtitle</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularRUPO.TTF.compressed</path>
+      </font>
+      <resx>/config/static_xui_package#..\data\static\dialog\PL_DIALOG_MESSAGES.xus</resx>
+    </language>
+
+    <language id="XC_LANGUAGE_RUSSIAN">
+      <!--  these fonts are legacy support for Reach panels -->
+      <font>
+        <name>BaksheeshBold</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularRUPO.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Baksheesh</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularRUPO.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularRUPO.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensStenMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularRUPO.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Spherograms</name>
+        <path>/config/static_xui_package#..\data\static\skin\Spherograms_104.ttf.compressed</path>
+      </font>
+      <font>
+        <name>Subtitle</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegularRUPO.TTF.compressed</path>
+      </font>
+      <resx>/config/static_xui_package#..\data\static\dialog\RU_DIALOG_MESSAGES.xus</resx>
+    </language>
+
+    <language id="XC_LANGUAGE_FINNISH">
+      <!--  these fonts are legacy support for Reach panels -->
+      <font>
+        <name>BaksheeshBold</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Baksheesh</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensStenMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Spherograms</name>
+        <path>/config/static_xui_package#..\data\static\skin\Spherograms_104.ttf.compressed</path>
+      </font>
+      <font>
+        <name>Subtitle</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <resx>/config/static_xui_package#..\data\static\dialog\FI_DIALOG_MESSAGES.xus</resx>
+    </language>
+
+    <language id="XC_LANGUAGE_DUTCH">
+      <!--  these fonts are legacy support for Reach panels -->
+      <font>
+        <name>BaksheeshBold</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Baksheesh</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensStenMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Spherograms</name>
+        <path>/config/static_xui_package#..\data\static\skin\Spherograms_104.ttf.compressed</path>
+      </font>
+      <font>
+        <name>Subtitle</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <resx>/config/static_xui_package#..\data\static\dialog\NL_DIALOG_MESSAGES.xus</resx>
+    </language>
+
+    <language id="XC_LANGUAGE_NORWEGIAN">
+      <!--  these fonts are legacy support for Reach panels -->
+      <font>
+        <name>BaksheeshBold</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Baksheesh</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensStenMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Spherograms</name>
+        <path>/config/static_xui_package#..\data\static\skin\Spherograms_104.ttf.compressed</path>
+      </font>
+      <font>
+        <name>Subtitle</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <resx>/config/static_xui_package#..\data\static\dialog\NB_DIALOG_MESSAGES.xus</resx>
+    </language>
+
+    <language id="XC_LANGUAGE_DANISH">
+      <!--  these fonts are legacy support for Reach panels -->
+      <font>
+        <name>BaksheeshBold</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Baksheesh</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>KonsensStenMedium</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHRegular.TTF.compressed</path>
+      </font>
+      <font>
+        <name>Spherograms</name>
+        <path>/config/static_xui_package#..\data\static\skin\Spherograms_104.ttf.compressed</path>
+      </font>
+      <font>
+        <name>Subtitle</name>
+        <path>/config/static_xui_package#..\data\static\skin\BAKSHEESHBold.TTF.compressed</path>
+      </font>
+      <resx>/config/static_xui_package#..\data\static\dialog\DA_DIALOG_MESSAGES.xus</resx>
+    </language>
+  
+  </localization>
+
+	<!-- channel client image path(s) NOTE: only the Release config version is needed when we ship -->
+	<channel_client_xex configuration="Debug">auricDebug.xex</channel_client_xex>
+	<channel_client_xex configuration="Profile">auricProfile.xex</channel_client_xex>
+	<channel_client_xex configuration="Release">default.xex</channel_client_xex>
+
+  <video>
+    <!--  markzhdev=10.194.178.41; halotempserver=10.125.192.135 
+    these override whatever the article says
+    <host>10.125.192.135</host>
+    <url>cdn/assets/videos/test/test4.ism</url>
+    <subtitles>http://10.125.192.135/cdn/assets/test/RvB_Ep65_HD_Marketplace.smi</subtitles>
+    -->
+
+    <!--
+	    eDisplayMode_Auto = 0,         // THIS CAUSES AN ASSERT - compositorxuivideo.cpp(291): !"Display mode is not supported"
+	    eDisplayMode_Letterbox=1,        // fill the control, maintaining aspect ratio by letterboxing
+	    eDisplayMode_Zoom=2,             // fill the control, maintaining aspect ratio by cropping out undisplayable portions
+	    eDisplayMode_LinearStretch=3,    // fill the control, ignoring aspect ratio
+	    eDisplayMode_Native=4,           // The image will not be resized
+    -->
+    <!-- uses: template_video_player.xui, control: vid_hi_def -->
+    <hidef_display_mode>1</hidef_display_mode>
+    <!-- uses: template_video_player.xui, control: vid_lo_def -->
+    <lodef_display_mode>1</lodef_display_mode>
+    <no_video_ads>false</no_video_ads>
+    <subtitle_font_size>10</subtitle_font_size>
+  </video>
+
+  <!--TREVOR: EDIT THIS VALUE-->
+	<xui_720_widescreen_margin>190</xui_720_widescreen_margin>
+	<xui_480_widescreen_margin>0</xui_480_widescreen_margin>
+	<!--TREVOR: EDIT THIS VALUE-->
+	
+	<!-- countdown event xpath -->
+	<countdown_event>
+		<!-- NOTE: this is relative to the career data base xpath, defined below -->
+		<target_date_xpath>/countdown/events/Event/UtcTime/text()</target_date_xpath>
+	</countdown_event>
+	
+	<!-- motd xpath NOTE: this is relative to the career data base xpath, defined below -->
+	<motd_text_xpath>/motd/text/text()</motd_text_xpath>
+	<motd_date_xpath>/motd/UtcTime/text()</motd_date_xpath>
+	
+	<!--
+	career data xpath format strings
+	-->
+
+	<!-- base xpath to career data -->
+	<career_data>
+		<!-- is the loading of career data enabled? -->
+		<enabled>true</enabled>
+		
+		<!-- when running a local deployment of data (development, using placeholder career data) -->
+		<base_xpath_local_deployment>/root/dummy_data</base_xpath_local_deployment>
+		<!-- when running from back end data (real-world) -->
+		<base_xpath_auric_deployment>/root/data</base_xpath_auric_deployment>
+
+		<!--
+		to use the reference data override requires that Transport.ini [XmlManager] HashRequired=false
+		<override_reference_data>http://deployments.halowaypoint.com/career/9178961cadb947a58ad5f76dfc64c289/en/reference.xml.zip.xml</override_reference_data>
+		-->
+
+		<!-- general career data xpaths -->
+
+		<!-- achievement xpaths -->
+		<achievement>
+			<!-- reference data -->
+			<reference>
+				<metadatas_title_set_count_tag>AchievementsMetadata</metadatas_title_set_count_tag>
+				<metadatas_xpath>/reference/allAchievementsMetadata/AchievementsMetadatas</metadatas_xpath>
+				<metadatas_title_xpath>/reference/allAchievementsMetadata/AchievementsMetadatas/AchievementsMetadata[%d]</metadatas_title_xpath>
+				<metadatas_title_achievements_xpath>/reference/allAchievementsMetadata/AchievementsMetadatas/AchievementsMetadata[%d]/Achievements</metadatas_title_achievements_xpath>
+				<metadata_achievement_count_tag>AchievementMetadata</metadata_achievement_count_tag>
+				<metadata_achievement_id>/reference/allAchievementsMetadata/AchievementsMetadatas/AchievementsMetadata[%d]/Achievements/AchievementMetadata[%d]/AchievementId/text()</metadata_achievement_id>
+				<metadata_title_id>/reference/allAchievementsMetadata/AchievementsMetadatas/AchievementsMetadata[%d]/Achievements/AchievementMetadata[%d]/TitleId/text()</metadata_title_id>
+				<metadata_image_id>/reference/allAchievementsMetadata/AchievementsMetadatas/AchievementsMetadata[%d]/Achievements/AchievementMetadata[%d]/ImageId/text()</metadata_image_id>
+				<metadata_gamerpoints>/reference/allAchievementsMetadata/AchievementsMetadatas/AchievementsMetadata[%d]/Achievements/AchievementMetadata[%d]/GamerPoints/text()</metadata_gamerpoints>
+				<metadata_name>/reference/allAchievementsMetadata/AchievementsMetadatas/AchievementsMetadata[%d]/Achievements/AchievementMetadata[%d]/Name/text()</metadata_name>
+				<metadata_description>/reference/allAchievementsMetadata/AchievementsMetadatas/AchievementsMetadata[%d]/Achievements/AchievementMetadata[%d]/Description/text()</metadata_description>
+				<metadata_unachieved_description>/reference/allAchievementsMetadata/AchievementsMetadatas/AchievementsMetadata[%d]/Achievements/AchievementMetadata[%d]/UnachievedDescription/text()</metadata_unachieved_description>
+				<metadata_secret>/reference/allAchievementsMetadata/AchievementsMetadatas/AchievementsMetadata[%d]/Achievements/AchievementMetadata[%d]/Secret/text()</metadata_secret>
+				<metadata_archetype>/reference/allAchievementsMetadata/AchievementsMetadatas/AchievementsMetadata[%d]/Achievements/AchievementMetadata[%d]/AchType/text()</metadata_archetype>
+				<metadata_image>/reference/allAchievementsMetadata/AchievementsMetadatas/AchievementsMetadata[%d]/Achievements/AchievementMetadata[%d]/ImageUrl</metadata_image>
+			</reference>
+			<!-- player instance data -->
+			<instance>
+				<metadata_title_count_xpath>/career[@xuid="%I64d"]/allAchievementsEarned/AchievementsEarned</metadata_title_count_xpath>
+				<metadata_title_tag_count>AchievementsEarned</metadata_title_tag_count>
+				<metadata_count_xpath>/career[@xuid="%I64d"]/allAchievementsEarned/AchievementsEarned/AchievementsEarned[%d]/Achievements</metadata_count_xpath>
+				<metadata_tag_count>AchievementEarned</metadata_tag_count>
+				<metadata_achievement_title_id>/career[@xuid="%I64d"]/allAchievementsEarned/AchievementsEarned/AchievementsEarned[%d]/TitleId/text()</metadata_achievement_title_id>
+				<metadata_achievement_id>/career[@xuid="%I64d"]/allAchievementsEarned/AchievementsEarned/AchievementsEarned[@TitleId="%d"]/Achievements/AchievementEarned[%d]/Id/text()</metadata_achievement_id>
+				<metadata_achievement_date>/career[@xuid="%I64d"]/allAchievementsEarned/AchievementsEarned/AchievementsEarned[@TitleId="%d"]/Achievements/AchievementEarned[%d]/EarnedUtc/text()</metadata_achievement_date>
+			</instance>
+		</achievement>
+
+		<!-- medals xpaths -->
+		<medal>
+			<!-- reference data -->
+			<reference>
+				<!-- xpaths for use with count() -->
+				<metadata_countable_xpath>/reference/awards/Medals/Award</metadata_countable_xpath>				
+				<!-- args: (int)index -->
+				<metadata_xpath>/reference/awards/Medals/Award[%d]</metadata_xpath>
+				<metadata_id_xpath>/reference/awards/Medals/Award[%d]/Id/text()</metadata_id_xpath>
+				<metadata_icon_xpath>/reference/awards/Medals/Award[%d]/EarnedLargeImageUrl</metadata_icon_xpath>
+				<metadata_locked_icon_xpath>/reference/awards/Medals/Award[%d]/UnearnedLargeImageUrl</metadata_locked_icon_xpath>
+				
+				<!-- ###stefan $TODO background images cut -->
+				<metadata_name_xpath>/reference/awards/Medals/Award[%d]/Name/text()</metadata_name_xpath>
+				<metadata_sort_id_xpath>/reference/awards/Medals/Award[%d]/SortNumber/text()</metadata_sort_id_xpath>
+				<metadata_rule_id_xpath>/reference/awards/Medals/Award[%d]/RuleId/text()</metadata_rule_id_xpath>
+				<metadata_hidden_xpath>/reference/awards/Medals/Award[%d]/Hidden/text()</metadata_hidden_xpath>
+				<metadata_active_xpath>/reference/awards/Medals/Award[%d]/Visible/text()</metadata_active_xpath>
+				<!-- xpaths for use with count() and requiring args: (int)index -->
+				<metadata_countable_rewards_xpath_by_id>/reference/awards/Medals/Award[@Id="%d"]/RewardIds/Element</metadata_countable_rewards_xpath_by_id>
+				<!-- args: (int)index, (int)index2 -->
+				<metadata_rewards_element_xpath_by_id>/reference/awards/Medals/Award[@Id="%d"]/RewardIds/Element[%d]/text()</metadata_rewards_element_xpath_by_id>
+			</reference>
+			<!-- player instance data -->
+			<instance>
+				<!-- args: (int)xuid -->
+				<metadata_current_medal_xpath>/career[@xuid="%lld"]/currentMedalId/text()</metadata_current_medal_xpath>
+				<metadata_next_medal_xpath>/career[@xuid="%lld"]/nextMedalId/text()</metadata_next_medal_xpath>
+				<!--
+				xpaths for use with count()
+				args: (int)xuid
+				-->
+				<earned_medal_metadata_countable_xpath>/career[@xuid="%lld"]/medalsEarned/EarnedAward</earned_medal_metadata_countable_xpath>
+				<unearned_medal_metadata_countable_xpath>/career[@xuid="%lld"]/medalsUnearned/AwardProgress</unearned_medal_metadata_countable_xpath>
+				<!-- args: (int)xuid, (int)index -->
+				<earned_medal_metadata_xpath>/career[@xuid="%lld"]/medalsEarned/EarnedAward[%d]</earned_medal_metadata_xpath>
+				<earned_medal_metadaata_id_xpath>/career[@xuid="%lld"]/medalsEarned/EarnedAward[%d]/Id/text()</earned_medal_metadaata_id_xpath>
+				<earned_medal_metadata_date_earned_utc_xpath>/career[@xuid="%lld"]/medalsEarned/EarnedAward[%d]/EarnedUtc/text()</earned_medal_metadata_date_earned_utc_xpath>
+				<unearned_medal_metadata_id_xpath>/career[@xuid="%lld"]/medalsUnearned/AwardProgress[%d]/Id/text()</unearned_medal_metadata_id_xpath>
+				<unearned_medal_metadata_score_xpath>/career[@xuid="%lld"]/medalsUnearned/AwardProgress[%d]/CurrentNumber/text()</unearned_medal_metadata_score_xpath>
+			</instance>
+		</medal>
+		
+		<!-- rules -->
+		<rule>
+			<!-- reference data -->
+			<reference>
+				<!-- used for getting the count of things -->
+				<metadata_xpath_count>/reference/rules</metadata_xpath_count>
+				<metadata_xpath_rule_tag>Rule</metadata_xpath_rule_tag>
+				<metadata_xpath_for_rule_count>/reference/rules/Rule[%d]/Rules</metadata_xpath_for_rule_count>
+				<metadata_rule_count_subnode>Element</metadata_rule_count_subnode>
+				<!-- args: (int)index -->
+				<metadata_xpath>/reference/rules/Rule[%d]</metadata_xpath>
+				<!-- args: (long)id -->
+				<metadata_xpath_by_id>/reference/rules/Rule[@Id="%d"]</metadata_xpath_by_id>
+				<metadata_rule_id>/reference/rules/Rule[%d]/Id/text()</metadata_rule_id>
+				<metadata_rule_type>/reference/rules/Rule[%d]/RuleType/text()</metadata_rule_type>
+				<metadata_title_id>/reference/rules/Rule[%d]/TitleId/text()</metadata_title_id>
+				<metadata_count>/reference/rules/Rule[%d]/Count/text()</metadata_count>
+				<metadata_title_count>/reference/rules/Rule[%d]/TitleCount/text()</metadata_title_count>
+				<metadata_score>/reference/rules/Rule[%d]/Score/text()</metadata_score>
+				<metadata_rule1>/reference/rules/Rule[%d]/Rule1/text()</metadata_rule1>
+				<metadata_rule2>/reference/rules/Rule[%d]/Rule2/text()</metadata_rule2>
+				<metadata_start_time>/reference/rules/Rule[%d]/StartUtc/text()</metadata_start_time>
+				<metadata_target_time>/reference/rules/Rule[%d]/EndUtc/text()</metadata_target_time>
+				<metadata_starting_number>/reference/rules/Rule[%d]/StartingNumber/text()</metadata_starting_number>
+				<metadata_target_number>/reference/rules/Rule[%d]/TargetNumber/text()</metadata_target_number>
+				<metadata_starting_number_by_id>/reference/rules/Rule[@Id="%d"]/StartingNumber/text()</metadata_starting_number_by_id>
+				<metadata_target_number_by_id>/reference/rules/Rule[@Id="%d"]/TargetNumber/text()</metadata_target_number_by_id>
+				<metadata_rules_subnode>/reference/rules/Rule[%d]/Rules/Element[%d]/text()</metadata_rules_subnode>
+
+				<metadata_achievement_xpath>/reference/rules/Rule[%d]/Achievements</metadata_achievement_xpath>
+				<metadata_achievement_subnode_tag>Achievement</metadata_achievement_subnode_tag>
+				
+				<!-- achievement rules-->
+				<metadata_xpath>/reference/rules/Rule[%d]/Achievements</metadata_xpath>
+				<metadata_achievement_count>/reference/rules/Rule[%d]/Achievements/Achievement</metadata_achievement_count>
+				<metadata_achievement_id>/reference/rules/Rule[%d]/Achievements/Achievement[%d]</metadata_achievement_id>
+				<metadata_achievement_title_id>/reference/rules/Rule[%d]/Achievements/Achievement[%d]/TitleId/text()</metadata_achievement_title_id>
+				<metadata_achievement_achievement_id>/reference/rules/Rule[%d]/Achievements/Achievement[%d]/AchievementId/text()</metadata_achievement_achievement_id>
+			</reference>
+		</rule>
+
+		<!-- stravis 8/25/09: avatar rewards -->
+		<gear>
+			<reference>
+				<metadata_count_tag>Reward</metadata_count_tag>
+				<metadata_xpath>/reference/rewards/AvatarGear</metadata_xpath>
+
+				<!-- index -->
+				<reward_award_id>/reference/rewards/AvatarGear/Reward[%d]/ParentAwardId/text()</reward_award_id>
+				<reward_asset_id>/reference/rewards/AvatarGear/Reward[%d]/AvatarGearId/text()</reward_asset_id>
+				
+			</reference>
+		</gear>
+
+		<!-- ribbons xpaths -->
+		<ribbon>
+			<reference>
+				<metadata_ribbon_count_tag>Award</metadata_ribbon_count_tag>
+				<metadata_xpath>/reference/awards/Ribbons</metadata_xpath>
+				<metadata_award_tag>/reference/awards/Ribbons/Award[%d]</metadata_award_tag>
+				<metadata_award_type>/reference/awards/Ribbons/Award[%d]/AwardType/text()</metadata_award_type>
+				<metadata_active>/reference/awards/Ribbons/Award[%d]/Active/text()</metadata_active>
+				<metadata_ribbon_id>/reference/awards/Ribbons/Award[%d]/Id/text()</metadata_ribbon_id>
+				<metadata_sort_id>/reference/awards/Ribbons/Award[%d]/SortNumber/text()</metadata_sort_id>
+				<metadata_rule_id>/reference/awards/Ribbons/Award[%d]/RuleId/text()</metadata_rule_id>
+				<metadata_group_id>/reference/awards/Ribbons/Award[%d]/GroupNumber/text()</metadata_group_id>
+				<metadata_hidden>/reference/awards/Ribbons/Award[%d]/Hidden/text()</metadata_hidden>
+				<metadata_name>/reference/awards/Ribbons/Award[%d]/Name/text()</metadata_name>
+				<metadata_howearned>/reference/awards/Ribbons/Award[%d]/HowEarned/text()</metadata_howearned>
+				<metadata_tiered>/reference/awards/Ribbons/Award[%d]/Tiered/text()</metadata_tiered>
+				<metadata_tiernumber>/reference/awards/Ribbons/Award[%d]/TierNumber/text()</metadata_tiernumber>
+				<metadata_maxtiernumber>/reference/awards/Ribbons/Award[%d]/MaxTierNumber/text()</metadata_maxtiernumber>
+
+				<metadata_icon_xpath_compact>/reference/awards/Ribbons/Award[%d]/EarnedSmallImageUrl</metadata_icon_xpath_compact>
+				<metadata_unearned_icon_xpath_compact>/reference/awards/Ribbons/Award[%d]/UnearnedSmallImageUrl</metadata_unearned_icon_xpath_compact>
+				<metadata_icon_xpath_full>/reference/awards/Ribbons/Award[%d]/EarnedLargeImageUrl</metadata_icon_xpath_full>
+				<metadata_unearned_icon_xpath_full>/reference/awards/Ribbons/Award[%d]/UnearnedLargeImageUrl</metadata_unearned_icon_xpath_full>
+			</reference>
+			<instance>
+				<metadata_count_xpath>/career[@xuid="%I64d"]/ribbonsEarned</metadata_count_xpath>
+				<metadata_tag_count>EarnedAward</metadata_tag_count>
+				<metadata_ribbon_id>/career[@xuid="%I64d"]/ribbonsEarned/EarnedAward[%d]/Id/text()</metadata_ribbon_id>
+				<metadata_earned_date>/career[@xuid="%I64d"]/ribbonsEarned/EarnedAward[%d]/EarnedUtc/text()</metadata_earned_date>
+				<award_progress>
+					<metadata_count_xpath>/career[@xuid="%I64d"]/ribbonsUnearned</metadata_count_xpath>
+					<metadata_tag_count>AwardProgress</metadata_tag_count>
+					<metadata_ribbon_id>/career[@xuid="%I64d"]/ribbonsUnearned/AwardProgress[%d]/Id/text()</metadata_ribbon_id>
+					<metadata_current_number>/career[@xuid="%I64d"]/ribbonsUnearned/AwardProgress[%d]/CurrentNumber/text()</metadata_current_number>
+				</award_progress>
+			</instance>
+		</ribbon>
+
+		<misc>
+			<enlisted_date_xpath>/career[@xuid="%I64d"]/enlistedUtc/text()</enlisted_date_xpath>
+		</misc>
+	</career_data>
+
+	<!--
+	/career data xpath format strings
+	-->
+
+	<!-- Sound data -->
+  <sound_global_settings>
+    <file>game:\static\sounds\waypoint.xgs</file>
+  </sound_global_settings>
+  
+  <sound_banks>
+    <sound_bank>
+      <name>music</name>
+      <file>game:\static\sounds\music.xsb</file>
+    </sound_bank>
+    <sound_bank>
+      <name>ambiance</name>
+      <file>game:\static\sounds\ambiance.xsb</file>
+    </sound_bank>
+    <sound_bank>
+      <name>sfx</name>
+      <file>game:\static\sounds\sfx.xsb</file>
+    </sound_bank>
+  </sound_banks>
+  
+  <wave_banks>
+    <wave_bank>
+      <name>music</name>
+      <file>game:\static\sounds\music.xwb</file>
+    </wave_bank>
+    <wave_bank>
+      <name>ambiance</name>
+      <file>game:\static\sounds\ambiance.xwb</file>
+    </wave_bank>
+    <wave_bank>
+      <name>sfx</name>
+      <file>game:\static\sounds\sfx.xwb</file>
+    </wave_bank>
+  </wave_banks>
+  
+  <spartan_data>
+    <path>game:\static\spartan_data\</path>
+  </spartan_data>
+  
+
+	<auric_initialize_false_delay>3000000</auric_initialize_false_delay>
+  <!-- 
+	if these aren't specified, they automatically default to false.
+	should probably put these all under one node like 'debug' or something
+	<force_career_notification>true</force_career_notification>
+	<force_enlistment_notification>true</force_enlistment_notification>
+  <force_whats_new_notification>true</force_whats_new_notification>
+	<force_reach_launch>true</force_reach_launch>
+
+	<force_legendary_user>true</force_legendary_user>
+	<force_lce_user>true</force_lce_user>
+    
+	<force_reach_notification>true</force_reach_notification>
+	<force_silver_user>true</force_silver_user>
+    
+
+    <force_midnight_lce_user>true</force_midnight_lce_user>
+    -->
+    <!-- KINECT VALUES -->
+  <!-- Activate Kinect -->
+	<use_kinect>true</use_kinect>
+  <!--Corrects perceived bias when there is a hand change-->
+  <hand_bias>0.0</hand_bias>
+	<!--Speed required to get out of Hover selection-->
+	<hover_max_speed>0.2</hover_max_speed>
+	<!-- Hover time required before selection begins-->
+	<hover_dead_time>0.1</hover_dead_time>
+	<!-- Required hover time before selection is performed (after dead time) -->
+	<hover_selection_time>0.75</hover_selection_time>
+	
+	
+	<!-- Cursor speed (also allows how far the cursor can go outside of screen) -->
+	<cursor_speed>1.01</cursor_speed>
+
+  <!-- Swipe parameters -->
+  <!-- How wide the swipe zone is, relative to screen width -->
+  <swipe_dead_zone_relative_width>0.7</swipe_dead_zone_relative_width>
+  <swipe_start_line_dist>0.85</swipe_start_line_dist>
+  <swipe_end_line_dist>0.25</swipe_end_line_dist>
+  <!-- Maximum time allowed to cross dead zone-->
+  <max_swipe_dead_zone_cross_time>0.2</max_swipe_dead_zone_cross_time>
+  <!-- How long before any interaction occurs after swipe -->
+  <swipe_direction_change_dead_time>1.15</swipe_direction_change_dead_time>
+
+
+  <!-- Hot pulling parameters-->
+  <!-- required Z speed for hot pull-->
+  <min_pull_speed>2.0</min_pull_speed>
+  <!-- minimum hot pull time for activation-->
+  <min_pull_time>0.055</min_pull_time>
+  
+  <!-- relative to shoulder width -->
+  <dominant_hand_coefficient>0.25</dominant_hand_coefficient>
+  <!-- active hand threshold relative to shoulder width -->
+  <minimal_hand_distance>0.6</minimal_hand_distance>
+
+  <!--Angle in degrees-->
+  <max_valid_shoulder_angle>45</max_valid_shoulder_angle>
+
+  <!-- Allows to disable some kinect motion and features for testing purposes -->
+  <wave_activation_required>true</wave_activation_required> 
+  <use_NUI_Identity>true</use_NUI_Identity>
+  <hover_selection_allowed>true</hover_selection_allowed>
+  <hotpull_selection_allowed>false</hotpull_selection_allowed>
+  <swipe_allowed>true</swipe_allowed>
+  <back_allowed>false</back_allowed>  <!-- Back can be performed by hovering above screen for 1.5 sec-->
+  <pulldown_allowed>true</pulldown_allowed> <!-- Activates top screen UIs -->
+  <voice_enabled>true</voice_enabled>
+  <use_seated_tracking>true</use_seated_tracking>
+
+  <!-- Enable/Disable handling the loading errors -->
+  <enable_loading_error_handler>false</enable_loading_error_handler>
+
+  <!-- Kinect voice recognition parameters -->
+  <!-- 50% -->
+  <speech_confidence_threshold>0.5</speech_confidence_threshold>
+  
+  <!-- Spartan Reflection Parameters -->
+  <enable_spartan_reflection>true</enable_spartan_reflection>
+  <spartan_reflection_transparency>0.4</spartan_reflection_transparency>
+  <enable_spartan_visor_reflection>false</enable_spartan_visor_reflection>
+
+  <!-- Double Side Panel Parameters -->
+  <double_sided_panel_flip_duration>0.35</double_sided_panel_flip_duration>
+  
+  <!-- Feature Articles Parameters -->
+  <nb_featured_articles>5</nb_featured_articles>
+
+  <!-- logger -->
+  <logger>
+    <default_output>
+      <output>vc_output_window</output>
+    </default_output>
+    <active_channel>
+      <channel>auric</channel>
+      <channel>atg</channel>
+      <channel>flow</channel>
+      <channel>global</channel>
+      <channel>graphic</channel>
+      <channel>input</channel>
+      <channel>language</channel>
+      <channel>memory</channel>
+      <channel>monitor</channel>
+      <channel>multithread</channel>
+      <channel>network</channel>
+      <channel>notification</channel>
+      <channel>panel</channel>
+      <channel>profile</channel>
+      <channel>profiler</channel>
+      <channel>reflection</channel>
+      <channel>sound</channel>
+      <channel>test</channel>
+      <channel>ui</channel>
+      <channel>vast</channel>
+      <channel>video</channel>
+      <!--channel>voice</channel-->
+      <channel>webservice</channel>
+      <channel>xml</channel>
+      <channel>xpr</channel>
+      <channel>xui</channel>
+    </active_channel>
+    <display_path>true</display_path>
+    <display_level>true</display_level>
+    <display_channel>true</display_channel>
+    <display_timestamp>true</display_timestamp>
+    <display_message>true</display_message>
+    <break_on_error>false</break_on_error>
+  </logger>
+
+  <!-- cheats -->
+  <cheat>
+    <glyph_unlock>
+      <count>9</count>
+      <code0>00BF212200C200B22026202000AF00BB</code0>
+      <code1>00BA00AC00A600B200BA</code1>
+      <code2>00C3212200AB017800BD00B200A700B100A500AF</code2>
+      <code3>201c00bf0178017d2021202000ab00af201900a1</code3>
+      <code4>202000bd00ab02c6015300be00c200a700c300ae</code4>
+      <!-- Anniversary -->
+      <code5>02C6016002C600A400BA</code5>
+      <!-- 101: Terminal 1 -->
+      <code6>00A5212200AC00B10160</code6>
+      <!-- 102: Terminal 2 -->
+      <code7>00BA00B2212200B500AB</code7>
+      <!-- 103: Terminal 3 -->
+      <code8>00A100AC00B100B1017E</code8>
+      <!-- 104: Terminal 4 -->
+    </glyph_unlock>
+  </cheat>
+  
+</config>

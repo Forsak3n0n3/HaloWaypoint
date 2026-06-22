@@ -1,0 +1,80 @@
+<root>
+  <metadata>
+    <stats>
+      <weapons>
+  <!-- Weapon Name and Descriptions Mapped to the ID from the service call-->
+        <weaponlist>
+          <!-- the local configuration -->
+          <_locDefinition>
+            <_locTag _locAttrData="officialName,display,desc">weapon</_locTag>
+          </_locDefinition>
+          <weapon _locID="reach_weapon_0" id="0" officialName="不明なイベント" display="不明なイベント" desc="該当するデータが見つかりません。"/>
+          <!-- Used for everything considered "legacy" as well-->
+          <weapon _locID="reach_weapon_1" id="1" officialName="ガーディアン" display="ガーディアン" desc="またもやガーディアンの手によって倒された。原因は不明。"/>
+          <weapon _locID="reach_weapon_2" id="2" officialName="機密事項" display="機密事項" desc="誰にでも秘密がある。"/>
+          <weapon _locID="reach_weapon_3" id="3" officialName="AI 自爆" display="AI 自爆" desc="賢明とは言えない。"/>
+          <weapon _locID="reach_weapon_4" id="4" officialName="ハンドガン - M6G" display="ハンドガン" desc="UNSC 隊員の標準的な携行武器。耐久性と信頼性が極めて高い。スマートリンク対応の KFA-2 x2 スコープを搭載した改良型が数種類存在する。"/>
+          <weapon _locID="reach_weapon_5" id="5" officialName="アサルトライフル - MA37 ICWS" display="アサルトライフル" desc="ガス圧作動方式の全自動小銃。バースト (刻み) 撃ちが最も効果的。近距離での威力は絶大。"/>
+          <weapon _locID="reach_weapon_6" id="6" officialName="DMR - M392" display="DMR" desc="2548 年以前は UNSC 全体で広く使用されていたが、それ以降は、陸軍を除くすべての部門で BR55 への切り替えが進んだ。"/>
+          <weapon _locID="reach_weapon_7" id="7" officialName="ショットガン - M45 TS" display="ショットガン" desc="近距離戦で高い阻止能力が必要とされる場面で威力を発揮する。"/>
+          <weapon _locID="reach_weapon_8" id="8" officialName="スナイパーライフル - SRS99" display="スナイパーライフル" desc="2460 年に陸軍で使用を開始。2521 年には、モジュール式構造とメーカーのサポートにより、すべての部門が SRS99 の採用を決めた。"/>
+          <weapon _locID="reach_weapon_9" id="9" officialName="ロケットランチャー - M41 SSR" display="ロケットランチャー" desc="M19 102mm HESC ロケット弾を発射、歩兵および車両に多大な威力を発揮する。"/>
+          <weapon _locID="reach_weapon_10" id="10" officialName="スパルタンレーザー - WAV M6 GGNR" display="スパルタンレーザー" desc="指向性エネルギー兵器。チャージ中にターゲットを捕捉し、ズーム スコープで照準を合わせる。チャージに時間を要するが、UNSC の装備の中でも最も威力の高い携行武器の 1 つ。"/>
+          <weapon _locID="reach_weapon_11" id="11" officialName="フラググレネード - M9 HE-DP" display="フラググレネード" desc="標準仕様の UNSC フラググレネード。"/>
+          <weapon _locID="reach_weapon_12" id="12" officialName="グレネードランチャー - M319 IGL" display="グレネードランチャー" desc="シンプルな構造、耐久性、破壊力により、公式に使用が開始された 2263 年以来、UNSC 陸軍の主要武器として定着している。"/>
+          <weapon _locID="reach_weapon_13" id="13" officialName="プラズマガン - T-25 DEP" display="プラズマガン" desc="小型指向性エネルギー兵器。通常のプラズマ弾の射撃の他に、半誘導による範囲攻撃が可能。範囲攻撃はバッテリーを著しく消耗する。"/>
+          <weapon _locID="reach_weapon_14" id="14" officialName="ニードラー - T-33 GML" display="ニードラー" desc="その名のとおり鋭利なニードルを発射する。誘導性能があり、ターゲットに命中して数秒後に爆発する。"/>
+          <weapon _locID="reach_weapon_15" id="15" officialName="プラズマライフル - T-25 DER" display="プラズマライフル" desc="コヴナント軍が好んで使用するプラズマ武器。"/>
+          <weapon _locID="reach_weapon_16" id="16" officialName="プラズマリピーター - T-51 DER/I" display="プラズマリピーター" desc="比較的新しい武器で、戦場での遭遇率も低い。コヴナントが新たに装備に加えたものであるか、特定の部隊でしか使用されていない可能性が高い。"/>
+          <weapon _locID="reach_weapon_17" id="17" officialName="ニードルライフル - T-31 ライフル" display="ニードルライフル" desc="ターゲットに命中して数秒後に爆発することに変わりはないが、標準のニードラーよりも弾速が速く追尾性能が高い。"/>
+          <weapon _locID="reach_weapon_18" id="18" officialName="スパイカー - T-25 カービン" display="スパイクライフル" desc="弾倉には 48 発のスパイクが装填されている。ブルートがコヴナント同盟に加入する前から持っていたテクノロジーを基盤としている。"/>
+          <weapon _locID="reach_weapon_19" id="19" officialName="プラズマランチャー - T-52 GML/E" display="プラズマランチャー" desc="単独のターゲットに対して最大 4 発の超高温プラズマ ボルトを発射し、追尾することが可能。射手が倒された場合もボルトは追尾を続ける。"/>
+          <weapon _locID="reach_weapon_20" id="20" officialName="グラビティハンマー - T-2 EW/H" display="グラビティハンマー" desc="上部のフィールド ジェネレーターから、半径 4.5 mの範囲に衝撃波を発する。そのメカニズムについては現在も調査が続けられている。"/>
+          <weapon _locID="reach_weapon_21" id="21" officialName="エナジーソード - T-1 EW/S" display="エナジーソード" desc="エネルギー保存/生成システムを備えたグリップ部と、エネルギー フィールド内に保持されていたプラズマを発するブレード プロジェクター部から成る。"/>
+          <weapon _locID="reach_weapon_22" id="22" officialName="プラズマグレネード - T-1 AP-G" display="プラズマグレネード" desc="爆発性の高いコヴナントのグレネード。ターゲットに付着する性質を持つ。"/>
+          <weapon _locID="reach_weapon_23" id="23" officialName="コンカッションライフル - T-50 DER/H" display="コンカッションライフル" desc="小型マガジンと範囲攻撃を特徴とし、その衝撃力を利用して車両を横転させることができる。"/>
+          <weapon _locID="reach_weapon_24" id="24" officialName="ゴースト - T-32 RAV" display="ゴースト" desc="2 門のプラズマ キャノンを搭載。コヴナントが地上攻撃および斥候目的で使用する標準車両。"/>
+          <weapon _locID="reach_weapon_25" id="25" officialName="レヴナント - T-32 RAV" display="レヴナント" desc="軽装甲の移動型迫撃砲。オープンタイプのため、乗員はほとんど無防備。"/>
+          <weapon _locID="reach_weapon_26" id="26" officialName="レヴナント - タイプ 32 RAV (ガンナー)" display="レヴナント同乗者" desc="タイプ 32 のプラズマ砲は、タイプ 26 と比較して高速であるが威力では劣る。"/>
+          <weapon _locID="reach_weapon_27" id="27" officialName="レイス - T-26 AGC (ドライバー)" display="レイス" desc="コヴナントが使用する主要戦闘車両。球に近い形状で、厚い装甲を持つが、非常に機動力が高い。"/>
+          <weapon _locID="reach_weapon_28" id="28" officialName="レイス - T-26 AGC (ガンナー)" display="レイス ガンナー" desc="2549 年型以降のレイスの多くには、ガンナー用の拡張エリアとタイプ 52 DESW が装備されている。"/>
+          <weapon _locID="reach_weapon_29" id="29" officialName="バンシー - T-26 GSA" display="バンシー" desc="コヴナント地上部隊の主力支援機。" image="/images/reachstats/weapons/banshee.png"/>
+          <weapon _locID="reach_weapon_30" id="30" officialName="バンシーの爆弾 - T-26 GSA" display="バンシーの爆弾" desc="T-26 プラットフォームの副武装。チャージに時間を要するが、命中時の破壊力は高い。"/>
+          <weapon _locID="reach_weapon_31" id="31" officialName="セラフ - T-31 XMF" display="セラフ" desc="上位戦闘機。強力なシールドで保護されているうえ、極めて機動力が高い。" image="/images/reachstats/weapons/seraph.png"/>
+          <weapon _locID="reach_weapon_32" id="32" officialName="マングース - M274 ULATV" display="マングース" desc="高速かつ機動力の高い輸送車両。いかなる防御機能、攻撃機能も備えていない。"/>
+          <weapon _locID="reach_weapon_33" id="33" officialName="ワートホグ - M12 FAV" display="ワートホグ" desc="燃料噴射式の車両で、ボディはポリカーボネート、チタン、カーボンナノチューブ製。重量はおよそ 3 トン。"/>
+          <weapon _locID="reach_weapon_34" id="34" officialName="ワートホグ - M41 LAAG" display="ワートホグ ガンナー" desc="M41 対空砲は、3 本の銃身を備えた回転式のマシンガン。遠隔攻撃では精度が落ちるが、高い貫通力と連射力を誇る。"/>
+          <weapon _locID="reach_weapon_35" id="35" officialName="ワートホグ - M68 ALIM" display="ガウスワートホグ ガンナー" desc="ガウスキャノンは、強力な対車両武器であるが、大規模な歩兵部隊にはあまり有効ではない。"/>
+          <weapon _locID="reach_weapon_36" id="36" officialName="ワートホグ - M79 MLRS" display="ロケットワートホグ ガンナー" desc="上下左右への自由な回転と高威力が特徴の多連装ロケットシステムを搭載している。"/>
+          <weapon _locID="reach_weapon_37" id="37" officialName="スコーピオン - M808 MBT" display="スコーピオン" desc="UNSC の主力戦闘戦車。極めて信頼性が高く、その活躍は長く続いている。"/>
+          <weapon _locID="reach_weapon_38" id="38" officialName="スコーピオン - M247 MMG" display="スコーピオン ガンナー" desc="M247T 7.62mm MMG (ミディアムマシンガン)。"/>
+          <weapon _locID="reach_weapon_39" id="39" officialName="ファルコン UH-144" display="ファルコン" desc="ファルコンの多くは、前方攻撃武器プラットフォームを備えている。"/>
+          <weapon _locID="reach_weapon_40" id="40" officialName="ファルコン UH-144" display="ファルコン ガンナー" desc="UH-144 には、戦闘目的に応じて側面に武器が搭載されている。"/>
+          <weapon _locID="reach_weapon_41" id="41" officialName="落下ダメージ" display="落下ダメージ" desc="ウワーーーッ!!!"/>
+          <weapon _locID="reach_weapon_42" id="42" officialName="衝突ダメージ" display="衝突" desc="訴えてやる!"/>
+          <weapon _locID="reach_weapon_43" id="43" officialName="近接攻撃" display="近接攻撃" desc="顔はやめて!"/>
+          <weapon _locID="reach_weapon_44" id="44" officialName="爆発" display="爆発" desc="ドッカーン!"/>
+          <weapon _locID="reach_weapon_45" id="45" officialName="グラント パーティー爆発" display="グラント パーティー爆発" desc="サプライズがいっぱい!"/>
+          <weapon _locID="reach_weapon_46" id="46" officialName="フラッグ" display="フラッグ" desc="意外な場所で見つかることも。"/>
+          <weapon _locID="reach_weapon_47" id="47" officialName="爆弾 - No. 14 対戦車地雷" display="爆弾近接攻撃" desc="故に我、汝に反撃す。"/>
+          <weapon _locID="reach_weapon_48" id="48" officialName="爆弾の爆発" display="爆弾の爆発" desc="爆弾を仕掛けられた..."/>
+          <weapon _locID="reach_weapon_49" id="49" officialName="ボール - スカル" display="オッドボール近接攻撃" desc="情報記憶と知覚機能の中枢。"/>
+          <weapon _locID="reach_weapon_50" id="50" officialName="テレポーター" display="テレフラグ" desc="ビームで昇天!"/>
+          <weapon _locID="reach_weapon_51" id="51" officialName="転送ダメージ" display="転送ダメージ" desc="ニュートンの逆襲!"/>
+          <weapon _locID="reach_weapon_52" id="52" officialName="アーマーロック" display="アーマーロック" desc="初期プロトタイプの段階ではあるが有効性が高い。コヴナントが開発したテクノロジーに基づいている。"/>
+          <weapon _locID="reach_weapon_53" id="53" officialName="ターゲットロケーター - H-165 FOM" display="ターゲットロケーター" desc="使用可能な場合は、迫撃砲と空爆は極めて効果的である。"/>
+          <weapon _locID="reach_weapon_54" id="54" officialName="ヘビーマシンガン - M247H" display="マシンガンタレット" desc="スパルタンであれば、土台部からマシンガンを取り外して使用することができる。取り外した場合は弾数が無制限ではなくなるが、攻撃力は高い。"/>
+          <weapon _locID="reach_weapon_55" id="55" officialName="プラズマキャノン - T-52 DESW" display="プラズマタレット" desc="T-52 DESW は、コヴナント内でブルート族が勢力を広げ始めて以来、戦場で目にする頻度が格段に高くなった。"/>
+          <!-- this is the support weapon plasma turret, mounted or otherwise -->
+          <weapon _locID="reach_weapon_56" id="56" officialName="機密事項" display="機密事項" desc="機密事項"/>
+          <weapon _locID="reach_weapon_57" id="57" officialName="機密事項" display="機密事項" desc="機密事項"/>
+          <weapon _locID="reach_weapon_58" id="58" officialName="シェイド - T-26 ASG" display="シェイド" desc="コヴナントの歩兵部隊は、防御態勢を強化するため、固定式のエネルギー武器を頻繁に用いる。"/>
+          <weapon _locID="reach_weapon_59" id="59" officialName="セイバー - YSS-1000" display="セイバー" desc="惑星軌道上での戦闘を目的に設計された、強力かつ柔軟性の高いプロトタイプ戦闘機。"/>
+          <weapon _locID="reach_weapon_63" id="63" officialName="フォーカスライフル - T-52 SAR" display="フォーカスライフル" desc="この指向性エネルギー兵器は、バッテリー駆動であると見られている。一定時間以上の使用でオーバーヒートする。"/>
+          <weapon _locID="reach_weapon_64" id="64" officialName="ロッドガン - T-33 LAAW" display="ロッドガン" desc="肩に乗せて使用するコヴナントの武器。対歩兵にも対車両にも有効。"/>
+          <weapon _locID="reach_weapon_74" id="74" officialName="オナガー - 15cm Mark/2488 1.1GJ MAC" display="マスドライバー" desc="武器がないと始まらない。"/>
+        </weaponlist>
+      </weapons>
+    </stats>
+  </metadata>
+</root>

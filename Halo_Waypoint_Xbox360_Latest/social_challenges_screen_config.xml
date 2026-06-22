@@ -1,0 +1,18 @@
+<root>
+  <row>
+    <panel name="Social Challenges Invites">
+      <xui>invites</xui>
+      <target>social_challenges_invites</target>
+    </panel>
+    <panel name="Social Challenges Active">
+      <xui>active</xui>
+      <target>social_challenges_active</target>
+    </panel>
+    <panel name="Social Challenges Completed">
+      <xui>completed</xui>
+      <target>social_challenges_completed</target>
+    </panel>
+  </row>
+  <initialPanel>Social Challenges Active</initialPanel>
+</root>
+

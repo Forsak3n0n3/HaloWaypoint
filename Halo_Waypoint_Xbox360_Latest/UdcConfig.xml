@@ -1,0 +1,35 @@
+<UdcConfig>
+  <!-- Settings to control the functioning of the Session Management subsystem -->
+  <!-- SessionServers will be searched in the order listed until a connection succeeds. -->
+  <!-- All internal corpnet server names must be fully qualified with <name>.redmond.corp.microsoft.com" -->
+  <SessionManagement>
+    <EnableSessionManagement>true</EnableSessionManagement>
+    <SessionServer>
+      <HostName>RTGTOAPPA03.redmond.corp.microsoft.com</HostName>
+      <Port>3002</Port>
+    </SessionServer>
+    <SessionServer>
+      <HostName>rr1gtoxmon02.redmond.corp.microsoft.com</HostName>
+      <Port>3002</Port>
+    </SessionServer>
+  </SessionManagement>
+
+  <!-- Defines the number of frames send requests are batched together into one Udc send.
+    Used to prevent excessive chatter across the xbdc transport. -->
+  <FramesBetweenSend>3</FramesBetweenSend>
+
+  <MaximumMessageCount>200</MaximumMessageCount>
+
+  <XbdcTransport>
+    <!-- Configures the number of 8192 byte blocks used to store messages. -->
+    <BlocksPerSendBuffer>8</BlocksPerSendBuffer>
+    
+    <!-- Configures the number of send buffers that are held in memory, 
+    increasing the time to live for any send buffer that waits to be receieved by a listener. -->
+    <MaxSendBuffersInMemory>60</MaxSendBuffersInMemory>
+  </XbdcTransport>
+
+  <!--<SocketsTransport>
+    <SendBufferSize>32000</SendBufferSize>
+  </SocketsTransport>-->
+</UdcConfig>

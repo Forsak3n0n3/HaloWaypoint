@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<XUIClassExtension version="0001">
+	<XUIClass
+		Name="AuricSceneControl"
+		BaseClassName="XuiScene"
+		Bitmap="auric_scene_bitmap.bmp"
+		Icon="auric_scene_icon.ico"
+		DefaultWidth="300"
+		DefaultHeight="200"
+		Description="Auric Scene extension class"
+	>
+    <PropDef Name="XPath" Type="string" Flags="" Editor="">
+      <DefaultVal></DefaultVal>
+    </PropDef>
+  </XUIClass>
+	
+	<XUIClass
+		Name="AuricButtonControl"
+		BaseClassName="XuiButton"
+		Bitmap="auric_button_bitmap.bmp"
+		Icon="auric_buton_icon.ico"
+		DefaultWidth="250"
+		DefaultHeight="50"
+		Description="Auric Button Control"
+		>
+    <PropDef Name="XPath" Type="string" Flags="" Editor="">
+      <DefaultVal></DefaultVal>
+    </PropDef>
+  </XUIClass>
+	
+	<XUIClass
+		Name="AuricListControl"
+		BaseClassName="XuiList"
+		Bitmap="auric_list_bitmap.bmp"
+		Icon="auric_list_icon.ico"
+		DefaultWidth="200"
+		DefaultHeight="400"
+		Description="Auric List Control"
+	>
+    <PropDef Name="XPath" Type="string" Flags="" Editor="">
+      <DefaultVal></DefaultVal>
+    </PropDef>
+  </XUIClass>
+</XUIClassExtension>
