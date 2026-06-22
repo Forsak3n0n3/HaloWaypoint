@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<commands>
+
+	<control name="XuiScene1">
+		<event type="XM_AURIC_INIT">
+			<command>
+				<response>closelayer</response>
+				<param name="layer">ticker</param>
+			</command>
+		</event>
+	</control>
+	<control name="TopScene">
+		<event type="XM_AURIC_INIT">
+			<command>
+				<response>closelayer</response>
+				<param name="layer">ticker</param>
+			</command>
+		</event>
+	</control>
+</commands>

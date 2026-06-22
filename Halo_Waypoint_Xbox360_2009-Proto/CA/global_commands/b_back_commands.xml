@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<commands>
+
+	<control name="Btn_BCapture">
+		<event type="XM_PRESS">
+			<command>
+				<response>navigateto</response>
+				<param name="xpath">%PARENT_XPATH</param>
+			</command>
+			<command>
+				<response>playanimation</response>
+				<param name="target">TopScene</param>
+				<param name="anim">TransitionOut</param>
+				<param name="finish"></param>
+				<param name="recursive"></param>
+			</command>
+			<command>
+				<response>playsound</response>
+				<param name="sound">tran_textslide_right_out</param>
+			</command>
+			<command>
+				<response>playsound</response>
+				<param name="sound">tran_displaylarge_left_out</param>
+			</command>
+		</event>
+	</control>
+	
+</commands>
